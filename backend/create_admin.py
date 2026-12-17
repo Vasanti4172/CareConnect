@@ -13,6 +13,10 @@ def main():
     full_name = input("Admin full name: ").strip()
     password = getpass("Admin password (minimum 8 characters): ")
 
+    if not email or not full_name:
+        print("Email and full name are required.")
+        return
+
     if len(password) < 8:
         print("Password must contain at least 8 characters.")
         return
@@ -23,8 +27,10 @@ def main():
         existing_admin = db.scalar(
             select(User).where(User.role == UserRole.ADMIN)
         )
+
         if existing_admin:
-            print("An administrator account already exists. Only one admin is permitted.")
+            print("An administrator account already exists.")
+            print("Only one administrator is permitted.")
             return
 
         existing = db.scalar(
@@ -32,7 +38,7 @@ def main():
         )
 
         if existing:
-            print("This email already exists. Choose a new email.")
+            print("This email already exists. Choose another email.")
             return
 
         admin = User(
@@ -41,6 +47,7 @@ def main():
             hashed_password=hash_password(password),
             role=UserRole.ADMIN,
             preferred_language="en",
+            approval_status="approved",
             is_active=True,
             is_verified=True,
         )
@@ -49,6 +56,7 @@ def main():
         db.commit()
 
         print("Administrator account created successfully.")
+        print(f"Admin email: {email}")
 
     except Exception:
         db.rollback()
