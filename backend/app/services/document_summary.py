@@ -52,75 +52,45 @@ def _unique(lines: list[str]) -> list[str]:
     return result
 
 
-def summarize_medical_text(text: str, max_sentences: int = 5, max_chars: int = 900) -> str:
-    """
-    Create a patient-friendly, source-faithful summary.
-
-    The summary repeats relevant lines from the extracted document. It does not
-    infer a medicine name, calculate a dose, interpret abbreviations, or create
-    a new medication schedule.
-    """
+def summarize_medical_text(text: str, max_sentences: int = 4, max_chars: int = 650) -> str:
+    """Create a concise, easy-to-scan summary grounded in extracted text."""
     if not text or not text.strip():
-        return "No readable text is available to summarize."
+        return "No readable text found to summarize."
 
     lines = _clean_lines(text)
     if not lines:
-        return "No readable text is available to summarize."
+        return "No readable text found to summarize."
 
-    medicine_instruction_lines = []
-    for index, line in enumerate(lines):
+    med_lines = []
+    for idx, line in enumerate(lines):
         if _MEDICINE_LINE.search(line) or _DOSE_LINE.search(line) or _INSTRUCTION_LINE.search(line):
-            if index > 0 and len(lines[index - 1]) <= 90:
-                medicine_instruction_lines.append(lines[index - 1])
-            medicine_instruction_lines.append(line)
+            if idx > 0 and len(lines[idx - 1]) <= 80:
+                med_lines.append(lines[idx - 1])
+            med_lines.append(line)
 
-    medicine_instruction_lines = _unique(medicine_instruction_lines)
+    med_lines = _unique(med_lines)
 
-    if medicine_instruction_lines:
-        follow_up_lines = [
+    if med_lines:
+        follow_ups = [
             line for line in lines
             if re.search(r"\b(?:review|follow.?up|repeat test|return on)\b", line, re.IGNORECASE)
         ]
-        selected = _unique(medicine_instruction_lines + follow_up_lines)[:max_sentences]
-        summary_lines = [
-            "Medicine or dosage-related text found in your document:",
-            *[f"• {line}" for line in selected],
+        picked = _unique(med_lines + follow_ups)[:max_sentences]
+        out = [
+            "Medication & care points from document:",
+            *[f"• {item}" for item in picked],
         ]
-
-        has_dose = any(_DOSE_LINE.search(line) for line in selected)
-        has_frequency = any(_FREQUENCY_LINE.search(line) for line in selected)
-        has_duration = any(_DURATION_LINE.search(line) for line in selected)
-
-        missing = []
-        if not has_dose:
-            missing.append("a clear strength or dose")
-        if not has_frequency:
-            missing.append("how often to take it")
-        if not has_duration:
-            missing.append("how long to take it")
-        if missing:
-            summary_lines.append("Not clearly detected: " + ", ".join(missing) + ".")
-
-        summary_lines.append(
-            "The lines above are copied from extracted text. Check the original "
-            "prescription and confirm unclear details with a pharmacist or doctor."
-        )
+        if not any(_DURATION_LINE.search(item) for item in picked):
+            out.append("• Check duration and follow-up date on the original sheet.")
     else:
-        # For reports and discharge summaries, select short lines that appear
-        # to contain useful document information without inventing meaning.
-        candidates = []
-        for line in lines:
-            if _PRIORITY_LINE.search(line):
-                candidates.append(line)
-        selected = _unique(candidates or lines)[:max_sentences]
-        summary_lines = [
-            "Key information found in your document:",
-            *[f"• {line}" for line in selected],
-            "This is a short summary of extracted text, not a diagnosis or treatment plan. "
-            "Check important details against the original document.",
+        priority = [line for line in lines if _PRIORITY_LINE.search(line)]
+        picked = _unique(priority or lines)[:max_sentences]
+        out = [
+            "Key points from document:",
+            *[f"• {item}" for item in picked],
         ]
 
-    summary = "\n".join(summary_lines)
+    summary = "\n".join(out)
     if len(summary) > max_chars:
         summary = summary[:max_chars].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
     return summary

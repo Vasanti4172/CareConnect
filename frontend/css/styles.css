@@ -3739,3 +3739,26 @@ textarea:focus {
         width: 100%;
     }
 }
+.doc-focus-output {
+    margin-top: 16px;
+    display: grid;
+    gap: 14px;
+}
+
+.doc-focus-card {
+    margin: 0;
+    border-left: 4px solid var(--grape-dark, #665575);
+}
+
+.doc-focus-meta {
+    margin: 0 0 10px;
+    color: var(--muted, #6d6671);
+    font-size: 13px;
+}
+
+.doc-focus-copy {
+    margin: 6px 0;
+    color: var(--text, #39343d);
+    font-size: 14px;
+    line-height: 1.65;
+}
