@@ -3617,3 +3617,125 @@ textarea:focus {
         transition-duration: 0.01ms !important;
     }
 }
+/* =========================================
+   CONSULTATION & CARE PLAN (WORKER + PATIENT)
+========================================= */
+
+#page-worker-care-plan .wa-panel {
+    margin-bottom: 22px;
+    padding: 24px;
+    border: 1px solid var(--border, #e7dfe4);
+    border-radius: var(--radius-card, 16px);
+    background: var(--surface, #ffffff);
+    box-shadow: var(--shadow, 0 8px 28px rgba(70, 48, 65, 0.06));
+}
+
+#page-worker-care-plan .wa-panel h3 {
+    margin-top: 0;
+    color: #493d50;
+}
+
+#page-worker-care-plan .admin-form {
+    max-width: 720px;
+}
+
+#worker-care-plan-preview {
+    display: grid;
+    gap: 10px;
+    padding: 20px;
+    border: 1px solid #e5d8e2;
+    border-left: 4px solid var(--grape-dark, #665575);
+    border-radius: 13px;
+    background: var(--care-white, #faf8f8);
+}
+
+#worker-care-plan-preview h3 {
+    margin: 4px 0;
+    color: #493d50;
+}
+
+#worker-care-plan-history {
+    display: grid;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+#worker-care-plan-history .wa-list-card {
+    padding: 18px;
+    border: 1px solid var(--border, #e7dfe4);
+    border-radius: 13px;
+    background: var(--care-white, #faf8f8);
+}
+
+#worker-care-plan-history .wa-list-card h4 {
+    margin: 0 0 8px;
+    color: #493d50;
+}
+
+#worker-care-plan-history .wa-list-card p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+#worker-care-plan-history .wa-list-card .secondary-button {
+    margin-top: 10px;
+}
+
+#dashboard-consultations-list {
+    display: grid;
+    gap: 16px;
+}
+
+#dashboard-consultations-list .content-card {
+    margin-bottom: 0;
+    border-left: 4px solid var(--grape, #9483a3);
+}
+
+#dashboard-consultations-list .content-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #493d50;
+    font-size: 17px;
+}
+
+#dashboard-consultations-list .content-card p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+/* Print clean summary only */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #worker-care-plan-preview,
+    #worker-care-plan-preview * {
+        visibility: visible;
+    }
+
+    #worker-care-plan-preview {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        border: none;
+        box-shadow: none;
+        background: #ffffff;
+    }
+}
+
+@media (max-width: 600px) {
+    #page-worker-care-plan .wa-panel {
+        padding: 18px;
+    }
+
+    #page-worker-care-plan .action-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #page-worker-care-plan .action-row button {
+        width: 100%;
+    }
+}
