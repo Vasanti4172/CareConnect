@@ -1,5 +1,5 @@
-
 import { getMedicationReminders } from "../services/medication-service.js";
+import { apiRequest } from "../config/api.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -94,6 +94,79 @@ function renderMedicationOverview(reminders) {
     });
 }
 
+function renderPatientConsultations(records) {
+    const container = $("dashboard-consultations-list");
+    if (!container) return;
+
+    container.replaceChildren();
+
+    if (!Array.isArray(records) || !records.length) {
+        container.appendChild(
+            createElement(
+                "p",
+                "empty-state",
+                "No consultation or care plan summaries have been shared with your account yet."
+            )
+        );
+        return;
+    }
+
+    records.forEach((record) => {
+        const card = createElement("article", "content-card");
+        card.appendChild(
+            createElement(
+                "h3",
+                "",
+                `Consultation with ${record.worker_name} (${new Date(record.created_at).toLocaleDateString()})`
+            )
+        );
+
+        const addLine = (label, text) => {
+            if (!text) return;
+            const p = document.createElement("p");
+            const strong = document.createElement("strong");
+            strong.textContent = `${label}: `;
+            p.append(strong, document.createTextNode(text));
+            card.appendChild(p);
+        };
+
+        addLine("Reported symptoms", record.reported_symptoms);
+        addLine("Report explanation", record.report_explanation);
+        addLine("Medication instructions (demo)", record.medication_instructions);
+        addLine("Care notes", record.care_notes);
+        if (record.follow_up_date) {
+            addLine("Follow-up date", record.follow_up_date);
+        }
+        card.appendChild(
+            createElement(
+                "p",
+                "field-help",
+                record.disclaimer || "Demo record only; not a valid medical prescription."
+            )
+        );
+        container.appendChild(card);
+    });
+}
+
+async function loadDashboardConsultations() {
+    const container = $("dashboard-consultations-list");
+    if (!container) return;
+
+    try {
+        const records = await apiRequest("/consultations/my-records");
+        renderPatientConsultations(Array.isArray(records) ? records : []);
+    } catch (error) {
+        container.replaceChildren();
+        container.appendChild(
+            createElement(
+                "p",
+                "empty-state",
+                error.message || "Unable to load care summaries."
+            )
+        );
+    }
+}
+
 async function loadDashboardMedications() {
     const container = $("dashboard-medication-overview");
     if (!container) return;
@@ -129,6 +202,8 @@ async function loadDashboardMedications() {
 
         container.appendChild(action);
     }
+
+    await loadDashboardConsultations();
 }
 
 export function initializeDashboard() {
@@ -138,10 +213,9 @@ export function initializeDashboard() {
 
     container.dataset.initialized = "true";
 
-    document.addEventListener(
-        "careconnect:dashboard-open",
-        loadDashboardMedications
-    );
+    document.addEventListener("careconnect:dashboard-open", () => {
+        loadDashboardMedications();
+    });
 
     loadDashboardMedications();
 }

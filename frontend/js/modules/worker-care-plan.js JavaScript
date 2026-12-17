@@ -1,0 +1,245 @@
+import { apiRequest } from "../config/api.js";
+
+const $ = (id) => document.getElementById(id);
+
+const DEMO_NOTICE =
+    "Demo & care-communication summary only: Not a valid medical prescription or diagnosis. Confirm medication names, doses, and schedules with an authorized clinician.";
+
+let selectedPatient = null;
+
+function setStatus(message, isError = false) {
+    const el = $("worker-care-plan-status");
+    if (!el) return;
+    el.textContent = message;
+    el.classList.toggle("is-error", isError);
+}
+
+function renderSummaryPreview(record) {
+    const preview = $("worker-care-plan-preview");
+    if (!preview) return;
+    preview.replaceChildren();
+
+    if (!record) {
+        const empty = document.createElement("p");
+        empty.className = "empty-state";
+        empty.textContent = "Save or select a consultation to preview a printable demo care summary.";
+        preview.append(empty);
+        return;
+    }
+
+    const badge = document.createElement("p");
+    badge.className = "eyebrow";
+    badge.textContent = "DEMO CARE SUMMARY · NOT A MEDICAL PRESCRIPTION";
+
+    const title = document.createElement("h3");
+    title.textContent = `Patient: ${record.patient_name} · Worker: ${record.worker_name}`;
+
+    const meta = document.createElement("p");
+    meta.textContent = `Date: ${new Date(record.created_at).toLocaleString()} · Language: ${record.language.toUpperCase()}${record.follow_up_date ? ` · Follow-up: ${record.follow_up_date}` : ""}`;
+
+    const addBlock = (labelText, bodyText) => {
+        const block = document.createElement("div");
+        const strong = document.createElement("strong");
+        strong.textContent = `${labelText}: `;
+        const span = document.createElement("span");
+        span.textContent = bodyText;
+        block.append(strong, span);
+        preview.append(block);
+    };
+
+    const notice = document.createElement("p");
+    notice.className = "field-help";
+    notice.textContent = record.disclaimer || DEMO_NOTICE;
+
+    preview.append(badge, title, meta);
+    addBlock("Reported symptoms", record.reported_symptoms);
+    addBlock("Simple report explanation", record.report_explanation);
+    addBlock("Documented medication instructions (demo)", record.medication_instructions);
+    addBlock("Care notes & advice", record.care_notes);
+    if (record.follow_up_date) {
+        addBlock("Scheduled follow-up", record.follow_up_date);
+    }
+    preview.append(notice);
+}
+
+function renderHistory(records) {
+    const container = $("worker-care-plan-history");
+    if (!container) return;
+    container.replaceChildren();
+
+    if (!Array.isArray(records) || !records.length) {
+        const empty = document.createElement("p");
+        empty.className = "empty-state";
+        empty.textContent = "No consultation records saved for this patient yet.";
+        container.append(empty);
+        renderSummaryPreview(null);
+        return;
+    }
+
+    renderSummaryPreview(records[0]);
+
+    records.forEach((rec) => {
+        const card = document.createElement("article");
+        card.className = "wa-list-card";
+
+        const heading = document.createElement("h4");
+        heading.textContent = `${new Date(rec.created_at).toLocaleDateString()} · Follow-up: ${rec.follow_up_date || "Not scheduled"}`;
+
+        const sym = document.createElement("p");
+        sym.textContent = `Symptoms: ${rec.reported_symptoms}`;
+
+        const exp = document.createElement("p");
+        exp.textContent = `Report explanation: ${rec.report_explanation}`;
+
+        const med = document.createElement("p");
+        med.textContent = `Medication instructions: ${rec.medication_instructions}`;
+
+        const notes = document.createElement("p");
+        notes.textContent = `Care notes: ${rec.care_notes}`;
+
+        const printBtn = document.createElement("button");
+        printBtn.type = "button";
+        printBtn.className = "secondary-button";
+        printBtn.textContent = "Load summary & print";
+        printBtn.addEventListener("click", () => {
+            renderSummaryPreview(rec);
+            window.print();
+        });
+
+        card.append(heading, sym, exp, med, notes, printBtn);
+        container.append(card);
+    });
+}
+
+async function populatePatientSelector(preferredPatientId = null) {
+    const select = $("care-plan-patient-select");
+    if (!select) return;
+
+    try {
+        const patients = await apiRequest("/worker/patients");
+        select.replaceChildren();
+
+        if (!Array.isArray(patients) || !patients.length) {
+            const opt = document.createElement("option");
+            opt.value = "";
+            opt.textContent = "No consented assigned patients available";
+            select.append(opt);
+            selectedPatient = null;
+            renderHistory([]);
+            return;
+        }
+
+        patients.forEach((p) => {
+            const opt = document.createElement("option");
+            opt.value = p.patient_id;
+            opt.textContent = `${p.full_name} (${p.email})`;
+            opt.dataset.patientName = p.full_name;
+            select.append(opt);
+        });
+
+        const targetId =
+            preferredPatientId && patients.some((p) => p.patient_id === preferredPatientId)
+                ? preferredPatientId
+                : patients[0].patient_id;
+
+        select.value = targetId;
+        const chosenOpt = select.selectedOptions[0];
+        selectedPatient = {
+            id: targetId,
+            name: chosenOpt?.dataset.patientName || "Patient",
+        };
+        await loadPatientConsultations(targetId);
+    } catch (error) {
+        setStatus(error.message || "Unable to load consented patients.", true);
+    }
+}
+
+async function loadPatientConsultations(patientId) {
+    if (!patientId) return;
+    setStatus("Loading consultation history...");
+    try {
+        const records = await apiRequest(
+            `/consultations/patient/${encodeURIComponent(patientId)}`
+        );
+        renderHistory(records);
+        setStatus(`Loaded ${records.length} consultation record(s).`);
+    } catch (error) {
+        setStatus(error.message || "Unable to load consultations.", true);
+    }
+}
+
+export function openWorkerCarePlanForPatient(patientId, patientName) {
+    selectedPatient = { id: patientId, name: patientName || "Patient" };
+    const select = $("care-plan-patient-select");
+    if (select && [...select.options].some((o) => o.value === patientId)) {
+        select.value = patientId;
+        loadPatientConsultations(patientId);
+    } else {
+        populatePatientSelector(patientId);
+    }
+}
+
+export function initializeWorkerCarePlan() {
+    const form = $("worker-care-plan-form");
+    const select = $("care-plan-patient-select");
+    const printBtn = $("care-plan-print-button");
+
+    if (!form || form.dataset.initialized === "true") return;
+    form.dataset.initialized = "true";
+
+    select?.addEventListener("change", () => {
+        const id = select.value;
+        const name = select.selectedOptions[0]?.dataset.patientName || "Patient";
+        selectedPatient = id ? { id, name } : null;
+        if (id) {
+            loadPatientConsultations(id);
+        } else {
+            renderHistory([]);
+        }
+    });
+
+    printBtn?.addEventListener("click", () => {
+        window.print();
+    });
+
+    form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const patientId = select?.value || selectedPatient?.id;
+        if (!patientId) {
+            setStatus("Please select a consented patient first.", true);
+            return;
+        }
+
+        const payload = {
+            patient_id: patientId,
+            language: $("care-plan-language")?.value || "en",
+            reported_symptoms: $("care-plan-symptoms")?.value.trim() || "",
+            report_explanation: $("care-plan-explanation")?.value.trim() || "",
+            medication_instructions: $("care-plan-medications")?.value.trim() || "",
+            care_notes: $("care-plan-notes")?.value.trim() || "",
+            follow_up_date: $("care-plan-followup")?.value || null,
+        };
+
+        try {
+            setStatus("Saving consultation & care plan...");
+            await apiRequest("/consultations", {
+                method: "POST",
+                body: JSON.stringify(payload),
+            });
+            form.reset();
+            if ($("care-plan-language")) {
+                $("care-plan-language").value = payload.language;
+            }
+            setStatus("Consultation & care plan saved for the patient.");
+            await loadPatientConsultations(patientId);
+        } catch (error) {
+            setStatus(error.message || "Failed to save consultation.", true);
+        }
+    });
+
+    document.addEventListener("careconnect:worker-care-plan-open", () => {
+        populatePatientSelector(selectedPatient?.id || null);
+    });
+
+    populatePatientSelector();
+}

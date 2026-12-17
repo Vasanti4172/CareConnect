@@ -230,6 +230,7 @@
                 <button class="nav-link" data-page="worker-dashboard" data-role="healthcare_worker">⌂ <span>Dashboard</span></button>
                 <button class="nav-link" data-page="worker-notifications" data-role="healthcare_worker">🔔 <span>Caregiver Notifications</span></button>
                 <button class="nav-link" data-page="worker-content" data-role="healthcare_worker">📚 <span>Health Content</span></button>
+                <button class="nav-link" data-page="worker-care-plan" data-role="healthcare_worker">🩺 <span>Consultation & Care Plan</span></button>
 
                 <button class="nav-link" data-page="admin-dashboard" data-role="admin"><span>Dashboard</span></button>
                 <button class="nav-link" data-page="admin-users" data-role="admin"><span>User Management</span></button>
@@ -357,6 +358,16 @@
 
                 <div id="recent-documents" class="document-list">
                     <p class="empty-state">Your documents will appear here.</p>
+                </div>
+                <div class="section-heading">
+                    <div>
+                        <h2>Care summaries from your healthcare team</h2>
+                        <p>Read-only consultation notes, report explanations, and care instructions shared with you.</p>
+                    </div>
+                </div>
+
+                <div id="dashboard-consultations-list" class="knowledge-results" aria-live="polite">
+                    <p class="empty-state">Your care summaries will appear here.</p>
                 </div>
             </section>
 
@@ -997,7 +1008,70 @@
                     <div id="worker-content-list" class="wa-list"></div>
                 </section>
             </section>
+            <!-- WORKER CONSULTATION & CARE PLAN -->
+            <section id="page-worker-care-plan" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Healthcare worker workspace</p>
+                        <h2>Consultation & Care Plan</h2>
+                        <p>Document report explanations, care instructions, follow-ups, and demo medication instructions for consented assigned patients.</p>
+                    </div>
+                    <button type="button" class="secondary-button" data-go="worker-dashboard">← Back to Dashboard</button>
+                </div>
 
+                <div class="alert" role="note">
+                    <strong>Demo &amp; Care-Communication Notice:</strong> This module is for demonstration and care communication only—not an independent medical prescription or diagnosis. Always confirm medicines and doses with an authorized clinician.
+                </div>
+
+                <p id="worker-care-plan-status" class="wa-status" role="status" aria-live="polite"></p>
+
+                <section class="wa-panel">
+                    <h3>Record consultation &amp; care plan</h3>
+                    <form id="worker-care-plan-form" class="admin-form">
+                        <label for="care-plan-patient-select">Consented assigned patient</label>
+                        <select id="care-plan-patient-select" required></select>
+
+                        <label for="care-plan-language">Summary language</label>
+                        <select id="care-plan-language" required>
+                            <option value="en">English</option>
+                            <option value="te">తెలుగు</option>
+                            <option value="hi">हिन्दी</option>
+                        </select>
+
+                        <label for="care-plan-symptoms">Reported symptoms &amp; observations</label>
+                        <textarea id="care-plan-symptoms" rows="2" maxlength="2000" required placeholder="Symptoms reported by patient or observed during visit"></textarea>
+
+                        <label for="care-plan-explanation">Simple-language report explanation</label>
+                        <textarea id="care-plan-explanation" rows="3" maxlength="4000" required placeholder="Explain lab/diagnostic report findings in easy-to-understand terms"></textarea>
+
+                        <label for="care-plan-medications">Digital medication instructions (demo — documented from authorized prescription)</label>
+                        <textarea id="care-plan-medications" rows="3" maxlength="4000" required placeholder="Medicine name, schedule, duration, and instructions"></textarea>
+
+                        <label for="care-plan-notes">Care notes &amp; general advice</label>
+                        <textarea id="care-plan-notes" rows="3" maxlength="4000" required placeholder="Hydration, rest, warning signs, and general care guidance"></textarea>
+
+                        <label for="care-plan-followup">Follow-up date (optional)</label>
+                        <input id="care-plan-followup" type="date">
+
+                        <div class="action-row">
+                            <button type="submit" class="wa-button">Save consultation &amp; care plan</button>
+                            <button id="care-plan-print-button" type="button" class="secondary-button">Print summary</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="wa-panel">
+                    <h3>Printable care summary preview (Demo)</h3>
+                    <div id="worker-care-plan-preview" class="wa-list-card">
+                        <p class="empty-state">Save or select a consultation to preview a printable demo care summary.</p>
+                    </div>
+                </section>
+
+                <section class="wa-panel">
+                    <h3>Saved consultations for this patient</h3>
+                    <div id="worker-care-plan-history" class="wa-list"></div>
+                </section>
+            </section>
             <!-- ADMIN PAGES -->
             <section id="page-admin-dashboard" class="page-section hidden">
                 <div class="wa-page-header">

@@ -19,6 +19,7 @@ import { initializeCareTeamAdmin } from "../modules/care-team-admin.js";
 import { initializeCareTeamPatient } from "../modules/care-team-patient.js";
 import { initializeFacilities } from "../modules/facilities.js";
 import { initializeCaregiverNotifications } from "../modules/caregiver-notifications.js";
+import { initializeWorkerCarePlan } from "../modules/worker-care-plan.js";
 
 // ============================================
 // CARECONNECT - APPLICATION CORE
@@ -40,6 +41,7 @@ const pageTitles = {
     "worker-dashboard": "Worker Dashboard",
     "worker-notifications": "Caregiver Notifications",
     "worker-content": "Health Content",
+    "worker-care-plan": "Consultation & Care Plan",
     "admin-dashboard": "Admin Dashboard",
     "admin-users": "User Management",
     "admin-approvals": "Registration Approvals",
@@ -62,6 +64,7 @@ const allowedPagesByRole = {
         "worker-dashboard",
         "worker-notifications",
         "worker-content",
+        "worker-care-plan",
         "profile"
     ],
     admin: [
@@ -136,6 +139,8 @@ function showPage(pageName) {
         document.dispatchEvent(new Event("careconnect:worker-notifications-open"));
     } else if (pageName === "worker-content") {
         document.dispatchEvent(new Event("careconnect:worker-content-open"));
+    } else if (pageName === "worker-care-plan") {
+        document.dispatchEvent(new Event("careconnect:worker-care-plan-open"));
     }
 }
 
@@ -385,6 +390,7 @@ function initializeApplication(user) {
     ) {
         initializeWorker();
         initializeWorkerContent();
+        initializeWorkerCarePlan();
         initializeCaregiverNotifications("healthcare_worker");
     } else if (user.role === "admin") {
         initializeAdmin();

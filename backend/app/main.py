@@ -31,6 +31,12 @@ from app.routers import voice
 from app.routers import health_content
 from app.routers import caregiver_notifications, facilities, password_reset
 
+# Import models before initializing database metadata.
+from app.models import User  # noqa: F401
+from app.models.worker_patient_access import WorkerPatientAccess  # noqa: F401
+from app.models.consultation import ConsultationRecord  # noqa: F401
+from app.routers import caregiver_notifications, facilities, password_reset, consultations
+
 FRONTEND_DIR = Path(__file__).resolve().parents[2] / "frontend"
 
 
@@ -98,7 +104,7 @@ app.include_router(
     prefix=settings.API_V1_PREFIX,
 )
 app.include_router(care_team.router, prefix=settings.API_V1_PREFIX)
-
+app.include_router(consultations.router, prefix=settings.API_V1_PREFIX)
 
 @app.get("/")
 def root():
