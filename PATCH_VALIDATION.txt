@@ -1,0 +1,11 @@
+Static validation performed against the merged Last.zip + patch tree:
+- Python compileall: PASS
+- backend/create_admin.py syntax: PASS
+- Node --check for every frontend JavaScript file in merged project: PASS
+- Relative JavaScript import resolution: PASS
+- Duplicate HTML IDs: NONE
+- Provider API keys in frontend source: NONE
+- Care-team imports corrected to app.models paths
+- New provider schemas accept EN/TE/HI/TA/ML
+
+Live FastAPI import and live API/provider calls were not completed in this build environment because the sandbox does not have all project dependencies (including pwdlib and psycopg) or the user's database/provider credentials. The user's virtual environment must have backend/requirements.txt installed, and real Sarvam/Google API credentials are required for provider tests.

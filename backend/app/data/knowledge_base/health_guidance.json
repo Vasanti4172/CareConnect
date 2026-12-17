@@ -1,0 +1,898 @@
+
+[
+  {
+    "id": "guidance_handwashing_001",
+    "topic": "handwashing",
+    "keywords": [
+      "handwashing",
+      "hand hygiene",
+      "washing hands",
+      "soap",
+      "చేతులు కడుక్కోవడం",
+      "చేతుల పరిశుభ్రత",
+      "हाथ धोना",
+      "हाथों की स्वच्छता"
+    ],
+    "title": {
+      "en": "🤲 Handwashing and hand hygiene",
+      "te": "🤲 చేతులు కడుక్కోవడం మరియు చేతుల పరిశుభ్రత",
+      "hi": "🤲 हाथ धोना और हाथों की स्वच्छता"
+    },
+    "summary": {
+      "en": "Cleaning hands with soap and water helps reduce the spread of germs and infections.",
+      "te": "సబ్బు మరియు నీటితో చేతులు కడుక్కోవడం వల్ల సూక్ష్మక్రిములు మరియు అంటువ్యాధుల వ్యాప్తి తగ్గుతుంది.",
+      "hi": "साबुन और पानी से हाथों को साफ करना कीटाणुओं और संक्रमणों के प्रसार को कम करने में मदद करता है।"
+    },
+    "key_points": {
+      "en": [
+        "Wash hands before preparing food and before eating or feeding someone.",
+        "Wash hands after using the toilet.",
+        "Use soap and water and clean all parts of your hands."
+      ],
+      "te": [
+        "ఆహారం తయారు చేసే ముందు మరియు తినే ముందు లేదా ఇతరులకు ఆహారం పెట్టే ముందు చేతులు కడుక్కోండి.",
+        "మరుగుదొడ్డి ఉపయోగించిన తర్వాత చేతులు కడుక్కోండి.",
+        "సబ్బు మరియు నీటితో చేతుల అన్ని భాగాలను శుభ్రం చేయండి."
+      ],
+      "hi": [
+        "खाना बनाने से पहले और खाने से पहले या किसी को खिलाने से पहले हाथ धोएं।",
+        "शौचालय का उपयोग करने के बाद हाथ धोएं।",
+        "साबुन और पानी से हाथों के सभी हिस्सों को अच्छी तरह साफ करें।"
+      ]
+    },
+    "sources": [
+      {
+        "title": "WHO Community Hand Hygiene Guidelines",
+        "url": "https://www.who.int/publications/i/item/9789240116559"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "rejected",
+    "reviewed_at": null,
+    "published": false,
+    "reviewed_by": "f6dc48de-5986-46fe-8efd-b33069e6cd6d",
+    "reviewer_note": null
+  },
+  {
+    "id": "guidance_safe_water_001",
+    "topic": "safe_water",
+    "keywords": [
+      "safe water",
+      "drinking water",
+      "water storage",
+      "clean water",
+      "తాగునీరు",
+      "శుభ్రమైన నీరు",
+      "सुरक्षित पानी"
+    ],
+    "title": {
+      "en": "🚰 Safe drinking water",
+      "te": "🚰 సురక్షితమైన తాగునీరు",
+      "hi": "🚰 सुरक्षित पीने का पानी"
+    },
+    "summary": {
+      "en": "Unsafe drinking water can spread diseases. Safe collection, storage and handling of drinking water are important.",
+      "te": "సురక్షితం కాని తాగునీటి వల్ల వ్యాధులు వ్యాపించవచ్చు. తాగునీటిని సురక్షితంగా సేకరించడం, నిల్వ చేయడం మరియు ఉపయోగించడం ముఖ్యం.",
+      "hi": "असुरक्षित पीने के पानी से बीमारियां फैल सकती हैं। पीने के पानी का सुरक्षित संग्रह, भंडारण और उपयोग महत्वपूर्ण है।"
+    },
+    "key_points": {
+      "en": [
+        "Use a safe drinking-water source.",
+        "Keep drinking water in a clean, covered container.",
+        "Handle stored water carefully to avoid contamination."
+      ],
+      "te": [
+        "సురక్షితమైన తాగునీటి వనరును ఉపయోగించండి.",
+        "తాగునీటిని శుభ్రమైన, మూత ఉన్న పాత్రలో నిల్వ చేయండి.",
+        "నిల్వ చేసిన నీరు కలుషితం కాకుండా జాగ్రత్తగా ఉపయోగించండి."
+      ],
+      "hi": [
+        "पीने के लिए सुरक्षित पानी के स्रोत का उपयोग करें।",
+        "पीने के पानी को साफ और ढके हुए बर्तन में रखें।",
+        "पानी को दूषित होने से बचाने के लिए उसे सावधानी से निकालें और उपयोग करें।"
+      ]
+    },
+    "sources": [
+      {
+        "title": "WHO Drinking-water Fact Sheet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+      },
+      {
+        "title": "WHO Household Water Collection and Storage Practices",
+        "url": "https://www.who.int/"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "guidance_diarrhoea_prevention_001",
+    "topic": "diarrhoea_prevention",
+    "keywords": [
+      "diarrhoea prevention",
+      "diarrhea prevention",
+      "prevent diarrhoea",
+      "hygiene",
+      "విరేచనాల నివారణ",
+      "दस्त से बचाव"
+    ],
+    "title": {
+      "en": "🤢 Preventing diarrhoeal diseases",
+      "te": "🤢 విరేచనాల నివారణ",
+      "hi": "🤢 दस्त से बचाव"
+    },
+    "summary": {
+      "en": "Safe drinking water, sanitation, handwashing and safe food handling help reduce the spread of diarrhoeal diseases.",
+      "te": "సురక్షితమైన తాగునీరు, పారిశుధ్యం, చేతులు కడుక్కోవడం మరియు ఆహారాన్ని సురక్షితంగా నిర్వహించడం వల్ల విరేచనాల వ్యాప్తి తగ్గుతుంది.",
+      "hi": "सुरक्षित पीने का पानी, स्वच्छता, हाथ धोना और भोजन को साफ तरीके से संभालना दस्त के फैलाव को कम करने में मदद करता है।"
+    },
+    "key_points": {
+      "en": [
+        "Use safe drinking water.",
+        "Wash hands with soap at important times.",
+        "Handle and prepare food hygienically.",
+        "Use proper sanitation."
+      ],
+      "te": [
+        "సురక్షితమైన తాగునీటిని ఉపయోగించండి.",
+        "ముఖ్యమైన సమయాల్లో సబ్బుతో చేతులు కడుక్కోండి.",
+        "ఆహారాన్ని పరిశుభ్రంగా తయారు చేసి నిర్వహించండి.",
+        "సరైన పారిశుధ్య పద్ధతులను పాటించండి."
+      ],
+      "hi": [
+        "पीने के लिए सुरक्षित पानी का उपयोग करें।",
+        "जरूरी समय पर साबुन से हाथ धोएं।",
+        "भोजन को साफ तरीके से तैयार करें और संभालें।",
+        "स्वच्छ शौचालय और उचित सफाई की व्यवस्था अपनाएं।"
+      ]
+    },
+    "sources": [
+      {
+        "title": "WHO Diarrhoeal Disease Fact Sheet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "guidance_food_hygiene_001",
+    "topic": "food_safety",
+    "keywords": [
+      "food hygiene",
+      "clean cooking",
+      "food storage",
+      "ఆహార పరిశుభ్రత",
+      "ఆహారం నిల్వ",
+      "खाद्य स्वच्छता",
+      "भोजन का भंडारण"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/food-safety"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "🍲 Safer food preparation at home",
+      "te": "🍲 ఇంట్లో ఆహారాన్ని సురక్షితంగా తయారు చేయడం",
+      "hi": "🍲 घर में भोजन को सुरक्षित तरीके से तैयार करना"
+    },
+    "summary": {
+      "en": "Simple food-safety habits help reduce infections from contaminated food and water.",
+      "te": "ఆహారం మరియు నీరు కలుషితం కాకుండా చూసుకోవడం వల్ల వాటి ద్వారా వచ్చే ఇన్ఫెక్షన్ల ప్రమాదం తగ్గుతుంది.",
+      "hi": "भोजन और पानी को दूषित होने से बचाने की अच्छी आदतें संक्रमण के खतरे को कम करती हैं।"
+    },
+    "key_points": {
+      "en": [
+        "Wash hands before cooking and eating.",
+        "Use safe water and clean utensils.",
+        "Separate raw foods from cooked foods.",
+        "Cook food thoroughly and store it safely.",
+        "Avoid spoiled or uncovered food."
+      ],
+      "te": [
+        "వంట చేసే ముందు మరియు భోజనం చేసే ముందు చేతులు కడుక్కోండి.",
+        "సురక్షితమైన నీరు మరియు శుభ్రమైన వంట పాత్రలను ఉపయోగించండి.",
+        "పచ్చి ఆహార పదార్థాలను వండిన ఆహారం నుంచి వేరుగా ఉంచండి.",
+        "ఆహారాన్ని పూర్తిగా ఉడికించి సురక్షితంగా నిల్వ చేయండి.",
+        "పాడైన లేదా మూత లేకుండా ఉంచిన ఆహారాన్ని తినవద్దు."
+      ],
+      "hi": [
+        "खाना बनाने और खाने से पहले हाथ धोएं।",
+        "सुरक्षित पानी और साफ बर्तनों का उपयोग करें।",
+        "कच्चे भोजन को पके हुए भोजन से अलग रखें।",
+        "भोजन को अच्छी तरह पकाएं और सुरक्षित तरीके से रखें।",
+        "खराब या खुला रखा हुआ भोजन न खाएं।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_mosquito_control_001",
+    "topic": "mosquito_prevention",
+    "keywords": [
+      "mosquito control",
+      "stagnant water",
+      "mosquito breeding",
+      "దోమల నివారణ",
+      "దోమలు",
+      "నిల్వ నీరు",
+      "मच्छर नियंत्रण",
+      "रुका हुआ पानी"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "🦟 Reduce mosquito breeding around the home",
+      "te": "🦟 ఇంటి పరిసరాల్లో దోమల పెరుగుదలను నివారించండి",
+      "hi": "🦟 घर के आसपास मच्छरों को पनपने से रोकें"
+    },
+    "summary": {
+      "en": "Mosquitoes that spread dengue and other illnesses can breed in water-holding containers around homes.",
+      "te": "డెంగ్యూ వంటి వ్యాధులను వ్యాప్తి చేసే దోమలు ఇంటి చుట్టూ నీరు నిల్వ ఉండే పాత్రల్లో పెరుగుతాయి.",
+      "hi": "डेंगू जैसी बीमारियां फैलाने वाले मच्छर घर के आसपास पानी जमा करने वाले बर्तनों में पनप सकते हैं।"
+    },
+    "key_points": {
+      "en": [
+        "Empty, scrub or cover water containers regularly.",
+        "Remove discarded items that collect rainwater.",
+        "Use window screens, suitable repellents and protective clothing.",
+        "Use mosquito nets where appropriate.",
+        "Follow local health-worker advice during outbreaks."
+      ],
+      "te": [
+        "నీరు నిల్వ ఉండే పాత్రలను క్రమం తప్పకుండా ఖాళీ చేసి, శుభ్రం చేసి లేదా మూత పెట్టండి.",
+        "వర్షపు నీరు నిల్వ ఉండే పనికిరాని వస్తువులను తొలగించండి.",
+        "కిటికీలకు జల్లెడలు అమర్చండి. తగిన దోమల నివారణ పదార్థాలు మరియు రక్షణ దుస్తులు ఉపయోగించండి.",
+        "అవసరమైనప్పుడు దోమతెరలు ఉపయోగించండి.",
+        "వ్యాధులు వ్యాప్తి చెందుతున్న సమయంలో స్థానిక ఆరోగ్య కార్యకర్తల సూచనలు పాటించండి."
+      ],
+      "hi": [
+        "पानी जमा करने वाले बर्तनों को नियमित रूप से खाली करें, साफ करें या ढककर रखें।",
+        "बारिश का पानी जमा करने वाली बेकार वस्तुओं को हटा दें।",
+        "खिड़कियों पर जाली लगाएं और उपयुक्त मच्छर भगाने वाले साधनों तथा सुरक्षात्मक कपड़ों का उपयोग करें।",
+        "जहां जरूरी हो वहां मच्छरदानी का उपयोग करें।",
+        "बीमारी फैलने के दौरान स्थानीय स्वास्थ्यकर्मियों की सलाह मानें।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_heat_safety_001",
+    "topic": "heat_health",
+    "keywords": [
+      "heat safety",
+      "hot weather",
+      "heat wave safety",
+      "వడదెబ్బ నివారణ",
+      "ఎండలో జాగ్రత్తలు",
+      "గాలివేడి",
+      "गर्मी से बचाव",
+      "लू से बचाव"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/heatwaves"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "☀️ Stay safer during hot weather",
+      "te": "☀️ ఎండ తీవ్రంగా ఉన్నప్పుడు జాగ్రత్తలు పాటించండి",
+      "hi": "☀️ तेज गर्मी के मौसम में सुरक्षित रहें"
+    },
+    "summary": {
+      "en": "Heat can cause serious illness, especially for outdoor workers, older adults, infants and people with existing health conditions.",
+      "te": "అధిక వేడి వల్ల తీవ్రమైన అనారోగ్యం కలగవచ్చు. ముఖ్యంగా బయట పనిచేసేవారు, వృద్ధులు, చిన్న పిల్లలు మరియు ఆరోగ్య సమస్యలు ఉన్నవారు జాగ్రత్తగా ఉండాలి.",
+      "hi": "अधिक गर्मी से गंभीर बीमारी हो सकती है। बाहर काम करने वाले लोगों, बुजुर्गों, छोटे बच्चों और पहले से स्वास्थ्य समस्याओं वाले लोगों को विशेष सावधानी रखनी चाहिए।"
+    },
+    "key_points": {
+      "en": [
+        "Drink water regularly and do not wait until very thirsty.",
+        "Take breaks in shade or a cool place.",
+        "Avoid heavy work during the hottest hours when possible.",
+        "Wear light, loose clothing.",
+        "Check on older neighbours and people living alone.",
+        "Get emergency help for collapse, confusion or seizures."
+      ],
+      "te": [
+        "దాహం వేసే వరకు వేచి ఉండకుండా క్రమం తప్పకుండా నీరు తాగండి.",
+        "నీడలో లేదా చల్లని ప్రదేశంలో విశ్రాంతి తీసుకోండి.",
+        "వీలైతే అత్యధిక ఎండ సమయంలో కష్టమైన పనులు చేయకండి.",
+        "తేలికైన, వదులుగా ఉండే దుస్తులు ధరించండి.",
+        "వృద్ధులు మరియు ఒంటరిగా నివసించే వారి ఆరోగ్యం గురించి తెలుసుకోండి.",
+        "స్పృహ కోల్పోవడం, గందరగోళం లేదా మూర్ఛలు వస్తే వెంటనే అత్యవసర వైద్య సహాయం పొందండి."
+      ],
+      "hi": [
+        "नियमित रूप से पानी पिएं। बहुत प्यास लगने का इंतजार न करें।",
+        "छायादार या ठंडी जगह पर आराम करें।",
+        "संभव हो तो दिन के सबसे गर्म समय में भारी काम न करें।",
+        "हल्के और ढीले कपड़े पहनें।",
+        "बुजुर्ग पड़ोसियों और अकेले रहने वाले लोगों का हाल पूछें।",
+        "बेहोशी, भ्रम या दौरे पड़ने पर तुरंत आपातकालीन चिकित्सा सहायता लें।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_pregnancy_care_001",
+    "topic": "maternal_health",
+    "keywords": [
+      "pregnancy care",
+      "antenatal",
+      "pregnant women",
+      "గర్భిణీ సంరక్షణ",
+      "గర్భధారణ",
+      "गर्भावस्था देखभाल",
+      "गर्भवती महिला"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/maternal-health"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "🤰 Pregnancy care and birth preparedness",
+      "te": "🤰 గర్భధారణ సమయంలో సంరక్షణ మరియు ప్రసవానికి సిద్ధం కావడం",
+      "hi": "🤰 गर्भावस्था की देखभाल और प्रसव की तैयारी"
+    },
+    "summary": {
+      "en": "Care during pregnancy, childbirth and after birth should be provided by trained health professionals.",
+      "te": "గర్భధారణ సమయంలో, ప్రసవ సమయంలో మరియు ప్రసవం తర్వాత శిక్షణ పొందిన ఆరోగ్య నిపుణుల సంరక్షణ పొందాలి.",
+      "hi": "गर्भावस्था, प्रसव और प्रसव के बाद प्रशिक्षित स्वास्थ्यकर्मियों से देखभाल प्राप्त करना जरूरी है।"
+    },
+    "key_points": {
+      "en": [
+        "Register for antenatal care early at a health facility.",
+        "Attend check-ups and recommended tests.",
+        "Discuss nutrition, supplements and vaccinations with the health worker.",
+        "Plan transport and the place of birth.",
+        "Seek urgent care for bleeding, convulsions, severe headache or difficulty breathing."
+      ],
+      "te": [
+        "వీలైనంత త్వరగా ఆరోగ్య కేంద్రంలో గర్భధారణ సంరక్షణ కోసం నమోదు చేసుకోండి.",
+        "క్రమం తప్పకుండా వైద్య పరీక్షలు మరియు సూచించిన పరీక్షలకు హాజరుకండి.",
+        "పోషకాహారం, సప్లిమెంట్లు మరియు టీకాల గురించి ఆరోగ్య కార్యకర్తతో మాట్లాడండి.",
+        "ప్రసవం జరిగే ప్రదేశం మరియు అక్కడికి వెళ్లే రవాణా ఏర్పాట్లు ముందుగానే చేసుకోండి.",
+        "రక్తస్రావం, మూర్ఛలు, తీవ్రమైన తలనొప్పి లేదా శ్వాస తీసుకోవడంలో ఇబ్బంది ఉంటే వెంటనే వైద్య సహాయం పొందండి."
+      ],
+      "hi": [
+        "गर्भावस्था की देखभाल के लिए जल्द से जल्द स्वास्थ्य केंद्र में पंजीकरण कराएं।",
+        "नियमित जांच और सुझाए गए परीक्षण करवाएं।",
+        "पोषण, सप्लीमेंट और टीकाकरण के बारे में स्वास्थ्यकर्मी से बात करें।",
+        "प्रसव के स्थान और वहां पहुंचने के लिए परिवहन की योजना पहले से बनाएं।",
+        "रक्तस्राव, दौरे, तेज सिरदर्द या सांस लेने में कठिनाई होने पर तुरंत चिकित्सा सहायता लें।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_child_feeding_001",
+    "topic": "child_health",
+    "keywords": [
+      "child nutrition",
+      "infant feeding",
+      "breastfeeding",
+      "పిల్లల పోషణ",
+      "శిశు ఆహారం",
+      "తల్లిపాలు",
+      "बच्चों का पोषण",
+      "शिशु आहार",
+      "स्तनपान"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/infant-and-young-child-feeding"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "🍼 Infant and young child feeding",
+      "te": "🍼 శిశువులు మరియు చిన్న పిల్లలకు ఆహారం ఇవ్వడం",
+      "hi": "🍼 शिशुओं और छोटे बच्चों का पोषण"
+    },
+    "summary": {
+      "en": "Good feeding practices support growth and development during early childhood.",
+      "te": "మంచి ఆహారపు అలవాట్లు చిన్న పిల్లల ఎదుగుదలకు మరియు అభివృద్ధికి సహాయపడతాయి.",
+      "hi": "अच्छी भोजन संबंधी आदतें छोटे बच्चों की वृद्धि और विकास में मदद करती हैं।"
+    },
+    "key_points": {
+      "en": [
+        "Give only breast milk for the first six months, as recommended by WHO.",
+        "From around six months, introduce safe, age-appropriate complementary foods.",
+        "Continue breastfeeding up to two years or beyond.",
+        "Offer a variety of nutritious foods with suitable texture and frequency.",
+        "Ask a health worker about poor feeding or growth concerns."
+      ],
+      "te": [
+        "WHO సూచనల ప్రకారం మొదటి ఆరు నెలలు శిశువుకు తల్లిపాలు మాత్రమే ఇవ్వండి.",
+        "సుమారు ఆరు నెలల వయస్సు నుంచి వయస్సుకు తగిన సురక్షితమైన అదనపు ఆహారాన్ని ప్రారంభించండి.",
+        "రెండు సంవత్సరాల వరకు లేదా అంతకంటే ఎక్కువ కాలం తల్లిపాలు ఇవ్వడం కొనసాగించండి.",
+        "వయస్సుకు తగిన మెత్తదనం మరియు పరిమాణంలో వివిధ పోషకాహార పదార్థాలు ఇవ్వండి.",
+        "పిల్లవాడు సరిగా తినకపోతే లేదా ఎదుగుదలపై ఆందోళన ఉంటే ఆరోగ్య కార్యకర్తను సంప్రదించండి."
+      ],
+      "hi": [
+        "WHO की सलाह के अनुसार पहले छह महीनों तक शिशु को केवल मां का दूध दें।",
+        "लगभग छह महीने की उम्र से सुरक्षित और उम्र के अनुसार उपयुक्त पूरक आहार शुरू करें।",
+        "दो साल या उससे अधिक समय तक स्तनपान जारी रखें।",
+        "उम्र के अनुसार सही बनावट और मात्रा में अलग-अलग पौष्टिक भोजन दें।",
+        "बच्चे के ठीक से न खाने या विकास को लेकर चिंता होने पर स्वास्थ्यकर्मी से सलाह लें।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_vaccination_001",
+    "topic": "immunization",
+    "keywords": [
+      "vaccination",
+      "immunization schedule",
+      "vaccine card",
+      "టీకాలు",
+      "టీకాల కార్డు",
+      "टीकाकरण",
+      "टीके का कार्ड"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/vaccines-and-immunization"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "💉 Keep vaccinations up to date",
+      "te": "💉 టీకాలను సకాలంలో వేయించుకోండి",
+      "hi": "💉 टीकाकरण समय पर करवाएं"
+    },
+    "summary": {
+      "en": "Vaccines help protect children and adults from serious infectious diseases. The recommended schedule depends on age and local national guidance.",
+      "te": "టీకాలు పిల్లలను మరియు పెద్దలను తీవ్రమైన అంటువ్యాధుల నుంచి రక్షించడంలో సహాయపడతాయి. ఏ వయస్సులో ఏ టీకా వేయించుకోవాలో జాతీయ మార్గదర్శకాలను అనుసరించాలి.",
+      "hi": "टीके बच्चों और वयस्कों को गंभीर संक्रामक बीमारियों से बचाने में मदद करते हैं। टीकाकरण का समय उम्र और राष्ट्रीय दिशानिर्देशों पर निर्भर करता है।"
+    },
+    "key_points": {
+      "en": [
+        "Keep the vaccination card safe and bring it to each visit.",
+        "Ask the government health centre about missed or due doses.",
+        "Do not assume a missed dose means the schedule must be abandoned.",
+        "Ask a health worker about expected reactions and when to seek help."
+      ],
+      "te": [
+        "టీకాల కార్డును భద్రంగా ఉంచి ప్రతి ఆరోగ్య కేంద్ర సందర్శనకు తీసుకెళ్లండి.",
+        "మిస్ అయిన లేదా వేయించుకోవాల్సిన టీకాల గురించి ప్రభుత్వ ఆరోగ్య కేంద్రంలో అడగండి.",
+        "ఒక టీకా మిస్ అయితే మిగిలిన టీకాలు వేయించుకోవడం ఆపవద్దు; ఆరోగ్య కార్యకర్తను సంప్రదించండి.",
+        "టీకా తర్వాత సాధారణంగా వచ్చే ప్రతిచర్యలు మరియు ఎప్పుడు వైద్య సహాయం పొందాలో ఆరోగ్య కార్యకర్తను అడగండి."
+      ],
+      "hi": [
+        "टीकाकरण कार्ड सुरक्षित रखें और हर स्वास्थ्य केंद्र की यात्रा पर साथ ले जाएं।",
+        "छूटी हुई या लगने वाली खुराकों के बारे में सरकारी स्वास्थ्य केंद्र से पूछें।",
+        "एक खुराक छूट जाने का मतलब यह नहीं है कि बाकी टीकाकरण बंद कर देना चाहिए।",
+        "टीके के बाद होने वाली सामान्य प्रतिक्रियाओं और चिकित्सा सहायता की जरूरत कब पड़ती है, यह स्वास्थ्यकर्मी से पूछें।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_elder_fall_prevention_001",
+    "topic": "elderly_health",
+    "keywords": [
+      "fall prevention",
+      "older adult safety",
+      "elderly home safety",
+      "వృద్ధుల పడిపోవడం",
+      "వృద్ధుల భద్రత",
+      "बुजुर्ग गिरने से बचाव",
+      "बुजुर्गों की सुरक्षा"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/ageing"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "🏡 Make the home safer for older adults",
+      "te": "🏡 వృద్ధుల కోసం ఇంటిని మరింత సురక్షితంగా ఉంచండి",
+      "hi": "🏡 बुजुर्गों के लिए घर को सुरक्षित बनाएं"
+    },
+    "summary": {
+      "en": "Simple changes can help reduce falls and support independence for older adults.",
+      "te": "చిన్న చిన్న మార్పులు వృద్ధులు పడిపోకుండా సహాయపడతాయి మరియు వారు స్వతంత్రంగా జీవించడానికి తోడ్పడతాయి.",
+      "hi": "छोटे-छोटे बदलाव बुजुर्गों के गिरने का खतरा कम करने और उन्हें स्वतंत्र रहने में मदद कर सकते हैं।"
+    },
+    "key_points": {
+      "en": [
+        "Keep floors and walking paths clear and dry.",
+        "Provide good lighting, especially near steps and toilets.",
+        "Use stable handrails where possible.",
+        "Encourage suitable activity and regular vision checks.",
+        "Ask a health worker to review medicines that may cause dizziness."
+      ],
+      "te": [
+        "నేలపై మరియు నడిచే దారుల్లో వస్తువులు లేకుండా శుభ్రంగా, పొడిగా ఉంచండి.",
+        "ముఖ్యంగా మెట్లు మరియు మరుగుదొడ్డి దగ్గర సరైన వెలుతురు ఉండేలా చూడండి.",
+        "వీలైన చోట బలమైన పట్టుకునే రెయిలింగ్‌లను ఏర్పాటు చేయండి.",
+        "వయస్సుకు తగిన శారీరక చలనం మరియు కంటి పరీక్షలను ప్రోత్సహించండి.",
+        "తల తిరగడానికి కారణమయ్యే మందుల గురించి ఆరోగ్య కార్యకర్తతో మాట్లాడండి."
+      ],
+      "hi": [
+        "फर्श और चलने के रास्तों को साफ और सूखा रखें।",
+        "सीढ़ियों और शौचालय के पास अच्छी रोशनी रखें।",
+        "जहां संभव हो वहां मजबूत सहारे वाली रेलिंग लगाएं।",
+        "उम्र और क्षमता के अनुसार गतिविधि तथा नियमित आंखों की जांच को प्रोत्साहित करें।",
+        "चक्कर आने का कारण बन सकने वाली दवाओं की समीक्षा स्वास्थ्यकर्मी से करवाएं।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_physical_activity_001",
+    "topic": "healthy_living",
+    "keywords": [
+      "physical activity",
+      "exercise",
+      "walking",
+      "వ్యాయామం",
+      "నడక",
+      "శారీరక చలనం",
+      "शारीरिक गतिविधि",
+      "टहलना"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/physical-activity"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "🚶 Move regularly for better health",
+      "te": "🚶 మంచి ఆరోగ్యం కోసం ప్రతిరోజూ చురుకుగా ఉండండి",
+      "hi": "🚶 बेहतर स्वास्थ्य के लिए नियमित रूप से सक्रिय रहें"
+    },
+    "summary": {
+      "en": "Regular physical activity supports physical and mental health. Choose activities suitable for age, ability and health status.",
+      "te": "క్రమం తప్పకుండా శారీరక చలనం ఉండటం శరీర మరియు మానసిక ఆరోగ్యానికి మంచిది. మీ వయస్సు, సామర్థ్యం మరియు ఆరోగ్య స్థితికి తగిన కార్యకలాపాలను ఎంచుకోండి.",
+      "hi": "नियमित शारीरिक गतिविधि शरीर और मानसिक स्वास्थ्य के लिए अच्छी है। अपनी उम्र, क्षमता और स्वास्थ्य के अनुसार गतिविधियां चुनें।"
+    },
+    "key_points": {
+      "en": [
+        "Walking, household activity, cycling or active play can count.",
+        "Start gently if you have been inactive.",
+        "Reduce long periods of sitting.",
+        "Older adults can include balance and strength activities suited to their ability.",
+        "Ask a health professional before starting strenuous activity if you have health concerns."
+      ],
+      "te": [
+        "నడక, ఇంటి పనులు, సైకిల్ తొక్కడం లేదా ఆటలు కూడా శారీరక చలనంలో భాగమే.",
+        "ఇంతకు ముందు వ్యాయామం చేయకపోతే నెమ్మదిగా ప్రారంభించండి.",
+        "ఎక్కువసేపు ఒకేచోట కూర్చోవడం తగ్గించండి.",
+        "వృద్ధులు తమ సామర్థ్యానికి తగిన సమతుల్యత మరియు కండరాల బలాన్ని పెంచే కార్యకలాపాలు చేయవచ్చు.",
+        "ఆరోగ్య సమస్యలు ఉంటే కఠినమైన వ్యాయామం ప్రారంభించే ముందు వైద్య నిపుణుడిని సంప్రదించండి."
+      ],
+      "hi": [
+        "टहलना, घर के काम करना, साइकिल चलाना और सक्रिय खेल भी शारीरिक गतिविधि हैं।",
+        "यदि आप पहले सक्रिय नहीं रहे हैं तो धीरे-धीरे शुरुआत करें।",
+        "लंबे समय तक लगातार बैठे रहने से बचें।",
+        "बुजुर्ग अपनी क्षमता के अनुसार संतुलन और मांसपेशियों की ताकत बढ़ाने वाली गतिविधियां कर सकते हैं।",
+        "स्वास्थ्य संबंधी समस्याएं होने पर कठिन व्यायाम शुरू करने से पहले स्वास्थ्य विशेषज्ञ से सलाह लें।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_mental_wellbeing_001",
+    "topic": "mental_wellbeing",
+    "keywords": [
+      "mental health",
+      "stress",
+      "emotional wellbeing",
+      "మనసు ఆరోగ్యం",
+      "ఒత్తిడి",
+      "మానసిక ఆరోగ్యం",
+      "मानसिक स्वास्थ्य",
+      "तनाव"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/mental-health"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "💚 Everyday steps for mental well-being",
+      "te": "💚 మానసిక ఆరోగ్యం కోసం రోజువారీ జాగ్రత్తలు",
+      "hi": "💚 मानसिक स्वास्थ्य के लिए रोजमर्रा के उपाय"
+    },
+    "summary": {
+      "en": "Mental well-being is part of overall health. People can seek support for stress, sadness, worry or sleep problems.",
+      "te": "మానసిక ఆరోగ్యం మొత్తం ఆరోగ్యంలో ఒక ముఖ్యమైన భాగం. ఒత్తిడి, బాధ, ఆందోళన లేదా నిద్ర సమస్యలు ఉంటే సహాయం పొందవచ్చు.",
+      "hi": "मानसिक स्वास्थ्य, संपूर्ण स्वास्थ्य का एक महत्वपूर्ण हिस्सा है। तनाव, उदासी, चिंता या नींद की समस्या होने पर सहायता ली जा सकती है।"
+    },
+    "key_points": {
+      "en": [
+        "Keep regular sleep and meal routines where possible.",
+        "Stay connected with trusted family or friends.",
+        "Make time for safe activities and movement.",
+        "Speak with a health professional if distress persists or affects daily life.",
+        "If someone may harm themselves or is in immediate danger, seek urgent local help."
+      ],
+      "te": [
+        "వీలైనంత వరకు క్రమమైన నిద్ర మరియు భోజన సమయాలను పాటించండి.",
+        "నమ్మకమైన కుటుంబ సభ్యులు లేదా స్నేహితులతో మాట్లాడండి.",
+        "సురక్షితమైన కార్యకలాపాలు మరియు శారీరక చలనానికి సమయం కేటాయించండి.",
+        "మానసిక బాధ ఎక్కువకాలం కొనసాగినా లేదా రోజువారీ జీవితాన్ని ప్రభావితం చేసినా ఆరోగ్య నిపుణుడితో మాట్లాడండి.",
+        "ఎవరైనా తమకు హాని చేసుకునే ప్రమాదం ఉంటే లేదా తక్షణ ప్రమాదంలో ఉంటే వెంటనే స్థానిక అత్యవసర సహాయం పొందండి."
+      ],
+      "hi": [
+        "जहां संभव हो नियमित नींद और भोजन का समय बनाए रखें।",
+        "विश्वसनीय परिवार के सदस्यों या दोस्तों के संपर्क में रहें।",
+        "सुरक्षित गतिविधियों और शारीरिक गतिविधि के लिए समय निकालें।",
+        "यदि मानसिक परेशानी लंबे समय तक बनी रहे या रोजमर्रा के जीवन को प्रभावित करे तो स्वास्थ्य विशेषज्ञ से बात करें।",
+        "यदि किसी व्यक्ति को खुद को नुकसान पहुंचाने का खतरा हो या वह तत्काल खतरे में हो तो तुरंत स्थानीय आपातकालीन सहायता लें।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_tb_prevention_001",
+    "topic": "tuberculosis",
+    "keywords": [
+      "TB prevention",
+      "tuberculosis prevention",
+      "cough hygiene",
+      "క్షయ నివారణ",
+      "క్షయ వ్యాధి",
+      "टीबी से बचाव",
+      "तपेदिक"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/tuberculosis"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "🫁 Reduce the spread of respiratory infections and TB",
+      "te": "🫁 శ్వాసకోశ ఇన్ఫెక్షన్లు మరియు క్షయ వ్యాప్తిని తగ్గించండి",
+      "hi": "🫁 सांस से फैलने वाले संक्रमण और टीबी का प्रसार कम करें"
+    },
+    "summary": {
+      "en": "Respiratory infections can spread through the air. Early assessment and good ventilation help protect households and communities.",
+      "te": "శ్వాసకోశ ఇన్ఫెక్షన్లు గాలి ద్వారా వ్యాపించవచ్చు. ముందుగా ఆరోగ్య పరీక్ష చేయించుకోవడం మరియు గాలి ప్రసరణ ఉండేలా చూడటం కుటుంబాలను మరియు సమాజాన్ని రక్షించడంలో సహాయపడతాయి.",
+      "hi": "सांस से फैलने वाले संक्रमण हवा के माध्यम से फैल सकते हैं। समय पर जांच और अच्छी हवा की आवाजाही परिवार और समुदाय की सुरक्षा में मदद करती है।"
+    },
+    "key_points": {
+      "en": [
+        "Keep indoor spaces well ventilated.",
+        "Cover coughs and sneezes and wash hands.",
+        "Seek assessment for a cough lasting two weeks or more or other TB symptoms.",
+        "Follow health-worker instructions if diagnosed.",
+        "Do not stigmatize people receiving TB care."
+      ],
+      "te": [
+        "ఇంటి లోపల గాలి బాగా ప్రసరించేలా కిటికీలు తెరిచి ఉంచండి.",
+        "దగ్గేటప్పుడు లేదా తుమ్మేటప్పుడు నోరు, ముక్కును కప్పుకోండి మరియు చేతులు కడుక్కోండి.",
+        "రెండు వారాలు లేదా అంతకంటే ఎక్కువ కాలం దగ్గు ఉన్నా లేదా క్షయ లక్షణాలు ఉన్నా ఆరోగ్య కేంద్రంలో పరీక్ష చేయించుకోండి.",
+        "క్షయ వ్యాధి నిర్ధారణ అయితే ఆరోగ్య కార్యకర్త సూచనలను పాటించండి.",
+        "క్షయ వ్యాధికి చికిత్స పొందుతున్న వారిని వివక్షకు గురిచేయవద్దు."
+      ],
+      "hi": [
+        "घर के अंदर हवा की अच्छी आवाजाही बनाए रखें।",
+        "खांसते या छींकते समय मुंह और नाक ढकें तथा हाथ धोएं।",
+        "दो सप्ताह या उससे अधिक समय तक खांसी रहने या टीबी के अन्य लक्षण होने पर स्वास्थ्य केंद्र में जांच करवाएं।",
+        "टीबी की पुष्टि होने पर स्वास्थ्यकर्मी के निर्देशों का पालन करें।",
+        "टीबी का इलाज करा रहे लोगों के साथ भेदभाव न करें।"
+      ]
+    }
+  },
+  {
+    "id": "guidance_safe_sanitation_001",
+    "topic": "sanitation",
+    "keywords": [
+      "sanitation",
+      "toilet hygiene",
+      "waste disposal",
+      "పారిశుధ్యం",
+      "మరుగుదొడ్డి పరిశుభ్రత",
+      "వ్యర్థాల నిర్వహణ",
+      "स्वच्छता",
+      "शौचालय की सफाई",
+      "कचरा निपटान"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/india/health-topics/water-sanitation-and-hygiene-wash"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "🚻 Household sanitation and hygiene",
+      "te": "🚻 ఇంటి పారిశుధ్యం మరియు పరిశుభ్రత",
+      "hi": "🚻 घर की स्वच्छता और साफ-सफाई"
+    },
+    "summary": {
+      "en": "Safe sanitation and hygienic waste disposal help prevent the spread of infections.",
+      "te": "సురక్షితమైన పారిశుధ్య పద్ధతులు మరియు వ్యర్థాలను పరిశుభ్రంగా తొలగించడం వల్ల అంటువ్యాధుల వ్యాప్తిని నివారించవచ్చు.",
+      "hi": "सुरक्षित स्वच्छता और कचरे का सही तरीके से निपटान संक्रमणों को फैलने से रोकने में मदद करता है।"
+    },
+    "key_points": {
+      "en": [
+        "Use a clean, safe toilet where available.",
+        "Wash hands with soap after toilet use and after cleaning a child.",
+        "Dispose of child faeces safely.",
+        "Keep drinking water and food away from waste.",
+        "Keep household and community surroundings clean."
+      ],
+      "te": [
+        "అందుబాటులో ఉన్నప్పుడు శుభ్రమైన మరియు సురక్షితమైన మరుగుదొడ్డిని ఉపయోగించండి.",
+        "మరుగుదొడ్డి ఉపయోగించిన తర్వాత మరియు పిల్లలకు శుభ్రం చేసిన తర్వాత సబ్బుతో చేతులు కడుక్కోండి.",
+        "పిల్లల మలాన్ని సురక్షితంగా తొలగించండి.",
+        "తాగునీరు మరియు ఆహారాన్ని వ్యర్థాలకు దూరంగా ఉంచండి.",
+        "ఇంటి పరిసరాలను మరియు సమాజ పరిసరాలను శుభ్రంగా ఉంచండి."
+      ],
+      "hi": [
+        "जहां उपलब्ध हो वहां साफ और सुरक्षित शौचालय का उपयोग करें।",
+        "शौचालय का उपयोग करने और बच्चे की सफाई करने के बाद साबुन से हाथ धोएं।",
+        "बच्चे के मल का सुरक्षित तरीके से निपटान करें।",
+        "पीने के पानी और भोजन को कचरे से दूर रखें।",
+        "घर और आसपास के सार्वजनिक स्थानों को साफ रखें।"
+      ]
+    }
+  }
+]

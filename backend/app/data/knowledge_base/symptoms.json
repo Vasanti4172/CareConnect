@@ -1,0 +1,611 @@
+
+[
+  {
+    "id": "symptom_diarrhoea_001",
+    "topic": "diarrhoea",
+    "keywords": ["diarrhoea", "diarrhea", "loose stools", "watery stools", "విరేచనాలు", "నీళ్ల విరేచనాలు", "दस्त", "पतले मल"],
+    "title": {
+      "en": "💧 Diarrhoea and dehydration awareness",
+      "te": "💧 విరేచనాలు మరియు శరీరంలో నీటి లోపం గురించి అవగాహన",
+      "hi": "💧 दस्त और शरीर में पानी की कमी के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Diarrhoea means passing loose or watery stools. It can cause the body to lose water and salts. Severe dehydration can be dangerous.",
+      "te": "విరేచనాలు అంటే పలుచగా లేదా నీళ్లలా మలం రావడం. దీనివల్ల శరీరంలో నీరు మరియు లవణాలు తగ్గవచ్చు. తీవ్రమైన నీటి లోపం ప్రమాదకరం.",
+      "hi": "दस्त का मतलब है पतला या पानी जैसा मल आना। इससे शरीर में पानी और नमक की कमी हो सकती है। शरीर में पानी की गंभीर कमी खतरनाक हो सकती है।"
+    },
+    "warning_signs": {
+      "en": [
+        "Unable to drink or drinking very poorly",
+        "Unusual sleepiness, extreme weakness or unconsciousness",
+        "Sunken eyes",
+        "Blood in the stool"
+      ],
+      "te": [
+        "నీరు తాగలేకపోవడం లేదా చాలా తక్కువగా తాగడం",
+        "అసాధారణంగా నిద్రపోవడం, తీవ్రమైన బలహీనత లేదా స్పృహ కోల్పోవడం",
+        "కళ్లు లోపలికి పోయినట్లు కనిపించడం",
+        "మలంలో రక్తం కనిపించడం"
+      ],
+      "hi": [
+        "पानी पीने में असमर्थ होना या बहुत कम पानी पीना",
+        "असामान्य नींद, बहुत अधिक कमजोरी या बेहोशी",
+        "आँखों का अंदर धँसा हुआ दिखाई देना",
+        "मल में खून आना"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent medical care if any warning sign is present. Do not delay care while using this information.",
+      "te": "ఈ హెచ్చరిక లక్షణాల్లో ఏదైనా ఉంటే వెంటనే వైద్య సహాయం పొందండి. ఈ సమాచారాన్ని చదువుతూ వైద్య సహాయాన్ని ఆలస్యం చేయవద్దు.",
+      "hi": "यदि इनमें से कोई भी चेतावनी संकेत दिखाई दे, तो तुरंत चिकित्सा सहायता लें। इस जानकारी को पढ़ने के कारण इलाज में देरी न करें।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Diarrhoeal disease",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      },
+      {
+        "name": "National Health Mission - Integrated ASHA Module, Part C",
+        "url": "https://www.nhsrcindia.org/sites/default/files/2026-10/Integrated%20ASHA%20Module%20Part%20C_0.pdf"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_fever_001",
+    "topic": "fever",
+    "keywords": ["fever", "high temperature", "body temperature", "జ్వరం", "శరీర ఉష్ణోగ్రత", "बुखार", "तेज तापमान"],
+    "title": {
+      "en": "🤒 Fever awareness",
+      "te": "🤒 జ్వరం గురించి అవగాహన",
+      "hi": "🤒 बुखार के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Fever is an increase in body temperature and can occur with many illnesses. The cause cannot be identified from fever alone.",
+      "te": "శరీర ఉష్ణోగ్రత పెరగడాన్ని జ్వరం అంటారు. అనేక అనారోగ్య పరిస్థితుల్లో జ్వరం రావచ్చు. జ్వరం ఒక్కటే ఆధారంగా కారణాన్ని గుర్తించలేము.",
+      "hi": "शरीर का तापमान सामान्य से बढ़ने को बुखार कहते हैं। कई बीमारियों में बुखार हो सकता है। केवल बुखार के आधार पर बीमारी का कारण पता नहीं लगाया जा सकता।"
+    },
+    "warning_signs": {
+      "en": [
+        "Difficulty breathing",
+        "Seizures or fits",
+        "Unusual sleepiness or unconsciousness",
+        "Unable to drink or breastfeed"
+      ],
+      "te": [
+        "శ్వాస తీసుకోవడంలో ఇబ్బంది",
+        "మూర్ఛలు లేదా ఫిట్స్",
+        "అసాధారణంగా నిద్రపోవడం లేదా స్పృహ కోల్పోవడం",
+        "నీరు తాగలేకపోవడం లేదా తల్లిపాలు తాగలేకపోవడం"
+      ],
+      "hi": [
+        "साँस लेने में कठिनाई",
+        "दौरे या मिर्गी जैसे झटके",
+        "असामान्य नींद या बेहोशी",
+        "पानी पीने या स्तनपान करने में असमर्थता"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent medical assessment if a warning sign is present. A healthcare professional should assess persistent or concerning fever.",
+      "te": "హెచ్చరిక లక్షణం ఉంటే వెంటనే వైద్య పరీక్ష చేయించుకోండి. జ్వరం కొనసాగినా లేదా ఆందోళన కలిగించినా ఆరోగ్య నిపుణుడిని సంప్రదించండి.",
+      "hi": "यदि कोई चेतावनी संकेत दिखाई दे, तो तुरंत चिकित्सा जाँच करवाएँ। बुखार लगातार बना रहे या चिंता का कारण हो, तो स्वास्थ्यकर्मी से सलाह लें।"
+    },
+    "source": [
+      {
+        "name": "National Health Mission - Samagra Shishu Bal Swasthya Karyakram Operational Guideline",
+        "url": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf"
+      }
+    ],
+    "population": "children",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_cough_001",
+    "topic": "cough",
+    "keywords": ["cough", "persistent cough", "దగ్గు", "దగ్గు ఎక్కువ రోజులు ఉండటం", "खांसी", "लगातार खांसी"],
+    "title": {
+      "en": "😷 Cough awareness",
+      "te": "😷 దగ్గు గురించి అవగాహన",
+      "hi": "😷 खाँसी के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Cough can occur with common infections and other conditions. A symptom alone cannot identify the cause.",
+      "te": "సాధారణ ఇన్ఫెక్షన్లు మరియు ఇతర ఆరోగ్య సమస్యల వల్ల దగ్గు రావచ్చు. దగ్గు ఒక్కటే ఆధారంగా దాని కారణాన్ని గుర్తించలేము.",
+      "hi": "सामान्य संक्रमण और अन्य स्वास्थ्य समस्याओं के कारण खाँसी हो सकती है। केवल खाँसी के आधार पर उसका कारण पता नहीं लगाया जा सकता।"
+    },
+    "warning_signs": {
+      "en": [
+        "Difficulty breathing",
+        "Chest pain",
+        "Coughing blood",
+        "Blue or grey lips",
+        "Severe weakness or confusion"
+      ],
+      "te": [
+        "శ్వాస తీసుకోవడంలో ఇబ్బంది",
+        "ఛాతిలో నొప్పి",
+        "దగ్గినప్పుడు రక్తం రావడం",
+        "పెదవులు నీలం లేదా బూడిద రంగులోకి మారడం",
+        "తీవ్రమైన బలహీనత లేదా గందరగోళం"
+      ],
+      "hi": [
+        "साँस लेने में कठिनाई",
+        "सीने में दर्द",
+        "खाँसी के साथ खून आना",
+        "होंठों का नीला या धूसर पड़ना",
+        "बहुत अधिक कमजोरी या भ्रम"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent care for breathing difficulty, chest pain, coughing blood or confusion. Arrange assessment for a cough lasting two weeks or more, persistent fever or worsening symptoms.",
+      "te": "శ్వాస తీసుకోవడంలో ఇబ్బంది, ఛాతి నొప్పి, దగ్గుతో రక్తం రావడం లేదా గందరగోళం ఉంటే వెంటనే వైద్య సహాయం పొందండి. రెండు వారాలు లేదా అంతకంటే ఎక్కువ కాలం దగ్గు ఉన్నా, జ్వరం కొనసాగినా లేదా లక్షణాలు పెరిగినా వైద్య పరీక్ష చేయించుకోండి.",
+      "hi": "साँस लेने में कठिनाई, सीने में दर्द, खाँसी के साथ खून या भ्रम होने पर तुरंत चिकित्सा सहायता लें। दो सप्ताह या उससे अधिक समय तक खाँसी रहने, लगातार बुखार या लक्षण बिगड़ने पर डॉक्टर से जाँच करवाएँ।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Tuberculosis",
+        "url": "https://www.who.int/health-topics/tuberculosis"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_cold_001",
+    "topic": "common_cold",
+    "keywords": ["cold", "common cold", "runny nose", "sneezing", "జలుబు", "ముక్కు కారడం", "తుమ్ములు", "सर्दी", "नाक बहना", "छींक"],
+    "title": {
+      "en": "🤧 Common cold awareness",
+      "te": "🤧 జలుబు గురించి అవగాహన",
+      "hi": "🤧 सामान्य सर्दी के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "A common cold is usually a viral illness. Similar symptoms can have other causes, so this information cannot confirm a diagnosis.",
+      "te": "సాధారణ జలుబు సాధారణంగా వైరస్ వల్ల వస్తుంది. ఇలాంటి లక్షణాలకు ఇతర కారణాలు కూడా ఉండవచ్చు. ఈ సమాచారం ద్వారా వ్యాధిని నిర్ధారించలేము.",
+      "hi": "सामान्य सर्दी आमतौर पर वायरस के कारण होती है। ऐसे ही लक्षणों के अन्य कारण भी हो सकते हैं। केवल इस जानकारी से बीमारी की पुष्टि नहीं की जा सकती।"
+    },
+    "warning_signs": {
+      "en": [
+        "Difficulty breathing",
+        "Severe or persistent fever",
+        "Unable to drink",
+        "Symptoms getting worse",
+        "Very young infant appearing unwell"
+      ],
+      "te": [
+        "శ్వాస తీసుకోవడంలో ఇబ్బంది",
+        "తీవ్రమైన లేదా తగ్గని జ్వరం",
+        "నీరు తాగలేకపోవడం",
+        "లక్షణాలు మరింత తీవ్రమవడం",
+        "చాలా చిన్న శిశువు అనారోగ్యంగా కనిపించడం"
+      ],
+      "hi": [
+        "साँस लेने में कठिनाई",
+        "तेज या लगातार बुखार",
+        "पानी पीने में असमर्थता",
+        "लक्षणों का बिगड़ना",
+        "बहुत छोटे शिशु का अस्वस्थ दिखाई देना"
+      ]
+    },
+    "action": {
+      "en": "Rest and drink suitable fluids. Seek medical assessment if symptoms are severe, persistent or worsening, or if the person is an infant, older adult or has a long-term condition. Do not use antibiotics unless prescribed.",
+      "te": "విశ్రాంతి తీసుకోండి మరియు తగినంత ద్రవాలు తాగండి. లక్షణాలు తీవ్రంగా ఉన్నా, ఎక్కువ రోజులు కొనసాగినా లేదా పెరిగినా వైద్య పరీక్ష చేయించుకోండి. శిశువులు, వృద్ధులు లేదా దీర్ఘకాలిక ఆరోగ్య సమస్యలు ఉన్నవారికి ప్రత్యేక శ్రద్ధ అవసరం. వైద్యుడు సూచించకుండా యాంటీబయాటిక్స్ వాడవద్దు.",
+      "hi": "आराम करें और पर्याप्त मात्रा में उपयुक्त तरल पदार्थ पिएँ। लक्षण गंभीर हों, लंबे समय तक रहें या बिगड़ें तो चिकित्सा जाँच करवाएँ। शिशुओं, बुजुर्गों और लंबे समय से बीमार लोगों पर विशेष ध्यान दें। डॉक्टर की सलाह के बिना एंटीबायोटिक न लें।"
+    },
+    "source": [
+      {
+        "name": "US Centers for Disease Control and Prevention - Common Cold",
+        "url": "https://www.cdc.gov/common-cold/treatment/"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_headache_001",
+    "topic": "headache",
+    "keywords": ["headache", "head pain", "తలనొప్పి", "తల నొప్పి", "सिरदर्द", "सिर में दर्द"],
+    "title": {
+      "en": "🤕 Headache awareness",
+      "te": "🤕 తలనొప్పి గురించి అవగాహన",
+      "hi": "🤕 सिरदर्द के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Headaches have many possible causes. The pattern and other symptoms matter; a chatbot cannot determine the cause.",
+      "te": "తలనొప్పికి అనేక కారణాలు ఉండవచ్చు. నొప్పి ఎలా ఉంది మరియు ఇతర లక్షణాలు ఉన్నాయా అనేది ముఖ్యం. చాట్‌బాట్ ద్వారా కారణాన్ని నిర్ధారించలేము.",
+      "hi": "सिरदर्द के कई संभावित कारण हो सकते हैं। दर्द का प्रकार और अन्य लक्षण महत्वपूर्ण हैं। चैटबॉट सिरदर्द का कारण निर्धारित नहीं कर सकता।"
+    },
+    "warning_signs": {
+      "en": [
+        "Sudden extremely severe headache",
+        "Weakness or numbness on one side",
+        "Confusion, fainting or seizure",
+        "Fever with stiff neck",
+        "Headache after serious head injury"
+      ],
+      "te": [
+        "అకస్మాత్తుగా చాలా తీవ్రమైన తలనొప్పి రావడం",
+        "శరీరంలోని ఒక వైపు బలహీనత లేదా మొద్దుబారడం",
+        "గందరగోళం, స్పృహ కోల్పోవడం లేదా మూర్ఛ",
+        "మెడ బిగుసుకుపోవడంతో పాటు జ్వరం",
+        "తీవ్రమైన తల గాయం తర్వాత తలనొప్పి రావడం"
+      ],
+      "hi": [
+        "अचानक बहुत तेज सिरदर्द होना",
+        "शरीर के एक तरफ कमजोरी या सुन्नपन",
+        "भ्रम, बेहोशी या दौरा पड़ना",
+        "गर्दन अकड़ने के साथ बुखार",
+        "सिर में गंभीर चोट लगने के बाद सिरदर्द"
+      ]
+    },
+    "action": {
+      "en": "Seek emergency medical care if any warning sign is present. For recurring, persistent or changing headaches, arrange an assessment with a healthcare professional.",
+      "te": "ఈ హెచ్చరిక లక్షణాల్లో ఏదైనా ఉంటే అత్యవసర వైద్య సహాయం పొందండి. తలనొప్పి మళ్లీ మళ్లీ వచ్చినా, ఎక్కువసేపు ఉన్నా లేదా స్వభావం మారినా ఆరోగ్య నిపుణుడిని సంప్రదించండి.",
+      "hi": "इनमें से कोई भी चेतावनी संकेत हो तो तुरंत आपातकालीन चिकित्सा सहायता लें। सिरदर्द बार-बार हो, लंबे समय तक रहे या उसका स्वरूप बदल जाए तो स्वास्थ्यकर्मी से जाँच करवाएँ।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Headache disorders",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/headache-disorders"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_vomiting_001",
+    "topic": "vomiting",
+    "keywords": ["vomiting", "throwing up", "nausea", "వాంతులు", "వికారం", "उल्टी", "जी मिचलाना"],
+    "title": {
+      "en": "🤢 Vomiting and nausea awareness",
+      "te": "🤢 వాంతులు మరియు వికారం గురించి అవగాహన",
+      "hi": "🤢 उल्टी और मतली के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Vomiting can happen with many illnesses and may lead to dehydration, especially in young children and older adults.",
+      "te": "అనేక అనారోగ్య పరిస్థితుల్లో వాంతులు రావచ్చు. ముఖ్యంగా చిన్న పిల్లలు మరియు వృద్ధుల్లో వాంతుల వల్ల శరీరంలో నీటి లోపం ఏర్పడవచ్చు.",
+      "hi": "कई बीमारियों में उल्टी हो सकती है। इससे शरीर में पानी की कमी हो सकती है, विशेषकर छोटे बच्चों और बुजुर्गों में।"
+    },
+    "warning_signs": {
+      "en": [
+        "Unable to keep fluids down",
+        "Very little urine or marked dizziness",
+        "Blood or green material in vomit",
+        "Severe abdominal pain",
+        "Confusion or unusual sleepiness"
+      ],
+      "te": [
+        "తాగిన ద్రవాలు కూడా కడుపులో నిలవకపోవడం",
+        "మూత్రం చాలా తక్కువగా రావడం లేదా తీవ్రమైన తల తిరగడం",
+        "వాంతిలో రక్తం లేదా ఆకుపచ్చ పదార్థం కనిపించడం",
+        "తీవ్రమైన కడుపు నొప్పి",
+        "గందరగోళం లేదా అసాధారణంగా నిద్రపోవడం"
+      ],
+      "hi": [
+        "पिए हुए तरल पदार्थ भी पेट में न रुकना",
+        "बहुत कम पेशाब आना या तेज चक्कर आना",
+        "उल्टी में खून या हरे रंग का पदार्थ आना",
+        "पेट में तेज दर्द",
+        "भ्रम या असामान्य नींद"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent medical assessment for these warning signs. If the person can drink, offer small frequent sips of suitable fluids while arranging care. Do not give medicines without professional advice.",
+      "te": "ఈ హెచ్చరిక లక్షణాలు ఉంటే వెంటనే వైద్య పరీక్ష చేయించుకోండి. తాగగలిగితే వైద్య సహాయం పొందేలోపు కొద్దికొద్దిగా తరచుగా తగిన ద్రవాలు ఇవ్వండి. వైద్యుని సలహా లేకుండా మందులు ఇవ్వవద్దు.",
+      "hi": "इन चेतावनी संकेतों पर तुरंत चिकित्सा जाँच करवाएँ। यदि व्यक्ति पी सकता है, तो चिकित्सा सहायता की व्यवस्था करते समय थोड़ी-थोड़ी मात्रा में बार-बार उपयुक्त तरल पदार्थ दें। डॉक्टर की सलाह के बिना दवाएँ न दें।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Diarrhoeal disease",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_dehydration_001",
+    "topic": "dehydration",
+    "keywords": ["dehydration", "dry mouth", "less urine", "నీటి లోపం", "నిర్జలీకరణ", "నోరు ఎండిపోవడం", "निर्जलीकरण", "पानी की कमी", "मुँह सूखना"],
+    "title": {
+      "en": "💦 Dehydration awareness",
+      "te": "💦 శరీరంలో నీటి లోపం గురించి అవగాహన",
+      "hi": "💦 शरीर में पानी की कमी के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Dehydration happens when the body loses more water and salts than it takes in. It can occur during diarrhoea, vomiting or heat illness.",
+      "te": "శరీరంలోకి చేరే నీరు మరియు లవణాల కంటే ఎక్కువగా అవి బయటకు పోయినప్పుడు నీటి లోపం ఏర్పడుతుంది. విరేచనాలు, వాంతులు లేదా ఎండ వేడి వల్ల ఇది సంభవించవచ్చు.",
+      "hi": "जब शरीर से निकलने वाला पानी और नमक, शरीर में पहुँचने वाली मात्रा से अधिक हो जाता है, तो पानी की कमी होती है। यह दस्त, उल्टी या अधिक गर्मी के कारण हो सकती है।"
+    },
+    "warning_signs": {
+      "en": [
+        "Unable to drink or drinking poorly",
+        "Very little urine",
+        "Sunken eyes in a child",
+        "Unusual drowsiness, confusion or fainting",
+        "Severe weakness"
+      ],
+      "te": [
+        "నీరు తాగలేకపోవడం లేదా చాలా తక్కువగా తాగడం",
+        "మూత్రం చాలా తక్కువగా రావడం",
+        "పిల్లల్లో కళ్లు లోపలికి పోయినట్లు కనిపించడం",
+        "అసాధారణంగా నిద్రపోవడం, గందరగోళం లేదా స్పృహ కోల్పోవడం",
+        "తీవ్రమైన బలహీనత"
+      ],
+      "hi": [
+        "पानी पीने में असमर्थ होना या बहुत कम पीना",
+        "बहुत कम पेशाब आना",
+        "बच्चे की आँखों का अंदर धँसा हुआ दिखाई देना",
+        "असामान्य नींद, भ्रम या बेहोशी",
+        "बहुत अधिक कमजोरी"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent care if the person cannot drink, is confused, faints or is unusually drowsy. Use ORS as directed on its packet for diarrhoea-related fluid loss and seek professional care for concerning symptoms.",
+      "te": "వ్యక్తి నీరు తాగలేకపోతే, గందరగోళంగా ఉంటే, స్పృహ కోల్పోతే లేదా అసాధారణంగా నిద్రపోతే వెంటనే వైద్య సహాయం పొందండి. విరేచనాల వల్ల ద్రవాలు కోల్పోయినప్పుడు ORS ప్యాకెట్‌పై ఉన్న సూచనల ప్రకారం తయారు చేసి ఇవ్వండి. ఆందోళన కలిగించే లక్షణాలు ఉంటే వైద్యుడిని సంప్రదించండి.",
+      "hi": "यदि व्यक्ति पानी नहीं पी पा रहा है, भ्रमित है, बेहोश हो रहा है या असामान्य रूप से उनींदा है, तो तुरंत चिकित्सा सहायता लें। दस्त के कारण पानी की कमी होने पर ORS को पैकेट पर दिए निर्देशों के अनुसार तैयार करें। चिंताजनक लक्षण होने पर स्वास्थ्यकर्मी से संपर्क करें।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Diarrhoeal disease",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_dengue_001",
+    "topic": "dengue_awareness",
+    "keywords": ["dengue", "fever with body pain", "డెంగ్యూ", "డెంగీ", "జ్వరం ఒళ్లు నొప్పులు", "डेंगू", "बुखार और बदन दर्द"],
+    "title": {
+      "en": "🦟 Dengue awareness",
+      "te": "🦟 డెంగ్యూ గురించి అవగాహన",
+      "hi": "🦟 डेंगू के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Dengue is a mosquito-borne viral infection. Fever and body pain can occur in many illnesses; testing and clinical assessment are needed.",
+      "te": "డెంగ్యూ అనేది దోమల ద్వారా వ్యాపించే వైరల్ ఇన్ఫెక్షన్. జ్వరం మరియు ఒళ్లు నొప్పులు అనేక అనారోగ్యాల్లో కనిపించవచ్చు. నిర్ధారణకు పరీక్షలు మరియు వైద్యుల పరిశీలన అవసరం.",
+      "hi": "डेंगू मच्छर के काटने से फैलने वाला एक वायरल संक्रमण है। बुखार और बदन दर्द कई बीमारियों में हो सकते हैं। सही पहचान के लिए जाँच और चिकित्सकीय मूल्यांकन आवश्यक है।"
+    },
+    "warning_signs": {
+      "en": [
+        "Severe abdominal pain",
+        "Repeated vomiting",
+        "Bleeding from gums or nose",
+        "Blood in vomit or stool",
+        "Rapid breathing, restlessness or unusual drowsiness"
+      ],
+      "te": [
+        "తీవ్రమైన కడుపు నొప్పి",
+        "పదేపదే వాంతులు రావడం",
+        "చిగుళ్లు లేదా ముక్కు నుంచి రక్తం రావడం",
+        "వాంతిలో లేదా మలంలో రక్తం కనిపించడం",
+        "వేగంగా శ్వాస తీసుకోవడం, ఆందోళన లేదా అసాధారణ నిద్రమత్తు"
+      ],
+      "hi": [
+        "पेट में तेज दर्द",
+        "बार-बार उल्टी होना",
+        "मसूड़ों या नाक से खून आना",
+        "उल्टी या मल में खून आना",
+        "तेज साँस लेना, बेचैनी या असामान्य उनींदापन"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent medical care if warning signs occur. Avoid self-medication and ask a clinician which medicines are safe if dengue is suspected.",
+      "te": "ఈ హెచ్చరిక లక్షణాలు కనిపిస్తే వెంటనే వైద్య సహాయం పొందండి. మీకు మీరే మందులు వాడవద్దు. డెంగ్యూ అనుమానం ఉంటే ఏ మందులు సురక్షితమో వైద్యుడిని అడగండి.",
+      "hi": "इन चेतावनी संकेतों के दिखाई देने पर तुरंत चिकित्सा सहायता लें। अपनी मर्जी से दवाएँ न लें। डेंगू का संदेह होने पर डॉक्टर से पूछें कि कौन-सी दवाएँ सुरक्षित हैं।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Dengue and severe dengue",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_heat_001",
+    "topic": "heat_illness",
+    "keywords": ["heat illness", "heat exhaustion", "heat stroke", "sun stroke", "వడదెబ్బ", "ఎండ వేడి", "लू", "गर्मी से बीमारी", "हीट स्ट्रोक"],
+    "title": {
+      "en": "☀️ Heat illness and heatstroke awareness",
+      "te": "☀️ ఎండ వేడి మరియు వడదెబ్బ గురించి అవగాహన",
+      "hi": "☀️ गर्मी और लू लगने के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Hot weather and strenuous activity in heat can cause dehydration and heat-related illness. Severe heat illness is an emergency.",
+      "te": "ఎక్కువ వేడి వాతావరణంలో ఉండటం లేదా శారీరక శ్రమ చేయడం వల్ల నీటి లోపం మరియు వేడి సంబంధిత అనారోగ్యాలు రావచ్చు. తీవ్రమైన వడదెబ్బ అత్యవసర పరిస్థితి.",
+      "hi": "बहुत गर्म मौसम में रहने या अधिक शारीरिक मेहनत करने से शरीर में पानी की कमी और गर्मी से जुड़ी बीमारियाँ हो सकती हैं। गंभीर लू लगना एक आपातकालीन स्थिति है।"
+    },
+    "warning_signs": {
+      "en": [
+        "Confusion or unusual behaviour",
+        "Collapse or fainting",
+        "Seizures",
+        "Very high body heat with altered consciousness",
+        "Unable to drink or respond normally"
+      ],
+      "te": [
+        "గందరగోళం లేదా అసాధారణ ప్రవర్తన",
+        "కుప్పకూలిపోవడం లేదా స్పృహ కోల్పోవడం",
+        "మూర్ఛలు రావడం",
+        "శరీరం చాలా వేడిగా ఉండటంతో పాటు స్పృహలో మార్పులు రావడం",
+        "నీరు తాగలేకపోవడం లేదా సాధారణంగా స్పందించలేకపోవడం"
+      ],
+      "hi": [
+        "भ्रम या असामान्य व्यवहार",
+        "गिर पड़ना या बेहोश होना",
+        "दौरे पड़ना",
+        "शरीर का बहुत गर्म होना और चेतना में बदलाव",
+        "पानी पीने या सामान्य रूप से प्रतिक्रिया देने में असमर्थता"
+      ]
+    },
+    "action": {
+      "en": "Move the person to a cooler place, begin cooling while arranging emergency medical help, and do not delay care for confusion, collapse or seizures.",
+      "te": "వ్యక్తిని చల్లని ప్రదేశానికి తరలించండి. అత్యవసర వైద్య సహాయం ఏర్పాటు చేస్తూ శరీరాన్ని చల్లబరచడం ప్రారంభించండి. గందరగోళం, కుప్పకూలిపోవడం లేదా మూర్ఛలు ఉంటే వైద్య సహాయాన్ని ఆలస్యం చేయవద్దు.",
+      "hi": "व्यक्ति को ठंडी जगह पर ले जाएँ। आपातकालीन चिकित्सा सहायता की व्यवस्था करते हुए शरीर को ठंडा करना शुरू करें। भ्रम, बेहोशी या दौरे पड़ने पर चिकित्सा सहायता लेने में देरी न करें।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Heatwaves",
+        "url": "https://www.who.int/health-topics/heatwaves"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_malaria_001",
+    "topic": "malaria_awareness",
+    "keywords": ["malaria", "chills", "fever and chills", "మలేరియా", "చలి జ్వరం", "వణుకుతో జ్వరం", "मलेरिया", "ठंड लगकर बुखार"],
+    "title": {
+      "en": "🦟 Malaria awareness",
+      "te": "🦟 మలేరియా గురించి అవగాహన",
+      "hi": "🦟 मलेरिया के बारे में जानकारी"
+    },
+    "summary": {
+      "en": "Malaria is a mosquito-borne disease. Fever, chills and headache may occur but do not confirm malaria. Testing is required.",
+      "te": "మలేరియా దోమల ద్వారా వ్యాపించే వ్యాధి. జ్వరం, చలి మరియు తలనొప్పి రావచ్చు. అయితే ఈ లక్షణాలు మాత్రమే మలేరియాను నిర్ధారించవు. పరీక్ష అవసరం.",
+      "hi": "मलेरिया मच्छर के काटने से फैलने वाली बीमारी है। बुखार, ठंड लगना और सिरदर्द हो सकता है, लेकिन इन लक्षणों से मलेरिया की पुष्टि नहीं होती। जाँच आवश्यक है।"
+    },
+    "warning_signs": {
+      "en": [
+        "Confusion or seizures",
+        "Difficulty breathing",
+        "Extreme weakness or inability to sit or stand",
+        "Repeated vomiting or inability to drink",
+        "Unconsciousness"
+      ],
+      "te": [
+        "గందరగోళం లేదా మూర్ఛలు",
+        "శ్వాస తీసుకోవడంలో ఇబ్బంది",
+        "తీవ్రమైన బలహీనత లేదా కూర్చోలేకపోవడం, నిలబడలేకపోవడం",
+        "పదేపదే వాంతులు లేదా నీరు తాగలేకపోవడం",
+        "స్పృహ కోల్పోవడం"
+      ],
+      "hi": [
+        "भ्रम या दौरे पड़ना",
+        "साँस लेने में कठिनाई",
+        "बहुत अधिक कमजोरी या बैठने अथवा खड़े होने में असमर्थता",
+        "बार-बार उल्टी होना या पानी पीने में असमर्थता",
+        "बेहोशी"
+      ]
+    },
+    "action": {
+      "en": "Seek prompt testing for fever in areas where malaria occurs. Any severe warning sign needs emergency care. Do not use leftover antimalarial medicines.",
+      "te": "మలేరియా వచ్చే ప్రాంతాల్లో జ్వరం ఉంటే త్వరగా పరీక్ష చేయించుకోండి. తీవ్రమైన హెచ్చరిక లక్షణాలు ఉంటే అత్యవసర వైద్య సహాయం పొందండి. మిగిలిపోయిన మలేరియా మందులను వాడవద్దు.",
+      "hi": "मलेरिया प्रभावित क्षेत्रों में बुखार होने पर जल्द जाँच करवाएँ। कोई भी गंभीर चेतावनी संकेत होने पर आपातकालीन चिकित्सा सहायता लें। पहले से बची हुई मलेरिया की दवाएँ इस्तेमाल न करें।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Malaria",
+        "url": "https://www.who.int/health-topics/malaria"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  }
+]

@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fae3df">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="stylesheet" href="./css/mandatory-release-features.css">
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+    <title>CareConnect | Healthcare for Everyone</title>
+    <link rel="stylesheet" href="./css/styles.css?v=7">
+    <link rel="stylesheet" href="./css/worker-admin.css?v=7">
+    <link rel="stylesheet" href="./css/care-team-patch.css?v=7">
+    <link rel="stylesheet" href="./css/final-integration-patch.css?v=7">
+    <link rel="stylesheet" href="./css/auth-layout-polish.css?v=2">
+    <link rel="stylesheet" href="./css/release-polish.css?v=1">
+</head>
+<body>
+    <div id="connection-status" class="connection-status hidden" role="status" aria-live="polite"></div>
+
+    <!-- AUTHENTICATION -->
+    <main id="auth-screen" class="auth-screen">
+        <section class="auth-brand">
+            <div class="brand-mark">C</div>
+            <h1>CareConnect</h1>
+            <p>Healthcare for everyone.</p>
+            <div class="auth-message">
+                <h2>Your health information, made easier to understand.</h2>
+                <p>Access your medical documents and health information in a language you understand.</p>
+            </div>
+        </section>
+
+        <section class="auth-panel">
+            <div class="auth-card auth-card-wide">
+                <h2 id="auth-heading">Welcome back</h2>
+                <p id="auth-description">Sign in to continue to CareConnect.</p>
+
+                <div class="auth-language-control">
+                    <label for="auth-language-select">Interface language</label>
+                    <select id="auth-language-select" aria-label="Interface language">
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+                </div>
+
+                <div id="auth-error" class="alert error hidden" role="alert"></div>
+                <div id="auth-success" class="alert success hidden" role="status"></div>
+
+                <form id="login-form">
+                    <label for="login-email">Email address</label>
+                    <input id="login-email" type="email" required autocomplete="email">
+
+                    <label for="login-password">Password</label>
+                    <input id="login-password" type="password" required autocomplete="current-password">
+
+                    <button type="submit" class="primary-button">Sign in</button>
+                </form>
+                <button id="forgot-password-button" type="button" class="text-button">Forgot password?</button>
+                <section id="password-reset-panel" class="password-reset-panel hidden" aria-labelledby="password-reset-heading">
+                    <h3 id="password-reset-heading">Reset your password</h3>
+                    <form id="password-reset-request-form">
+                        <label for="reset-email">Registered email address</label>
+                        <input id="reset-email" type="email" required autocomplete="email">
+                        <button type="submit" class="secondary-button">Send email OTP</button>
+                    </form>
+                    <form id="password-reset-confirm-form" class="hidden">
+                        <label for="reset-otp">6-digit OTP</label>
+                        <input id="reset-otp" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" required>
+                        <label for="reset-new-password">New password</label>
+                        <input id="reset-new-password" type="password" minlength="8" maxlength="128" required autocomplete="new-password">
+                        <button type="submit" class="primary-button">Update password</button>
+                    </form>
+                    <p id="password-reset-status" role="status" aria-live="polite"></p>
+                    <button id="password-reset-cancel" type="button" class="text-button">Back to sign in</button>
+                </section>
+
+                <form id="register-form" class="hidden compact-register-form">
+                    <div class="form-grid-2">
+                        <div class="form-field">
+                            <label for="register-name">Full name</label>
+                            <input id="register-name" type="text" minlength="2" maxlength="120" required autocomplete="name">
+                        </div>
+                        <div class="form-field">
+                            <label for="register-email">Email address</label>
+                            <input id="register-email" type="email" required autocomplete="email">
+                        </div>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="form-field">
+                            <label for="register-mobile">Mobile number</label>
+                            <input id="register-mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" minlength="10" maxlength="10" placeholder="10-digit mobile number" required autocomplete="tel">
+                            <p class="field-help">10-digit Indian mobile number.</p>
+                        </div>
+                        <div class="form-field">
+                            <label for="register-password">Password</label>
+                            <input id="register-password" type="password" minlength="8" required autocomplete="new-password">
+                            <p class="field-help">Minimum 8 characters.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="form-field">
+                            <label for="register-role">Account type</label>
+                            <select id="register-role" required>
+                                <option value="patient">Patient</option>
+                                <option value="healthcare_worker">Healthcare Worker</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="register-language">Preferred language</label>
+                            <select id="register-language" required>
+                                <option value="en">English</option>
+                                <option value="te">తెలుగు</option>
+                                <option value="hi">हिन्दी</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="registration-location form-section-box" id="registration-location-fields">
+                        <h3>Location details</h3>
+                        <div class="form-grid-2">
+                            <div class="form-field">
+                                <label for="register-state">State</label>
+                                <input id="register-state" type="text" maxlength="100" required value="Andhra Pradesh">
+                            </div>
+                            <div class="form-field">
+                                <label for="register-district">District</label>
+                                <input id="register-district" type="text" maxlength="100" required>
+                            </div>
+                        </div>
+                        <div class="form-grid-2">
+                            <div class="form-field">
+                                <label for="register-mandal">Mandal</label>
+                                <input id="register-mandal" type="text" maxlength="100" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="register-village">Village / Town</label>
+                                <input id="register-village" type="text" maxlength="120" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Patient-specific registration details -->
+                    <div id="patient-registration-fields" class="form-section-box">
+                        <h3>Basic health information</h3>
+                        <p class="field-help">
+                            Optional. Share only details that help your care team understand your needs.
+                        </p>
+                        <label for="register-health-info">
+                            Health conditions, allergies or other relevant information
+                        </label>
+                        <textarea id="register-health-info" rows="2" maxlength="1000" placeholder="Optional health information"></textarea>
+                    </div>
+
+                    <!-- Healthcare-worker-specific registration details -->
+                    <div id="worker-registration-fields" class="form-section-box hidden">
+                        <h3>Professional information</h3>
+                        <div class="form-grid-2">
+                            <div class="form-field">
+                                <label for="register-qualification">Qualification</label>
+                                <input id="register-qualification" type="text" maxlength="200" placeholder="e.g. GNM, ANM, MBBS">
+                            </div>
+                            <div class="form-field">
+                                <label for="register-organization">Organization / Institution</label>
+                                <input id="register-organization" type="text" maxlength="200" placeholder="Hospital, PHC or organization">
+                            </div>
+                        </div>
+                        <label for="register-service-area">Service area</label>
+                        <textarea id="register-service-area" rows="2" maxlength="300" placeholder="Villages or areas you serve"></textarea>
+                    </div>
+
+                    <div class="registration-approval-note">
+                        <strong>Account approval required</strong>
+                        <p>
+                            Your registration goes to the CareConnect administrator for review. You can sign in once approved.
+                        </p>
+                    </div>
+
+                    <button type="submit" class="primary-button">
+                        Submit registration
+                    </button>
+                </form>
+
+                <p class="auth-switch">
+                    <span id="auth-switch-text">Don't have an account?</span>
+                    <button id="auth-switch-button" type="button" class="text-button">Register</button>
+                </p>
+            </div>
+
+            <section class="auth-emergency-panel auth-emergency-card" aria-labelledby="auth-emergency-heading">
+                <div class="auth-emergency-header">
+                    <h2 id="auth-emergency-heading">Need emergency help?</h2>
+                    <p>For immediate danger in India, call the nationwide emergency number.</p>
+                </div>
+                <a class="primary-button emergency-call-button" href="tel:112">Call 112</a>
+                <div id="auth-emergency-results" class="auth-emergency-list" aria-live="polite">
+                    <p class="field-help">Additional emergency contacts will appear here when available.</p>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- MAIN APPLICATION -->
+    <div id="app-screen" class="app-screen hidden">
+
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-mark small">C</div>
+                <span>CareConnect</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-link active" data-page="dashboard" data-role="patient">⌂ <span>Dashboard</span></button>
+                <button class="nav-link dhanvi-nav-link" data-page="chatbot" id="dhanvi-nav-link" data-role="patient">✦ <span>Dhanvi AI HealthBot</span></button>
+                <button class="nav-link" data-page="documents" data-role="patient">📋 <span>My Documents</span></button>
+                <button class="nav-link" data-page="symptoms" data-role="patient">😷 <span>Symptoms</span></button>
+                <button class="nav-link" data-page="health" data-role="patient">✚ <span>Health Guidance</span></button>
+                <button class="nav-link" data-page="faqs" data-role="patient">💬 <span>FAQs</span></button>
+                <button class="nav-link" data-page="medications" data-role="patient">💊 <span>Medication Reminders</span></button>
+                <button class="nav-link" data-page="emergency" data-role="patient">🚨 <span>Emergency Assistance</span></button>
+                <button class="nav-link" data-page="education" data-role="patient">📚 <span>Health Education</span></button>
+                <button class="nav-link" data-page="recommendations" data-role="patient">✦ <span>Recommendations</span></button>
+
+                <button class="nav-link" data-page="worker-dashboard" data-role="healthcare_worker">⌂ <span>Dashboard</span></button>
+                <button class="nav-link" data-page="worker-notifications" data-role="healthcare_worker">🔔 <span>Caregiver Notifications</span></button>
+                <button class="nav-link" data-page="worker-content" data-role="healthcare_worker">📚 <span>Health Content</span></button>
+
+                <button class="nav-link" data-page="admin-dashboard" data-role="admin"><span>Dashboard</span></button>
+                <button class="nav-link" data-page="admin-users" data-role="admin"><span>User Management</span></button>
+                <button class="nav-link" data-page="admin-approvals" data-role="admin"><span>Registration Approvals</span></button>
+                <button class="nav-link" data-page="admin-assignments" data-role="admin"><span>Patient Assignments</span></button>
+                <button class="nav-link" data-page="admin-knowledge" data-role="admin"><span>Knowledge Review</span></button>
+                <button class="nav-link" data-page="profile">👤 <span>My Profile</span></button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p class="sidebar-note">Your health information stays private.</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <button id="menu-button" class="menu-button" aria-label="Toggle navigation">☰</button>
+                <div>
+                    <p class="topbar-label">CARECONNECT</p>
+                    <h2 id="page-heading">Dashboard</h2>
+                </div>
+                <div class="user-summary">
+                    <button id="install-app-button" type="button" class="pwa-install-button" hidden>Install app</button>
+                    <label class="visually-hidden" for="global-language-select">Interface language</label>
+                    <select id="global-language-select" class="global-language-select" aria-label="Interface language">
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+                    <span id="header-user-name">Patient</span>
+                    <button type="button" class="user-avatar" id="user-avatar" aria-label="Open my profile" title="My Profile">P</button>
+                </div>
+            </header>
+
+            <div id="app-error" class="alert error hidden" role="alert"></div>
+
+            <!-- DASHBOARD -->
+            <section id="page-dashboard" class="page-section">
+                <div class="welcome-panel">
+                    <div>
+                        <p class="eyebrow">YOUR HEALTH, YOUR WAY</p>
+                        <h1>Welcome, <span id="welcome-name">there</span></h1>
+                        <p>Understand your medical information with confidence.</p>
+                    </div>
+                    <button type="button" class="dhanvi-dashboard-shortcut" data-go="chatbot" id="dhanvi-dashboard-shortcut">
+                        <span class="dhanvi-shortcut-avatar" aria-hidden="true">✦</span>
+                        <span class="dhanvi-shortcut-copy">
+                            <strong>Ask Dhanvi</strong>
+                            <small>Your AI HealthBot</small>
+                        </span>
+                        <span class="dhanvi-shortcut-arrow" aria-hidden="true">→</span>
+                    </button>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Your health workspace</h2>
+                        <p>Choose a service to continue.</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <article class="dashboard-card">
+                        <div class="card-icon pink">▤</div>
+                        <h3>Medical documents</h3>
+                        <p>Upload and manage reports, prescriptions and discharge summaries.</p>
+                        <button class="secondary-button" data-go="documents">Open documents</button>
+                    </article>
+
+                    <article class="dashboard-card">
+                        <div class="card-icon purple">♡</div>
+                        <h3>Symptoms awareness</h3>
+                        <p>Explore general information about symptoms and warning signs.</p>
+                        <button class="secondary-button" data-go="symptoms">Explore symptoms</button>
+                    </article>
+
+                    <article class="dashboard-card">
+                        <div class="card-icon peach">✚</div>
+                        <h3>Health guidance</h3>
+                        <p>Read health-awareness information and prevention guidance.</p>
+                        <button class="secondary-button" data-go="health">Explore guidance</button>
+                    </article>
+
+                    <article class="dashboard-card">
+                        <div class="card-icon purple">💊</div>
+                        <h3>Medication reminders</h3>
+                        <p>View and manage your personally entered medication schedules.</p>
+                        <button class="secondary-button" data-go="medications">View schedules</button>
+                    </article>
+
+                    <article class="dashboard-card">
+                        <div class="card-icon pink">💬</div>
+                        <h3>Health FAQs</h3>
+                        <p>Find answers to common health-awareness questions.</p>
+                        <button class="secondary-button" data-go="faqs">Explore FAQs</button>
+                    </article>
+
+                    <article class="dashboard-card">
+                        <div class="card-icon peach">🚨</div>
+                        <h3>Emergency assistance</h3>
+                        <p>Access emergency contact information and safety guidance.</p>
+                        <button class="secondary-button" data-go="emergency">View assistance</button>
+                    </article>
+                </div>
+
+                <div class="section-heading dashboard-section-heading">
+                    <div>
+                        <h2>Today's medication schedule</h2>
+                        <p>Your saved schedules for today.</p>
+                    </div>
+                    <button class="text-button" data-go="medications">Manage schedules</button>
+                </div>
+
+                <div id="dashboard-medication-overview" class="dashboard-medication-list" aria-live="polite">
+                    <p class="empty-state">Loading today's medication schedules...</p>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent documents</h2>
+                        <p>Your recently uploaded medical documents.</p>
+                    </div>
+                    <button class="text-button" data-go="documents">View all</button>
+                </div>
+
+                <div id="recent-documents" class="document-list">
+                    <p class="empty-state">Your documents will appear here.</p>
+                </div>
+            </section>
+
+            <!-- DOCUMENTS -->
+            <section id="page-documents" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>My medical documents</h1>
+                        <p>Securely upload and manage your medical information.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <div class="content-card">
+                    <h2>Upload a document</h2>
+                    <p>Supported formats: PDF, PNG, JPG and JPEG. Maximum size: 5 MB.</p>
+
+                    <form id="upload-form">
+                        <label for="document-category">Document category</label>
+                        <select id="document-category" required>
+                            <option value="prescription">Prescription</option>
+                            <option value="discharge_summary">Discharge summary</option>
+                            <option value="medical_report">Medical report</option>
+                            <option value="other">Other</option>
+                        </select>
+
+                        <label for="document-file">Choose document</label>
+                        <input id="document-file" type="file" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" required>
+
+                        <button type="submit" class="primary-button">Upload document</button>
+                    </form>
+                    <div id="upload-status" class="status-message" aria-live="polite"></div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Uploaded documents</h2>
+                        <p>Only documents belonging to your account are shown.</p>
+                    </div>
+                    <button id="refresh-documents" class="secondary-button">Refresh</button>
+                </div>
+                <div id="all-documents" class="document-list">
+                    <p class="empty-state">Loading your documents...</p>
+                </div>
+
+                <section id="document-workspace" class="content-card hidden">
+                    <div class="workspace-heading">
+                        <div>
+                            <p class="eyebrow">DOCUMENT WORKSPACE</p>
+                            <h2 id="selected-document-name">Document</h2>
+                        </div>
+                        <button id="close-workspace" class="text-button">Close</button>
+                    </div>
+
+                    <div class="action-row">
+                        <button id="process-document" class="primary-button">Extract text / OCR</button>
+                        <button id="analyze-document" class="secondary-button">Identify medical information</button>
+                        <button id="simplify-document" class="secondary-button">Simplify text</button>
+                    </div>
+
+                    <p class="document-ocr-note">
+                        Digital PDFs use selectable text directly. Scanned pages and images use the configured Gemini OCR service, with local Tesseract as a fallback when available. Handwriting may be misread; always compare medicine names, strengths and instructions with the original document.
+                    </p>
+
+                    <div class="translation-controls">
+                        <label for="translation-language">Translate extracted text / summary</label>
+                        <select id="translation-language">
+                            <option value="en">English</option>
+                            <option value="te">తెలుగు</option>
+                            <option value="hi">Hindi</option>
+                        </select>
+                        <button id="translate-document" class="secondary-button">Translate</button>
+                    </div>
+
+                    <div id="document-status" class="status-message" aria-live="polite"></div>
+
+                    <div class="action-row document-summary-actions">
+                        <button id="summarize-document" class="secondary-button" type="button">Create concise summary</button>
+                        <button id="speak-document-summary" class="secondary-button" type="button" disabled>🔊 Listen to summary</button>
+                    </div>
+                    <div id="document-summary-results" class="results-grid"></div>
+                    <div id="processing-results" class="results-grid"></div>
+                    <div id="analysis-results" class="results-grid"></div>
+                </section>
+            </section>
+
+            <!-- SYMPTOMS -->
+            <section id="page-symptoms" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>Understand Your Symptoms</h1>
+                        <p>Simple health information to help you understand symptoms, warning signs and when to seek medical care.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <div class="content-card symptoms-search-card">
+                    <div class="symptoms-search-intro">
+                        <h2>What are you experiencing?</h2>
+                        <p>Search using a symptom or choose a common topic below.</p>
+                    </div>
+
+                    <label for="symptom-language">Choose your language</label>
+                    <select id="symptom-language">
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+
+                    <label for="symptom-topic">Enter a symptom or health topic</label>
+                    <div class="symptom-search-row">
+                        <input id="symptom-topic" type="search" maxlength="60" placeholder="Example: fever, జ్వరం, बुखार" autocomplete="off">
+                        <button id="search-symptoms" class="primary-button" type="button">
+                            Search
+                        </button>
+                       <button id="symptom-mic-button" class="secondary-button" type="button" aria-label="Start voice input">
+                            🎙 Speak your question
+                        </button>
+                        
+                    </div>
+
+                    <div class="symptom-suggestions-wrapper">
+                        <p class="symptom-suggestions-heading">Common topics</p>
+                        <div id="symptom-suggestions" class="symptom-suggestions"></div>
+                    </div>
+                </div>
+
+                <div class="symptoms-results-section">
+                    <div class="symptoms-results-heading">
+                        <h2>Health information</h2>
+                        <p>Information is for awareness and does not replace professional medical advice.</p>
+                    </div>
+
+                    <div id="symptom-results" class="knowledge-results" aria-live="polite" aria-busy="false"></div>
+                </div>
+            </section>
+
+            <!-- GENERAL HEALTH GUIDANCE -->
+            <section id="page-health" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>Health guidance</h1>
+                        <p>Learn about everyday health awareness, hygiene and prevention.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <div class="content-card">
+                    <label for="guidance-language">Choose language</label>
+                    <select id="guidance-language">
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+
+                    <button id="load-health-guidance" class="primary-button">
+                        Explore health guidance
+                    </button>
+
+                    <div id="health-guidance-results" class="knowledge-results" aria-live="polite">
+                        <p class="empty-state">Select your language and explore available topics.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQs -->
+            <section id="page-faqs" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>Frequently Asked Questions</h1>
+                        <p>Find simple answers to common health questions.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <div class="content-card symptoms-search-card">
+                    <div class="symptoms-search-intro">
+                        <h2>What would you like to know?</h2>
+                        <p>Choose your language and ask a health-related question.</p>
+                    </div>
+
+                    <label for="faq-language">Choose your language</label>
+                    <select id="faq-language">
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+
+                    <label for="faq-query">Enter your question</label>
+                    <input id="faq-query" type="search" maxlength="1000" placeholder="Example: What should I do when I have a fever?" autocomplete="off">
+
+                    <div class="faq-action-row">
+                        <button id="search-faqs" class="primary-button" type="button">
+                            Search answers
+                        </button>
+
+                        <button id="faq-mic-button" class="secondary-button" type="button" aria-label="Start voice input">
+                            🎙 Speak your question
+                        </button>
+                    </div>
+
+                    <div class="symptom-suggestions-wrapper">
+                        <p class="symptom-suggestions-heading">Common questions</p>
+                        <div id="faq-suggestions" class="symptom-suggestions"></div>
+                    </div>
+                </div>
+
+                <div class="symptoms-results-section">
+                    <div class="symptoms-results-heading">
+                        <h2>Answers</h2>
+                        <p>Choose a question or search to view relevant information.</p>
+                    </div>
+
+                    <div id="faq-results" class="knowledge-results" aria-live="polite"></div>
+                </div>
+            </section>
+
+            <!-- MEDICATION REMINDERS -->
+            <section id="page-medications" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>Medication reminders</h1>
+                        <p>Manage schedules using the instructions provided by your healthcare professional.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <div class="content-card">
+                    <h2>Add a medication schedule</h2>
+
+                    <form id="medication-form">
+                        <label for="medicine-name">Medicine name</label>
+                        <input id="medicine-name" type="text" maxlength="150" required placeholder="Enter the medicine name">
+
+                        <label for="medicine-instructions">Instructions (optional)</label>
+                        <textarea id="medicine-instructions" rows="3" maxlength="2000" placeholder="Enter the instructions provided by your healthcare professional"></textarea>
+
+                        <label for="medicine-times">Reminder times</label>
+                        <input id="medicine-times" type="text" required placeholder="08:00, 20:00">
+                        <p class="field-help">
+                            Enter times in 24-hour format, separated by commas. Example: 08:00, 14:00, 20:00.
+                        </p>
+
+                        <label for="medicine-start-date">Start date</label>
+                        <input id="medicine-start-date" type="date" required>
+
+                        <label for="medicine-end-date">End date (optional)</label>
+                        <input id="medicine-end-date" type="date">
+
+                        <button type="submit" class="primary-button">Save schedule</button>
+                    </form>
+
+                    <div id="medication-status" class="status-message" aria-live="polite"></div>
+                    <div class="medication-notification-settings">
+                        <button id="enable-medication-notifications" type="button" class="secondary-button">
+                            Enable reminders on this device
+                        </button>
+                        <p id="medication-notification-status" class="field-help" aria-live="polite">
+                            Notifications are shown while CareConnect is open. They are not sent by SMS and may not appear after the app is closed.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-card medication-date-card">
+                    <h2>Daily medication activity</h2>
+                    <p>Choose a date to view each scheduled dose and record its status.</p>
+
+                    <label for="medication-date">Select date</label>
+                    <input id="medication-date" type="date">
+
+                    <p class="field-help">
+                        You can record a dose as Taken or Skipped after its scheduled time.
+                    </p>
+                </div>
+
+                <section class="content-card medication-caregiver-card" aria-labelledby="medication-caregiver-heading">
+                    <div class="medication-caregiver-copy">
+                        <p class="eyebrow">CARE SUPPORT</p>
+                        <h2 id="medication-caregiver-heading">Need help with your medicines?</h2>
+                        <p>Send a medication-specific alert to your assigned healthcare worker if you need help understanding your schedule or following the instructions.</p>
+                        <p class="field-help">This is an in-app alert, not an SMS or emergency service. Caregiver alerts must be enabled in My Healthcare Team.</p>
+                    </div>
+                    <div class="medication-caregiver-action">
+                        <button id="medication-caregiver-alert-button" type="button" class="secondary-button">Alert my caregiver about medication</button>
+                        <p id="medication-caregiver-alert-status" class="status-message" role="status" aria-live="polite"></p>
+                    </div>
+                </section>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Your medication schedules</h2>
+                        <p>Only schedules belonging to your account are displayed.</p>
+                    </div>
+                    <button id="refresh-medications" class="secondary-button" type="button">
+                        Refresh
+                    </button>
+                </div>
+
+                <div id="medication-list" class="knowledge-results" aria-live="polite">
+                    <p class="empty-state">Your schedules will appear here.</p>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Medication history</h2>
+                        <p>Review previously recorded medication activity.</p>
+                    </div>
+                </div>
+
+                <div id="medication-history" class="knowledge-results" aria-live="polite">
+                    <p class="empty-state">Your medication history will appear here.</p>
+                </div>
+            </section>
+
+            <!-- EMERGENCY ASSISTANCE -->
+            <section id="page-emergency" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>Emergency assistance</h1>
+                        <p>Find emergency contact information and basic safety guidance.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <div class="content-card emergency-call-card">
+                    <h2>Need urgent help?</h2>
+                    <p>
+                        If someone is in immediate danger, contact India's emergency response service.
+                    </p>
+                    <a class="primary-button emergency-call-button" href="tel:112">
+                        Call 112
+                    </a>
+                    <p class="field-help">
+                        Use this link to place a call from a device with calling capability.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <label for="emergency-language">Choose language</label>
+                    <select id="emergency-language">
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+
+                    <section class="content-card nearby-facility-tools">
+                        <h2>Nearby healthcare facilities</h2>
+                        <p>Use your device location to find mapped hospitals and clinics nearby.</p>
+                        <button id="nearby-facilities-button" type="button" class="secondary-button">Find facilities near me</button>
+                        <p id="nearby-facilities-status" class="field-help" aria-live="polite"></p>
+                        <div id="nearby-facilities-results" class="facility-list"></div>
+                    </section>
+
+                    <section class="content-card">
+                        <h2>Contact your caregiver</h2>
+                        <p>Send a help request to assigned healthcare workers for whom you have enabled caregiver alerts in My Healthcare Team.</p>
+                        <button id="patient-send-caregiver-alert" type="button" class="secondary-button">Send a help request</button>
+                        <p id="patient-caregiver-alert-status" role="status" aria-live="polite"></p>
+                    </section>
+
+                    <div id="emergency-results" class="knowledge-results" aria-live="polite">
+                        <p class="empty-state">Loading emergency information...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HEALTH EDUCATION -->
+            <section id="page-education" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>Health education</h1>
+                        <p>Explore information for maternal health, child healthcare and older adults.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <div class="content-card">
+                    <label for="education-language">Choose language</label>
+                    <select id="education-language">
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+
+                    <label for="education-category">Choose a topic</label>
+                    <select id="education-category">
+                        <option value="all">All topics</option>
+                        <option value="maternal_health">Maternal health</option>
+                        <option value="child_health">Child healthcare</option>
+                        <option value="elderly_care">Elderly care</option>
+                        <option value="general_health">General health</option>
+                    </select>
+
+                    <button id="load-education" class="primary-button" type="button">
+                        Explore topics
+                    </button>
+
+                    <div id="education-results" class="knowledge-results" aria-live="polite">
+                        <p class="empty-state">Choose a topic to explore.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PERSONALIZED EDUCATIONAL RECOMMENDATIONS -->
+            <section id="page-recommendations" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>Recommendations</h1>
+                        <p>Discover educational topics based on your interests.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <div class="content-card">
+                    <label for="recommendation-language">Choose language</label>
+                    <select id="recommendation-language">
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+
+                    <p>Select the topics you would like to explore.</p>
+
+                    <label class="recommendation-option">
+                        <input type="checkbox" name="recommendation-topic" value="maternal_health">
+                        <span>Maternal health</span>
+                    </label>
+
+                    <label class="recommendation-option">
+                        <input type="checkbox" name="recommendation-topic" value="child_health">
+                        <span>Child healthcare</span>
+                    </label>
+
+                    <label class="recommendation-option">
+                        <input type="checkbox" name="recommendation-topic" value="elderly_care">
+                        <span>Elderly care</span>
+                    </label>
+
+                    <button id="get-recommendations" class="primary-button" type="button">
+                        Show recommendations
+                    </button>
+
+                    <div id="recommendation-results" class="knowledge-results" aria-live="polite">
+                        <p class="empty-state">Choose one or more topics to see recommendations.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DHANVI AI HEALTHBOT -->
+            <section id="page-chatbot" class="page-section hidden dhanvi-page">
+                <div class="dhanvi-page-header">
+                    <div class="dhanvi-brand-lockup">
+                        <div class="dhanvi-brand-avatar" aria-hidden="true">✦</div>
+                        <div>
+                            <p class="dhanvi-eyebrow">CARECONNECT HEALTH ASSISTANT</p>
+                            <h1>Dhanvi AI HealthBot</h1>
+                            <p class="dhanvi-subtitle">Simple health information in a language you understand.</p>
+                        </div>
+                    </div>
+                    <div class="dhanvi-header-actions">
+                        <label for="dhanvi-language">Language</label>
+                        <select id="dhanvi-language" aria-label="Choose chatbot language">
+                            <option value="en">English</option>
+                            <option value="te">తెలుగు</option>
+                            <option value="hi">हिन्दी</option>
+                        </select>
+                        <button type="button" id="dhanvi-clear-button" class="dhanvi-clear-button">New chat</button>
+                        <button type="button" class="secondary-button dhanvi-header-back" data-go="dashboard">← Back to Dashboard</button>
+                    </div>
+                </div>
+
+                <div class="dhanvi-chat-card">
+                    <div class="dhanvi-chat-thread" id="dhanvi-chat-thread" role="log" aria-live="polite" aria-relevant="additions"></div>
+                    <div id="dhanvi-chat-status" class="dhanvi-chat-status" role="status" hidden></div>
+                    <form id="dhanvi-chat-form" class="dhanvi-composer">
+                        <label class="visually-hidden" for="dhanvi-message-input">
+                            Enter your health question
+                        </label>
+
+                        <input id="dhanvi-message-input" type="text" maxlength="1000" autocomplete="off" placeholder="Enter your health question…" required>
+
+                        <button type="button" id="dhanvi-clear-input-button" class="dhanvi-icon-button dhanvi-clear-input-button" aria-label="Clear message" title="Clear typed message">×</button>
+
+                        <button type="button" id="dhanvi-voice-button" class="dhanvi-icon-button" aria-label="Start voice input" title="Speak your question">🎙</button>
+
+                        <button type="submit" id="dhanvi-send-button" class="dhanvi-send-button" aria-label="Send message" title="Send message">➤</button>
+                    </form>
+                    <div class="dhanvi-privacy-note">
+                        <span aria-hidden="true">ⓘ</span>
+                        <span>Do not enter names, contact details, patient IDs or private medical document information.</span>
+                    </div>
+                </div>
+                <p class="dhanvi-disclaimer">Dhanvi provides general health education, not diagnosis or treatment. For personal medical concerns, consult a qualified healthcare professional.</p>
+            </section>
+
+            <!-- PROFILE -->
+            <section id="page-profile" class="page-section hidden">
+                <div class="module-page-header">
+                    <div class="page-intro">
+                        <h1>My profile</h1>
+                        <p>View your CareConnect account information.</p>
+                    </div>
+
+                    <button type="button" class="secondary-button" data-go="dashboard">
+                        ← Back to Dashboard
+                    </button>
+                </div>
+
+                <!-- Common account information -->
+                <div id="profile-details" class="content-card">
+                    <p>Loading profile...</p>
+                </div>
+
+                <!-- PATIENT ONLY: Assigned healthcare team -->
+                <section id="patient-care-team-panel" class="content-card" data-role="patient" hidden>
+                    <div class="section-heading">
+                        <h2>My Healthcare Team</h2>
+                        <p>
+                            Your healthcare team is assigned by the CareConnect administrator. You can view your assigned worker's details here.
+                        </p>
+                    </div>
+
+                    <p id="patient-care-team-status" role="status"></p>
+
+                    <div id="patient-care-team">
+                        Loading your healthcare team...
+                    </div>
+                </section>
+
+                <div class="content-card profile-actions">
+                    <h2>Account actions</h2>
+                    <p>Sign out of your CareConnect account on this device.</p>
+                    <button id="profile-logout-button" class="logout-button" type="button">Log out</button>
+                </div>
+            </section>
+
+            <!-- WORKER DASHBOARD -->
+            <section id="page-worker-dashboard" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Healthcare worker workspace</p>
+                        <h2>Shared patients</h2>
+                        <p>Only patients who have granted you access appear here.</p>
+                    </div>
+                    <button id="worker-refresh" class="wa-button" type="button">Refresh</button>
+                </div>
+                <p id="worker-status" class="wa-status" role="status" aria-live="polite"></p>
+                <div id="worker-patient-list" class="wa-list"></div>
+            </section>
+
+            <!-- WORKER CAREGIVER NOTIFICATIONS -->
+            <section id="page-worker-notifications" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Healthcare worker workspace</p>
+                        <h2>Caregiver notifications</h2>
+                        <p>Only alerts enabled by assigned patients with active consent appear here.</p>
+                    </div>
+                    <button type="button" class="secondary-button" data-go="worker-dashboard">← Back to Dashboard</button>
+                </div>
+                <section class="wa-panel">
+                    <button id="enable-caregiver-browser-notifications" type="button" class="secondary-button">Enable browser notifications</button>
+                    <p id="caregiver-browser-notification-status" class="field-help" aria-live="polite"></p>
+                    <div id="worker-caregiver-notifications" class="wa-list" aria-live="polite"></div>
+                </section>
+            </section>
+
+            <!-- WORKER HEALTH CONTENT -->
+            <section id="page-worker-content" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Healthcare worker workspace</p>
+                        <h2>Health content</h2>
+                        <p>Submit general, source-referenced health-awareness material for administrator review. Do not submit patient-identifying information, diagnoses or individual treatment instructions.</p>
+                    </div>
+                    <button type="button" class="secondary-button" data-go="worker-dashboard">← Back to Dashboard</button>
+                </div>
+                <section class="wa-panel worker-content-panel">
+                    <form id="worker-content-form" class="admin-form">
+                        <label for="worker-content-title">Title</label>
+                        <input id="worker-content-title" type="text" minlength="4" maxlength="120" required>
+
+                        <label for="worker-content-category">Topic</label>
+                        <select id="worker-content-category" required>
+                            <option value="maternal_health">Maternal health</option>
+                            <option value="child_health">Child health</option>
+                            <option value="elderly_care">Elderly care</option>
+                            <option value="general_health">General health</option>
+                        </select>
+
+                        <label for="worker-content-language">Content language</label>
+                        <select id="worker-content-language" required>
+                            <option value="en">English</option>
+                            <option value="te">తెలుగు</option>
+                            <option value="hi">हिन्दी</option>
+                        </select>
+
+                        <label for="worker-content-summary">Short summary</label>
+                        <textarea id="worker-content-summary" rows="2" minlength="10" maxlength="300" required></textarea>
+
+                        <label for="worker-content-body">Educational content</label>
+                        <textarea id="worker-content-body" rows="5" minlength="30" maxlength="5000" required></textarea>
+
+                        <label for="worker-content-source">Reference source URL</label>
+                        <input id="worker-content-source" type="url" maxlength="500" placeholder="https://..." required>
+
+                        <button type="submit" class="wa-button">Submit for admin review</button>
+                    </form>
+                    <p id="worker-content-status" class="wa-status" role="status" aria-live="polite"></p>
+                    <div class="section-heading">
+                        <h3>My submissions</h3>
+                        <button id="worker-content-refresh" type="button" class="wa-button wa-button-secondary">Refresh submissions</button>
+                    </div>
+                    <div id="worker-content-list" class="wa-list"></div>
+                </section>
+            </section>
+
+            <!-- ADMIN PAGES -->
+            <section id="page-admin-dashboard" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Administration</p>
+                        <h2>CareConnect overview</h2>
+                        <p>Monitor registrations, accounts, care assignments and health content.</p>
+                    </div>
+                </div>
+                <p id="admin-status" class="wa-status" role="status" aria-live="polite"></p>
+                <div class="admin-overview-grid">
+                    <article class="admin-stat-card">
+                        <span>Total accounts</span>
+                        <strong id="admin-stat-users">—</strong>
+                    </article>
+                    <article class="admin-stat-card">
+                        <span>Pending registrations</span>
+                        <strong id="admin-stat-pending">—</strong>
+                    </article>
+                    <article class="admin-stat-card">
+                        <span>Active patient assignments</span>
+                        <strong id="admin-stat-assignments">—</strong>
+                    </article>
+                </div>
+                <div class="admin-quick-links">
+                    <button type="button" class="wa-button" data-go="admin-users">Manage users</button>
+                    <button type="button" class="wa-button" data-go="admin-approvals">Review registrations</button>
+                    <button type="button" class="wa-button" data-go="admin-assignments">Manage assignments</button>
+                    <button type="button" class="wa-button" data-go="admin-knowledge">Review health content</button>
+                </div>
+            </section>
+
+            <section id="page-admin-users" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Administration</p>
+                        <h2>User management</h2>
+                        <p>Create accounts, update profile details, activate or deactivate access, and archive accounts safely.</p>
+                    </div>
+                    <button id="admin-refresh-users" class="wa-button" type="button">Refresh users</button>
+                    <button type="button" class="secondary-button module-back-button" data-go="admin-dashboard">← Back to Dashboard</button>
+                </div>
+                <p id="admin-users-status" class="wa-status" role="status" aria-live="polite"></p>
+                <section class="wa-panel">
+                    <h3>Create an account</h3>
+                    <p>Admin-created patient and healthcare-worker accounts are approved immediately.</p>
+                    <form id="admin-create-user-form" class="admin-form">
+                        <label for="admin-create-name">Full name</label>
+                        <input id="admin-create-name" type="text" minlength="2" maxlength="120" required>
+
+                        <label for="admin-create-email">Email address</label>
+                        <input id="admin-create-email" type="email" required>
+
+                        <label for="admin-create-mobile">Mobile number</label>
+                        <input id="admin-create-mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" minlength="10" maxlength="10" required>
+
+                        <label for="admin-create-role">Account type</label>
+                        <select id="admin-create-role" required>
+                            <option value="patient">Patient</option>
+                            <option value="healthcare_worker">Healthcare Worker</option>
+                        </select>
+
+                        <label for="admin-create-language">Preferred language</label>
+                        <select id="admin-create-language" required>
+                            <option value="en">English</option>
+                            <option value="te">తెలుగు</option>
+                            <option value="hi">हिन्दी</option>
+                            <option value="ta">தமிழ்</option>
+                            <option value="ml">മലയാളം</option>
+                        </select>
+
+                        <label for="admin-create-password">Temporary password</label>
+                        <input id="admin-create-password" type="password" minlength="8" maxlength="128" required>
+
+                        <div id="admin-create-location-fields">
+                            <h4>Patient location</h4>
+                            <label for="admin-create-state">State</label>
+                            <input id="admin-create-state" type="text" maxlength="100" value="Andhra Pradesh" required>
+                            <label for="admin-create-district">District</label>
+                            <input id="admin-create-district" type="text" maxlength="100" required>
+                            <label for="admin-create-mandal">Mandal</label>
+                            <input id="admin-create-mandal" type="text" maxlength="100" required>
+                            <label for="admin-create-village">Village / Town</label>
+                            <input id="admin-create-village" type="text" maxlength="120" required>
+                            <label for="admin-create-health-info">Basic health information (optional)</label>
+                            <textarea id="admin-create-health-info" rows="3" maxlength="1000"></textarea>
+                        </div>
+
+                        <div id="admin-create-worker-fields" class="hidden">
+                            <h4>Healthcare-worker information</h4>
+                            <label for="admin-create-qualification">Qualification</label>
+                            <input id="admin-create-qualification" type="text" maxlength="200" placeholder="e.g. GNM, ANM, MBBS">
+                            <label for="admin-create-organization">Organization / Institution (optional)</label>
+                            <input id="admin-create-organization" type="text" maxlength="200">
+                            <label for="admin-create-service-area">Service area</label>
+                            <textarea id="admin-create-service-area" rows="2" maxlength="300" placeholder="Villages or areas served"></textarea>
+                        </div>
+
+                        <button type="submit" class="wa-button">Create account and grant access</button>
+                    </form>
+                    <p id="admin-create-user-status" class="wa-status" role="status" aria-live="polite"></p>
+                </section>
+                <section class="wa-panel">
+                    <h3>All user accounts</h3>
+                    <div id="admin-user-list" class="wa-list"></div>
+                </section>
+            </section>
+
+            <section id="page-admin-approvals" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Administration</p>
+                        <h2>Registration approvals</h2>
+                        <p>Review public patient and healthcare-worker registrations before granting access.</p>
+                    </div>
+                    <button id="admin-refresh-approvals" class="wa-button" type="button">Refresh registrations</button>
+                    <button type="button" class="secondary-button module-back-button" data-go="admin-dashboard">← Back to Dashboard</button>
+                </div>
+                <p id="admin-approval-status" class="wa-status" role="status" aria-live="polite"></p>
+                <div id="admin-pending-workers" class="wa-list">
+                    <p class="empty-state">Loading pending registrations...</p>
+                </div>
+            </section>
+
+            <section id="page-admin-assignments" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Administration</p>
+                        <h2>Patient assignments</h2>
+                        <p>Assign approved healthcare workers to approved patient accounts.</p>
+                    </div>
+                    <button type="button" class="secondary-button module-back-button" data-go="admin-dashboard">← Back to Dashboard</button>
+                </div>
+                <section class="wa-panel">
+                    <h3>Assign a healthcare worker</h3>
+                    <label for="care-team-patient">Patient</label>
+                    <select id="care-team-patient"></select>
+                    <label for="care-team-worker">Approved healthcare worker</label>
+                    <select id="care-team-worker"></select>
+                    <button type="button" id="care-team-assign" class="wa-button">Assign patient</button>
+                    <p id="care-team-status" class="wa-status" role="status" aria-live="polite"></p>
+                    <div id="care-team-assignments" class="wa-list"></div>
+                </section>
+            </section>
+
+            <section id="page-admin-knowledge" class="page-section hidden">
+                <div class="wa-page-header">
+                    <div>
+                        <p class="wa-eyebrow">Administration</p>
+                        <h2>Knowledge review</h2>
+                        <p>Review source-verified health education content before publication.</p>
+                    </div>
+                    <button id="admin-refresh-knowledge" class="wa-button" type="button">Refresh content</button>
+                    <button type="button" class="secondary-button module-back-button" data-go="admin-dashboard">← Back to Dashboard</button>
+                </div>
+                <p id="admin-knowledge-status" class="wa-status" role="status" aria-live="polite"></p>
+                <section class="wa-panel">
+                    <label for="admin-knowledge-kind">Content collection</label>
+                    <select id="admin-knowledge-kind">
+                        <option value="faqs">FAQs</option>
+                        <option value="symptoms">Symptoms</option>
+                        <option value="health_guidance">Health guidance</option>
+                    </select>
+                    <div id="admin-knowledge-list" class="wa-list"></div>
+                </section>
+                <section class="wa-panel">
+                    <h3>Healthcare worker submissions</h3>
+                    <p>Review source-referenced educational submissions before making them visible to patients. Admin approval is a publication review, not clinical certification.</p>
+                    <div id="admin-worker-content-list" class="wa-list"></div>
+                </section>
+            </section>
+
+            <footer class="app-footer">
+                <p>CareConnect · Healthcare for everyone</p>
+                <p>For health education and communication support. Not a substitute for professional medical advice.</p>
+            </footer>
+        </main>
+    </div>
+
+<script>
+(() => {
+    const translations = {
+        en: {
+            all: "All topics",
+            maternal_health: "Maternal health",
+            child_health: "Child healthcare",
+            elderly_care: "Elderly care",
+            general_health: "General health",
+            chooseTopic: "Choose a topic",
+            exploreTopics: "Explore topics",
+            recommendations: "Recommendations",
+            selectTopics: "Select the topics you would like to explore.",
+            showRecommendations: "Show recommendations"
+        },
+        te: {
+            all: "అన్ని అంశాలు",
+            maternal_health: "మాతృ ఆరోగ్యం",
+            child_health: "శిశు ఆరోగ్యం",
+            elderly_care: "వృద్ధుల సంరక్షణ",
+            general_health: "సాధారణ ఆరోగ్యం",
+            chooseTopic: "అంశాన్ని ఎంచుకోండి",
+            exploreTopics: "అంశాలను చూడండి",
+            recommendations: "ఆరోగ్య సిఫార్సులు",
+            selectTopics: "మీరు తెలుసుకోవాలనుకునే అంశాలను ఎంచుకోండి.",
+            showRecommendations: "సిఫార్సులను చూపించండి"
+        },
+        hi: {
+            all: "सभी विषय",
+            maternal_health: "मातृ स्वास्थ्य",
+            child_health: "बाल स्वास्थ्य",
+            elderly_care: "बुजुर्गों की देखभाल",
+            general_health: "सामान्य स्वास्थ्य",
+            chooseTopic: "विषय चुनें",
+            exploreTopics: "विषय देखें",
+            recommendations: "स्वास्थ्य सुझाव",
+            selectTopics: "उन विषयों को चुनें जिनके बारे में आप जानना चाहते हैं।",
+            showRecommendations: "सुझाव दिखाएँ"
+        }
+    };
+
+    function updateEducation(language) {
+        const t = translations[language] || translations.en;
+        const category = document.getElementById("education-category");
+
+        if (category) {
+            [...category.options].forEach(option => {
+                if (t[option.value]) {
+                    option.textContent = t[option.value];
+                }
+            });
+        }
+
+        const label = document.querySelector(
+            'label[for="education-category"]'
+        );
+        if (label) label.textContent = t.chooseTopic;
+
+        const button = document.getElementById("load-education");
+        if (button) button.textContent = t.exploreTopics;
+    }
+
+    function updateRecommendations(language) {
+        const t = translations[language] || translations.en;
+
+        document.querySelectorAll(
+            '#page-recommendations input[name="recommendation-topic"]'
+        ).forEach(input => {
+            const span = input.closest("label")?.querySelector("span");
+            if (span && t[input.value]) {
+                span.textContent = t[input.value];
+            }
+        });
+
+        const heading = document.querySelector(
+            "#page-recommendations .page-intro h1"
+        );
+        if (heading) heading.textContent = t.recommendations;
+
+        const button = document.getElementById("get-recommendations");
+        if (button) button.textContent = t.showRecommendations;
+
+        const description = document.querySelector(
+            "#page-recommendations .content-card > p"
+        );
+        if (description) description.textContent = t.selectTopics;
+    }
+
+    document.getElementById("education-language")
+        ?.addEventListener("change", event => {
+            updateEducation(event.target.value);
+        });
+
+    document.getElementById("recommendation-language")
+        ?.addEventListener("change", event => {
+            updateRecommendations(event.target.value);
+        });
+
+    document.addEventListener("careconnect:language-changed", event => {
+        const language = event.detail?.language || "en";
+        updateEducation(language);
+        updateRecommendations(language);
+    });
+
+    updateEducation(
+        document.getElementById("education-language")?.value || "en"
+    );
+
+    updateRecommendations(
+        document.getElementById("recommendation-language")?.value || "en"
+    );
+})();
+</script>
+
+    <script type="module" src="./js/core/app.js?v=7"></script>
+</body>
+</html>

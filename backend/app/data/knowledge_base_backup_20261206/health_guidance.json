@@ -1,0 +1,676 @@
+[
+  {
+    "id": "guidance_handwashing_001",
+    "topic": "handwashing",
+    "keywords": [
+      "handwashing",
+      "hand hygiene",
+      "washing hands",
+      "soap",
+      "చేతులు కడుక్కోవడం",
+      "చేతుల పరిశుభ్రత",
+      "हाथ धोना",
+      "हाथों की स्वच्छता"
+    ],
+    "title": {
+      "en": "🤲 Handwashing and hand hygiene",
+      "te": "🤲 చేతులు కడుక్కోవడం మరియు చేతుల పరిశుభ్రత",
+      "hi": "🤲 हाथ धोना और हाथों की स्वच्छता"
+    },
+    "summary": {
+      "en": "Cleaning hands with soap and water helps reduce the spread of germs and infections.",
+      "te": "సబ్బు మరియు నీటితో చేతులు కడుక్కోవడం వల్ల సూక్ష్మక్రిములు మరియు అంటువ్యాధుల వ్యాప్తి తగ్గుతుంది.",
+      "hi": "साबुन और पानी से हाथों को साफ करना कीटाणुओं और संक्रमणों के प्रसार को कम करने में मदद करता है।"
+    },
+    "key_points": {
+      "en": [
+        "Wash hands before preparing food and before eating or feeding someone.",
+        "Wash hands after using the toilet.",
+        "Use soap and water and clean all parts of your hands."
+      ],
+      "te": [
+        "ఆహారం తయారు చేసే ముందు మరియు తినే ముందు లేదా ఇతరులకు ఆహారం పెట్టే ముందు చేతులు కడుక్కోండి.",
+        "మరుగుదొడ్డి ఉపయోగించిన తర్వాత చేతులు కడుక్కోండి.",
+        "సబ్బు మరియు నీటితో చేతుల అన్ని భాగాలను శుభ్రం చేయండి."
+      ],
+      "hi": [
+        "खाना बनाने से पहले और खाने से पहले या किसी को खिलाने से पहले हाथ धोएं।",
+        "शौचालय का उपयोग करने के बाद हाथ धोएं।",
+        "साबुन और पानी का उपयोग करें और अपने हाथों के सभी हिस्सों को साफ करें।"
+      ]
+    },
+    "sources": [
+      {
+        "title": "WHO Community Hand Hygiene Guidelines",
+        "url": "https://www.who.int/publications/i/item/9789240116559"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "guidance_safe_water_001",
+    "topic": "safe_water",
+    "keywords": [
+      "safe water",
+      "drinking water",
+      "water storage",
+      "clean water",
+      "తాగునీరు",
+      "శుభ్రమైన నీరు",
+      "सुरक्षित पानी"
+    ],
+    "title": {
+      "en": "🚰 Safe drinking water",
+      "te": "🚰 సురక్షితమైన తాగునీరు",
+      "hi": "🚰 सुरक्षित पीने का पानी"
+    },
+    "summary": {
+      "en": "Unsafe drinking water can spread diseases. Safe collection, storage and handling of drinking water are important.",
+      "te": "సురక్షితం కాని తాగునీటి వల్ల వ్యాధులు వ్యాపించవచ్చు. తాగునీటిని సురక్షితంగా సేకరించడం, నిల్వ చేయడం మరియు ఉపయోగించడం ముఖ్యం.",
+      "hi": "असुरक्षित पीने के पानी से बीमारियाँ फैल सकती हैं। पीने के पानी का सुरक्षित संग्रह, भंडारण और हैंडलिंग महत्वपूर्ण है।"
+    },
+    "key_points": {
+      "en": [
+        "Use a safe drinking-water source.",
+        "Keep drinking water in a clean, covered container.",
+        "Handle stored water carefully to avoid contamination."
+      ],
+      "te": [
+        "సురక్షితమైన తాగునీటి వనరును ఉపయోగించండి.",
+        "తాగునీటిని శుభ్రమైన, మూత ఉన్న పాత్రలో నిల్వ చేయండి.",
+        "నిల్వ చేసిన నీరు కలుషితం కాకుండా జాగ్రత్తగా ఉపయోగించండి."
+      ],
+      "hi": [
+        "सुरक्षित पीने के पानी के स्रोत का उपयोग करें।",
+        "पीने के पानी को साफ, ढके हुए कंटेनर में रखें।",
+        "भंडारित पानी को सावधानीपूर्वक संभालें ताकि संदूषण से बचा जा सके।"
+      ]
+    },
+    "sources": [
+      {
+        "title": "WHO Drinking-water Fact Sheet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+      },
+      {
+        "title": "WHO Household Water Collection and Storage Practices",
+        "url": "https://www.who.int/"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "guidance_diarrhoea_prevention_001",
+    "topic": "diarrhoea_prevention",
+    "keywords": [
+      "diarrhoea prevention",
+      "diarrhea prevention",
+      "prevent diarrhoea",
+      "hygiene",
+      "విరేచనాల నివారణ",
+      "दस्त से बचाव"
+    ],
+    "title": {
+      "en": "🤢 Preventing diarrhoeal diseases",
+      "te": "🤢 విరేచనాల నివారణ",
+      "hi": "🤢 दस्त से बचाव"
+    },
+    "summary": {
+      "en": "Safe drinking water, sanitation, handwashing and safe food handling help reduce the spread of diarrhoeal diseases.",
+      "te": "సురక్షితమైన తాగునీరు, పారిశుధ్యం, చేతులు కడుక్కోవడం మరియు ఆహారాన్ని సురక్షితంగా నిర్వహించడం వల్ల విరేచనాల వ్యాప్తి తగ్గుతుంది.",
+      "hi": "सुरक्षित पीने का पानी, स्वच्छता, हाथ धोना और सुरक्षित भोजन हैंडलिंग दस्त रोगों के प्रसार को कम करने में मदद करते हैं।"
+    },
+    "key_points": {
+      "en": [
+        "Use safe drinking water.",
+        "Wash hands with soap at important times.",
+        "Handle and prepare food hygienically.",
+        "Use proper sanitation."
+      ],
+      "te": [
+        "సురక్షితమైన తాగునీటిని ఉపయోగించండి.",
+        "ముఖ్యమైన సమయాల్లో సబ్బుతో చేతులు కడుక్కోండి.",
+        "ఆహారాన్ని పరిశుభ్రంగా తయారు చేసి నిర్వహించండి.",
+        "సరైన పారిశుధ్య పద్ధతులను పాటించండి."
+      ],
+      "hi": [
+        "सुरक्षित पीने के पानी का उपयोग करें।",
+        "महत्वपूर्ण समय पर साबुन से हाथ धोएं।",
+        "भोजन को स्वच्छता के साथ संभालें और तैयार करें।",
+        "उचित स्वच्छता का उपयोग करें।"
+      ]
+    },
+    "sources": [
+      {
+        "title": "WHO Diarrhoeal Disease Fact Sheet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "guidance_food_hygiene_001",
+    "topic": "food_safety",
+    "keywords": [
+      "food hygiene",
+      "clean cooking",
+      "food storage",
+      "ఆహార పరిశుభ్రత",
+      "खाद्य स्वच्छता"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/food-safety"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Safer food preparation at home"
+    },
+    "summary": {
+      "en": "Simple food-safety habits help reduce infections from contaminated food and water."
+    },
+    "key_points": {
+      "en": [
+        "Wash hands before cooking and eating",
+        "Use safe water and clean utensils",
+        "Separate raw foods from cooked foods",
+        "Cook food thoroughly and store it safely",
+        "Avoid spoiled or uncovered food"
+      ]
+    }
+  },
+  {
+    "id": "guidance_mosquito_control_001",
+    "topic": "mosquito_prevention",
+    "keywords": [
+      "mosquito control",
+      "stagnant water",
+      "mosquito breeding",
+      "దోమల నివారణ",
+      "దోమలు",
+      "मच्छर नियंत्रण"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Reduce mosquito breeding around the home"
+    },
+    "summary": {
+      "en": "Mosquitoes that spread dengue and other illnesses can breed in water-holding containers around homes."
+    },
+    "key_points": {
+      "en": [
+        "Empty, scrub or cover water containers regularly",
+        "Remove discarded items that collect rainwater",
+        "Use window screens, suitable repellents and protective clothing",
+        "Use mosquito nets where appropriate",
+        "Follow local health-worker advice during outbreaks"
+      ]
+    }
+  },
+  {
+    "id": "guidance_heat_safety_001",
+    "topic": "heat_health",
+    "keywords": [
+      "heat safety",
+      "hot weather",
+      "heat wave safety",
+      "వడదెబ్బ నివారణ",
+      "ఎండలో జాగ్రత్తలు",
+      "गर्मी से बचाव"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/heatwaves"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Stay safer during hot weather"
+    },
+    "summary": {
+      "en": "Heat can cause serious illness, especially for outdoor workers, older adults, infants and people with existing health conditions."
+    },
+    "key_points": {
+      "en": [
+        "Drink water regularly and do not wait until very thirsty",
+        "Take breaks in shade or a cool place",
+        "Avoid heavy work during the hottest hours when possible",
+        "Wear light, loose clothing",
+        "Check on older neighbours and people living alone",
+        "Get emergency help for collapse, confusion or seizures"
+      ]
+    }
+  },
+  {
+    "id": "guidance_pregnancy_care_001",
+    "topic": "maternal_health",
+    "keywords": [
+      "pregnancy care",
+      "antenatal",
+      "pregnant women",
+      "గర్భిణీ సంరక్షణ",
+      "गर्भावस्था देखभाल"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/maternal-health"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Pregnancy care and birth preparedness"
+    },
+    "summary": {
+      "en": "Care during pregnancy, childbirth and after birth should be provided by trained health professionals."
+    },
+    "key_points": {
+      "en": [
+        "Register for antenatal care early at a health facility",
+        "Attend check-ups and recommended tests",
+        "Discuss nutrition, supplements and vaccinations with the health worker",
+        "Plan transport and the place of birth",
+        "Seek urgent care for bleeding, convulsions, severe headache or difficulty breathing"
+      ]
+    }
+  },
+  {
+    "id": "guidance_child_feeding_001",
+    "topic": "child_health",
+    "keywords": [
+      "child nutrition",
+      "infant feeding",
+      "breastfeeding",
+      "పిల్లల పోషణ",
+      "శిశు ఆహారం",
+      "बच्चों का पोषण"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/infant-and-young-child-feeding"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Infant and young child feeding"
+    },
+    "summary": {
+      "en": "Good feeding practices support growth and development during early childhood."
+    },
+    "key_points": {
+      "en": [
+        "Give only breast milk for the first six months, as recommended by WHO",
+        "From around six months, introduce safe, age-appropriate complementary foods",
+        "Continue breastfeeding up to two years or beyond",
+        "Offer a variety of nutritious foods with suitable texture and frequency",
+        "Ask a health worker about poor feeding or growth concerns"
+      ]
+    }
+  },
+  {
+    "id": "guidance_vaccination_001",
+    "topic": "immunization",
+    "keywords": [
+      "vaccination",
+      "immunization schedule",
+      "vaccine card",
+      "టీకాలు",
+      "టీకాల కార్డు",
+      "टीकाकरण"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/vaccines-and-immunization"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Keep vaccinations up to date"
+    },
+    "summary": {
+      "en": "Vaccines help protect children and adults from serious infectious diseases. The recommended schedule depends on age and local national guidance."
+    },
+    "key_points": {
+      "en": [
+        "Keep the vaccination card safe and bring it to each visit",
+        "Ask the government health centre about missed or due doses",
+        "Do not assume a missed dose means the schedule must be abandoned",
+        "Ask a health worker about expected reactions and when to seek help"
+      ]
+    }
+  },
+  {
+    "id": "guidance_elder_fall_prevention_001",
+    "topic": "elderly_health",
+    "keywords": [
+      "fall prevention",
+      "older adult safety",
+      "elderly home safety",
+      "వృద్ధుల పడిపోవడం",
+      "बुजुर्ग गिरने से बचाव"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/ageing"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Make the home safer for older adults"
+    },
+    "summary": {
+      "en": "Simple changes can help reduce falls and support independence for older adults."
+    },
+    "key_points": {
+      "en": [
+        "Keep floors and walking paths clear and dry",
+        "Provide good lighting, especially near steps and toilets",
+        "Use stable handrails where possible",
+        "Encourage suitable activity and regular vision checks",
+        "Ask a health worker to review medicines that may cause dizziness"
+      ]
+    }
+  },
+  {
+    "id": "guidance_physical_activity_001",
+    "topic": "healthy_living",
+    "keywords": [
+      "physical activity",
+      "exercise",
+      "walking",
+      "వ్యాయామం",
+      "నడక",
+      "शारीरिक गतिविधि",
+      "टहलना"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/physical-activity"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Move regularly for better health"
+    },
+    "summary": {
+      "en": "Regular physical activity supports physical and mental health. Choose activities suitable for age, ability and health status."
+    },
+    "key_points": {
+      "en": [
+        "Walking, household activity, cycling or active play can count",
+        "Start gently if you have been inactive",
+        "Reduce long periods of sitting",
+        "Older adults can include balance and strength activities suited to their ability",
+        "Ask a health professional before starting strenuous activity if you have health concerns"
+      ]
+    }
+  },
+  {
+    "id": "guidance_mental_wellbeing_001",
+    "topic": "mental_wellbeing",
+    "keywords": [
+      "mental health",
+      "stress",
+      "emotional wellbeing",
+      "మనసు ఆరోగ్యం",
+      "ఒత్తిడి",
+      "मानसिक स्वास्थ्य",
+      "तनाव"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/mental-health"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Everyday steps for mental well-being"
+    },
+    "summary": {
+      "en": "Mental well-being is part of overall health. People can seek support for stress, sadness, worry or sleep problems."
+    },
+    "key_points": {
+      "en": [
+        "Keep regular sleep and meal routines where possible",
+        "Stay connected with trusted family or friends",
+        "Make time for safe activities and movement",
+        "Speak with a health professional if distress persists or affects daily life",
+        "If someone may harm themselves or is in immediate danger, seek urgent local help"
+      ]
+    }
+  },
+  {
+    "id": "guidance_tb_prevention_001",
+    "topic": "tuberculosis",
+    "keywords": [
+      "TB prevention",
+      "tuberculosis prevention",
+      "cough hygiene",
+      "క్షయ నివారణ",
+      "टीबी से बचाव"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/tuberculosis"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Reduce the spread of respiratory infections and TB"
+    },
+    "summary": {
+      "en": "Respiratory infections can spread through the air. Early assessment and good ventilation help protect households and communities."
+    },
+    "key_points": {
+      "en": [
+        "Keep indoor spaces well ventilated",
+        "Cover coughs and sneezes and wash hands",
+        "Seek assessment for a cough lasting two weeks or more or other TB symptoms",
+        "Follow health-worker instructions if diagnosed",
+        "Do not stigmatize people receiving TB care"
+      ]
+    }
+  },
+  {
+    "id": "guidance_safe_sanitation_001",
+    "topic": "sanitation",
+    "keywords": [
+      "sanitation",
+      "toilet hygiene",
+      "waste disposal",
+      "పారిశుధ్యం",
+      "మరుగుదొడ్డి పరిశుభ్రత",
+      "स्वच्छता"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/india/health-topics/water-sanitation-and-hygiene-wash"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Household sanitation and hygiene"
+    },
+    "summary": {
+      "en": "Safe sanitation and hygienic waste disposal help prevent the spread of infections."
+    },
+    "key_points": {
+      "en": [
+        "Use a clean, safe toilet where available",
+        "Wash hands with soap after toilet use and after cleaning a child",
+        "Dispose of child faeces safely",
+        "Keep drinking water and food away from waste",
+        "Keep household and community surroundings clean"
+      ]
+    }
+  }
+]

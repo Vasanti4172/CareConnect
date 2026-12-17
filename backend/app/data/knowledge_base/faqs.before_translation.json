@@ -1,0 +1,906 @@
+[
+  {
+    "id": "faq_antibiotics_001",
+    "topic": "medicine_safety",
+    "keywords": [
+      "antibiotics",
+      "medicine",
+      "prescription",
+      "drug resistance",
+      "యాంటీబయాటిక్స్",
+      "एंटीबायोटिक्स"
+    ],
+    "question": {
+      "en": "Why should antibiotics only be taken when prescribed by a doctor?",
+      "te": "డాక్టర్ సూచించినప్పుడు మాత్రమే యాంటీబయాటిక్స్ ఎందుకు తీసుకోవాలి?",
+      "hi": "डॉक्टर की सलाह पर ही एंटीबायोटिक्स क्यों लेनी चाहिए?"
+    },
+    "answer": {
+      "en": "Antibiotics are used to treat certain bacterial infections. They do not work against viral illnesses such as common colds. Taking them unnecessarily or without medical advice can contribute to antibiotic resistance. Always follow a qualified doctor's prescription and never share leftover antibiotics.",
+      "te": "యాంటీబయాటిక్స్ కొన్ని బ్యాక్టీరియా ఇన్ఫెక్షన్లకు చికిత్స చేయడానికి ఉపయోగిస్తారు. సాధారణ జలుబు వంటి వైరస్ వల్ల వచ్చే అనారోగ్యాలకు ఇవి పనిచేయవు. అవసరం లేకుండా లేదా వైద్యుల సలహా లేకుండా తీసుకోవడం వల్ల యాంటీబయాటిక్ నిరోధకత పెరగవచ్చు. అర్హత కలిగిన వైద్యుల సూచనలను పాటించండి. మిగిలిపోయిన యాంటీబయాటిక్స్‌ను ఇతరులతో పంచుకోవద్దు.",
+      "hi": "एंटीबायोटिक्स का उपयोग कुछ बैक्टीरिया संक्रमणों के इलाज के लिए किया जाता है। ये सामान्य सर्दी जैसी वायरल बीमारियों पर काम नहीं करतीं। बिना जरूरत या डॉक्टर की सलाह के इन्हें लेने से एंटीबायोटिक प्रतिरोध बढ़ सकता है। हमेशा योग्य डॉक्टर की सलाह मानें और बची हुई एंटीबायोटिक्स किसी दूसरे व्यक्ति को न दें।"
+    },
+    "source": [
+      {
+        "name": "National Centre for Disease Control - FAQs on Antimicrobial Resistance",
+        "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/Frequently-asked-questions-on-Antimicrobial-Resistance.pdf"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-03",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "faq_child_vaccination_001",
+    "topic": "immunization",
+    "keywords": [
+      "vaccination",
+      "immunization",
+      "child vaccines",
+      "government vaccination",
+      "టీకాలు",
+      "टीकाकरण"
+    ],
+    "question": {
+      "en": "Why are vaccinations important for babies and children?",
+      "te": "శిశువులు మరియు పిల్లలకు టీకాలు ఎందుకు ముఖ్యమైనవి?",
+      "hi": "शिशुओं और बच्चों के लिए टीकाकरण क्यों जरूरी है?"
+    },
+    "answer": {
+      "en": "Vaccinations help protect children from serious diseases such as polio, measles and hepatitis B. India's Universal Immunisation Programme provides recommended vaccines free of cost through government health facilities. Follow the National Immunization Schedule and keep your child's vaccination card updated. Contact your nearest government health centre for guidance.",
+      "te": "పోలియో, మీజిల్స్ మరియు హెపటైటిస్ బి వంటి తీవ్రమైన వ్యాధుల నుంచి పిల్లలను రక్షించడంలో టీకాలు సహాయపడతాయి. భారతదేశంలోని యూనివర్సల్ ఇమ్యూనైజేషన్ ప్రోగ్రామ్ ద్వారా ప్రభుత్వ ఆరోగ్య కేంద్రాల్లో సిఫార్సు చేసిన టీకాలు ఉచితంగా అందిస్తారు. జాతీయ టీకాల షెడ్యూల్‌ను పాటించి, పిల్లల టీకాల కార్డును తాజాగా ఉంచండి. మరిన్ని వివరాలకు సమీపంలోని ప్రభుత్వ ఆరోగ్య కేంద్రాన్ని సంప్రదించండి.",
+      "hi": "टीकाकरण बच्चों को पोलियो, खसरा और हेपेटाइटिस बी जैसी गंभीर बीमारियों से बचाने में मदद करता है। भारत के सार्वभौमिक टीकाकरण कार्यक्रम के तहत सरकारी स्वास्थ्य केंद्रों में निर्धारित टीके मुफ्त दिए जाते हैं। राष्ट्रीय टीकाकरण कार्यक्रम का पालन करें और बच्चे का टीकाकरण कार्ड अपडेट रखें। जानकारी के लिए नजदीकी सरकारी स्वास्थ्य केंद्र से संपर्क करें।"
+    },
+    "source": [
+      {
+        "name": "National Health Mission - FAQs on Immunization",
+        "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/FAQ_on_Immunization_for_Health_Workers-English.pdf"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-03",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "faq_dengue_prevention_001",
+    "topic": "mosquito_borne_diseases",
+    "keywords": [
+      "dengue",
+      "mosquito bites",
+      "mosquito prevention",
+      "malaria",
+      "డెంగ్యూ",
+      "डेंगू"
+    ],
+    "question": {
+      "en": "How can I protect my family from mosquito-borne diseases?",
+      "te": "దోమల ద్వారా వ్యాపించే వ్యాధుల నుంచి నా కుటుంబాన్ని ఎలా రక్షించుకోవాలి?",
+      "hi": "मैं अपने परिवार को मच्छरों से फैलने वाली बीमारियों से कैसे बचा सकता हूँ?"
+    },
+    "answer": {
+      "en": "Prevent mosquito breeding by removing standing water from coolers, pots, tyres and containers. Keep water storage containers covered. Use mosquito nets, window screens and suitable mosquito repellents to reduce mosquito bites. Seek medical advice if you develop fever or other concerning symptoms.",
+      "te": "కూలర్లు, కుండీలు, పాత టైర్లు మరియు ఇతర పాత్రల్లో నిల్వ ఉన్న నీటిని తొలగించి దోమలు పెరగకుండా చూడండి. నీటిని నిల్వ చేసే పాత్రలకు మూతలు పెట్టండి. దోమల కాటును తగ్గించడానికి దోమతెరలు, కిటికీలకు జాలీలు మరియు తగిన దోమల నివారణ మందులను ఉపయోగించండి. జ్వరం లేదా ఇతర ఆందోళన కలిగించే లక్షణాలు ఉంటే వైద్య సలహా పొందండి.",
+      "hi": "कूलर, गमलों, पुराने टायरों और अन्य बर्तनों में जमा पानी हटाकर मच्छरों को पनपने से रोकें। पानी रखने वाले बर्तनों को ढककर रखें। मच्छरों के काटने से बचने के लिए मच्छरदानी, खिड़कियों पर जाली और उपयुक्त मच्छर भगाने वाले साधनों का उपयोग करें। बुखार या अन्य चिंताजनक लक्षण होने पर डॉक्टर से सलाह लें।"
+    },
+    "source": [
+      {
+        "name": "Ministry of Health and Family Welfare - Prevention and Control of Vector-Borne Diseases",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241081"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-03",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "faq_balanced_diet_001",
+    "topic": "nutrition",
+    "keywords": [
+      "balanced diet",
+      "healthy food",
+      "nutrition",
+      "vegetables",
+      "fruits",
+      "సమతుల్య ఆహారం",
+      "संतुलित आहार"
+    ],
+    "question": {
+      "en": "What should I include in a healthy and balanced daily diet?",
+      "te": "రోజువారీ ఆరోగ్యకరమైన సమతుల్య ఆహారంలో ఏమేమి ఉండాలి?",
+      "hi": "रोजाना के संतुलित और स्वस्थ आहार में क्या शामिल करना चाहिए?"
+    },
+    "answer": {
+      "en": "Include a variety of foods such as whole grains, pulses, vegetables, fruits, nuts and seeds. Include suitable protein-rich foods and milk or curd if part of your diet. Drink adequate safe water and limit excess salt, sugar and highly processed foods. A balanced diet should provide different nutrients needed for good health.",
+      "te": "తృణధాన్యాలు, పప్పులు, కూరగాయలు, పండ్లు, గింజలు మరియు విత్తనాలు వంటి వివిధ ఆహార పదార్థాలను మీ ఆహారంలో చేర్చండి. మీ ఆహార అలవాట్లకు అనుగుణంగా ప్రోటీన్ అధికంగా ఉండే పదార్థాలు, పాలు లేదా పెరుగు తీసుకోండి. తగినంత సురక్షితమైన నీటిని తాగండి. అధిక ఉప్పు, చక్కెర మరియు ఎక్కువగా ప్రాసెస్ చేసిన ఆహారాలను పరిమితం చేయండి. ఆరోగ్యానికి అవసరమైన వివిధ పోషకాలు సమతుల్య ఆహారం ద్వారా లభిస్తాయి.",
+      "hi": "अपने भोजन में साबुत अनाज, दालें, सब्जियाँ, फल, मेवे और बीज जैसे विभिन्न खाद्य पदार्थ शामिल करें। अपने खानपान के अनुसार प्रोटीन युक्त भोजन, दूध या दही लें। पर्याप्त सुरक्षित पानी पिएँ और अधिक नमक, चीनी तथा अत्यधिक प्रसंस्कृत खाद्य पदार्थों का सेवन सीमित करें। संतुलित आहार शरीर को अच्छे स्वास्थ्य के लिए आवश्यक पोषक तत्व प्रदान करता है।"
+    },
+    "source": [
+      {
+        "name": "ICMR - National Institute of Nutrition, Dietary Guidelines for Indians",
+        "url": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI07052024P.pdf"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-03",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "faq_ors_001",
+    "topic": "diarrhoea_management",
+    "keywords": [
+      "ORS",
+      "oral rehydration salts",
+      "dehydration",
+      "loose motions",
+      "ఓఆర్ఎస్",
+      "ओआरएस"
+    ],
+    "question": {
+      "en": "What is ORS and why is it used during diarrhoea?",
+      "te": "విరేచనాలు వచ్చినప్పుడు ORS ఎందుకు ఉపయోగిస్తారు?",
+      "hi": "दस्त होने पर ORS का उपयोग क्यों किया जाता है?"
+    },
+    "answer": {
+      "en": "ORS stands for Oral Rehydration Salts. It is a special mixture of clean water, salts and glucose that helps replace water and electrolytes lost through diarrhoea. Prepare the ORS solution using the exact amount of safe water stated on the packet. Do not add extra sugar or salt. Continue feeding and seek medical help if there are signs of severe dehydration.",
+      "te": "ORS అంటే ఓరల్ రీహైడ్రేషన్ సాల్ట్స్. విరేచనాల వల్ల శరీరం కోల్పోయిన నీరు మరియు లవణాలను తిరిగి అందించడంలో ఇది సహాయపడుతుంది. ప్యాకెట్‌పై సూచించిన ఖచ్చితమైన పరిమాణంలో సురక్షితమైన నీటిని ఉపయోగించి ORS తయారు చేయండి. అదనంగా చక్కెర లేదా ఉప్పు కలపవద్దు. ఆహారం ఇవ్వడం కొనసాగించండి. తీవ్రమైన నీటి లోపం లక్షణాలు కనిపిస్తే వైద్య సహాయం పొందండి.",
+      "hi": "ORS का अर्थ ओरल रिहाइड्रेशन सॉल्ट्स है। यह साफ पानी, नमक और ग्लूकोज का विशेष मिश्रण है, जो दस्त के कारण शरीर से खोए पानी और लवणों की भरपाई करने में मदद करता है। पैकेट पर बताए गए पानी की सही मात्रा में ही ORS घोलें। इसमें अतिरिक्त चीनी या नमक न मिलाएँ। भोजन देना जारी रखें और गंभीर निर्जलीकरण के लक्षण दिखने पर चिकित्सा सहायता लें।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Diarrhoeal Disease",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-03",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "faq_antenatal_care_001",
+    "topic": "maternal_health",
+    "keywords": [
+      "pregnancy",
+      "antenatal care",
+      "pregnancy checkup",
+      "maternal health",
+      "గర్భధారణ",
+      "गर्भावस्था"
+    ],
+    "question": {
+      "en": "Why are regular health checkups important during pregnancy?",
+      "te": "గర్భధారణ సమయంలో క్రమం తప్పకుండా ఆరోగ్య పరీక్షలు ఎందుకు చేయించుకోవాలి?",
+      "hi": "गर्भावस्था के दौरान नियमित स्वास्थ्य जाँच क्यों जरूरी है?"
+    },
+    "answer": {
+      "en": "Regular antenatal checkups help monitor the health of the mother and developing baby. Healthcare workers can check blood pressure, monitor the baby's growth, recommend necessary tests and provide advice on nutrition and supplements. Register your pregnancy at a health facility and follow the checkup schedule advised by your healthcare provider.",
+      "te": "గర్భధారణ సమయంలో క్రమం తప్పకుండా చేసే పరీక్షలు తల్లి మరియు పెరుగుతున్న శిశువు ఆరోగ్యాన్ని పర్యవేక్షించడంలో సహాయపడతాయి. ఆరోగ్య సిబ్బంది రక్తపోటును పరీక్షించి, శిశువు ఎదుగుదలను గమనించి, అవసరమైన పరీక్షలు మరియు పోషకాహారం గురించి సూచనలు అందిస్తారు. ఆరోగ్య కేంద్రంలో గర్భధారణను నమోదు చేసుకుని, వైద్య సిబ్బంది సూచించిన పరీక్షల షెడ్యూల్‌ను పాటించండి.",
+      "hi": "गर्भावस्था के दौरान नियमित जाँच से माँ और गर्भ में पल रहे बच्चे के स्वास्थ्य की निगरानी करने में मदद मिलती है। स्वास्थ्यकर्मी रक्तचाप की जाँच कर सकते हैं, बच्चे के विकास पर नज़र रख सकते हैं और जरूरी जाँच, पोषण तथा सप्लीमेंट के बारे में सलाह दे सकते हैं। स्वास्थ्य केंद्र में गर्भावस्था का पंजीकरण कराएँ और स्वास्थ्यकर्मी द्वारा बताए गए जाँच कार्यक्रम का पालन करें।"
+    },
+    "source": [
+      {
+        "name": "National Health Mission - Maternal Health",
+        "url": "https://nhm.gov.in/"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-03",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "faq_cold_common_001",
+    "topic": "respiratory_health",
+    "keywords": [
+      "common cold",
+      "cold",
+      "runny nose",
+      "sneezing",
+      "జలుబు",
+      "ముక్కు కారడం",
+      "सर्दी",
+      "नाक बहना"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "US Centers for Disease Control and Prevention - Common Cold",
+        "url": "https://www.cdc.gov/common-cold/treatment/"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "What can I do when I have a common cold?"
+    },
+    "answer": {
+      "en": "A common cold is usually caused by a virus. Rest, drink enough fluids and use simple comfort measures. Antibiotics do not treat viral colds. Seek medical advice if breathing becomes difficult, symptoms are severe or getting worse, fever persists, or the person is very young, elderly or has a long-term illness."
+    }
+  },
+  {
+    "id": "faq_cough_001",
+    "topic": "respiratory_health",
+    "keywords": [
+      "cough",
+      "dry cough",
+      "wet cough",
+      "దగ్గు",
+      "खांसी"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/tuberculosis"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "When should a cough be checked by a health worker?"
+    },
+    "answer": {
+      "en": "A cough can have many causes, including common infections and conditions that need assessment. Cover your mouth when coughing, wash hands and avoid smoke. Seek prompt medical advice for breathing difficulty, chest pain, coughing blood, persistent fever, or a cough that lasts for several weeks. A long-lasting cough should be assessed for tuberculosis and other causes."
+    }
+  },
+  {
+    "id": "faq_headache_001",
+    "topic": "common_symptoms",
+    "keywords": [
+      "headache",
+      "head pain",
+      "తలనొప్పి",
+      "सिरदर्द"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/headache-disorders"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "What should I know about a headache?"
+    },
+    "answer": {
+      "en": "Headaches can happen for many reasons, and a chatbot cannot identify the cause. Rest in a quiet place and drink water if you may be dehydrated. Get urgent medical help for a sudden extremely severe headache, weakness on one side, confusion, fainting, seizure, stiff neck with fever, or headache after a serious head injury."
+    }
+  },
+  {
+    "id": "faq_fever_001",
+    "topic": "fever",
+    "keywords": [
+      "fever",
+      "temperature",
+      "జ్వరం",
+      "బాడీ హీట్",
+      "बुखार",
+      "ताप"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "NHS - Fever in adults",
+        "url": "https://www.nhs.uk/conditions/fever-in-adults/"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "What should I do if someone has a fever?"
+    },
+    "answer": {
+      "en": "Fever can occur with many illnesses and does not identify the cause by itself. Encourage fluids and arrange medical assessment when the fever is persistent, severe, or affecting a young child, older adult, pregnant person or someone with a long-term condition. Seek urgent help for difficulty breathing, seizures, confusion, unconsciousness or inability to drink. Do not start antibiotics without a clinician."
+    }
+  },
+  {
+    "id": "faq_dehydration_001",
+    "topic": "dehydration",
+    "keywords": [
+      "dehydration",
+      "not enough water",
+      "dry mouth",
+      "less urine",
+      "నీటి లోపం",
+      "డీహైడ్రేషన్",
+      "निर्जलीकरण",
+      "पानी की कमी"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "What are common signs of dehydration?"
+    },
+    "answer": {
+      "en": "Possible signs include unusual thirst, dry mouth, passing less urine, dizziness and tiredness. In children, sunken eyes, poor drinking, unusual sleepiness or inability to drink are concerning. Offer appropriate fluids and seek medical care. Confusion, fainting, severe weakness or inability to drink needs urgent assessment."
+    }
+  },
+  {
+    "id": "faq_food_safety_001",
+    "topic": "food_safety",
+    "keywords": [
+      "food safety",
+      "food poisoning prevention",
+      "safe food",
+      "leftover food",
+      "ఆహార భద్రత",
+      "ఆహారం కలుషితం",
+      "खाद्य सुरक्षा"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/food-safety"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "How can my family prevent food-borne illness?"
+    },
+    "answer": {
+      "en": "Wash hands before preparing food and before eating. Use safe water, wash fruits and vegetables, cook food thoroughly, keep raw and cooked foods separate, and store food safely. Avoid food that is spoiled or has been kept in unsafe conditions. Seek medical help for bloody diarrhoea, severe dehydration, persistent vomiting or severe illness."
+    }
+  },
+  {
+    "id": "faq_handwashing_001",
+    "topic": "handwashing",
+    "keywords": [
+      "hand washing",
+      "handwashing",
+      "soap",
+      "wash hands",
+      "చేతులు కడుక్కోవడం",
+      "సబ్బుతో చేతులు",
+      "हाथ धोना",
+      "साबुन"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/water-sanitation-and-hygiene-wash"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "When should we wash our hands with soap?"
+    },
+    "answer": {
+      "en": "Wash hands with soap and safe water after using the toilet, after cleaning a child, before preparing food, before eating or feeding a child, and after handling waste or animals. Rub all hand surfaces, including between fingers and under nails, then rinse and dry with a clean method."
+    }
+  },
+  {
+    "id": "faq_safe_water_001",
+    "topic": "safe_water",
+    "keywords": [
+      "drinking water",
+      "safe water",
+      "boil water",
+      "water storage",
+      "తాగునీరు",
+      "నీటిని మరిగించడం",
+      "पीने का पानी",
+      "पानी उबालना"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/india/health-topics/water-sanitation-and-hygiene-wash"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "How can we make and store drinking water more safely?"
+    },
+    "answer": {
+      "en": "Use a protected, trusted drinking-water source where available. If water safety is uncertain, follow local public-health advice on boiling or approved treatment. Store treated water in a clean, covered container and pour it without dipping hands or dirty cups into it. Keep drinking-water containers clean and away from chemicals."
+    }
+  },
+  {
+    "id": "faq_heat_illness_001",
+    "topic": "heat_health",
+    "keywords": [
+      "heat wave",
+      "heat exhaustion",
+      "heat stroke",
+      "sun stroke",
+      "వడదెబ్బ",
+      "ఎండ దెబ్బ",
+      "लू",
+      "हीट स्ट्रोक"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/heatwaves"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "How can we stay safe during very hot weather?"
+    },
+    "answer": {
+      "en": "Drink water regularly, reduce strenuous outdoor work during the hottest part of the day, use shade and light clothing, and check on older adults, infants and people who work outdoors. Confusion, collapse, seizures or very hot skin during heat exposure may be an emergency. Move the person to a cooler place and get emergency medical help."
+    }
+  },
+  {
+    "id": "faq_malaria_001",
+    "topic": "mosquito_borne_diseases",
+    "keywords": [
+      "malaria",
+      "mosquito fever",
+      "chills",
+      "మలేరియా",
+      "చలి జ్వరం",
+      "मलेरिया",
+      "कंपकंपी"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/malaria"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "How can families reduce the risk of malaria?"
+    },
+    "answer": {
+      "en": "Use insecticide-treated nets where recommended, fit screens where possible, wear clothing that reduces exposed skin, and follow local mosquito-control advice. Remove or manage standing water according to local guidance. Fever in an area where malaria occurs should be checked promptly by a health worker; testing is needed and symptoms alone cannot confirm malaria."
+    }
+  },
+  {
+    "id": "faq_dengue_warning_001",
+    "topic": "dengue",
+    "keywords": [
+      "dengue",
+      "dengue warning signs",
+      "bleeding",
+      "డెంగ్యూ",
+      "డెంగీ",
+      "डेंगू"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "What warning signs during a suspected dengue illness need urgent care?"
+    },
+    "answer": {
+      "en": "Seek urgent medical care for severe abdominal pain, repeated vomiting, bleeding from the nose or gums, blood in vomit or stool, rapid or difficult breathing, marked weakness, restlessness, or unusual drowsiness. Do not self-medicate. A health professional should guide medicines because some pain relievers can increase bleeding risk in dengue."
+    }
+  },
+  {
+    "id": "faq_maternal_anc_001",
+    "topic": "maternal_health",
+    "keywords": [
+      "pregnancy checkup",
+      "antenatal care",
+      "pregnant",
+      "prenatal visit",
+      "గర్భధారణ పరీక్ష",
+      "గర్భిణీ పరీక్షలు",
+      "गर्भावस्था जांच",
+      "प्रसव पूर्व जांच"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/maternal-health"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "Why are check-ups during pregnancy important?"
+    },
+    "answer": {
+      "en": "Regular antenatal check-ups help a trained health worker monitor the mother and baby, provide recommended tests and supplements, discuss nutrition and birth planning, and identify concerns early. Start care as early as possible and follow the schedule advised by the local health facility. Bleeding, severe headache, blurred vision, convulsions, severe abdominal pain or difficulty breathing needs urgent care."
+    }
+  },
+  {
+    "id": "faq_breastfeeding_001",
+    "topic": "child_health",
+    "keywords": [
+      "breastfeeding",
+      "exclusive breastfeeding",
+      "baby feeding",
+      "తల్లిపాలు",
+      "ఆరు నెలలు తల్లిపాలు",
+      "स्तनपान",
+      "मां का दूध"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/breastfeeding"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "How long is exclusive breastfeeding recommended?"
+    },
+    "answer": {
+      "en": "WHO recommends exclusive breastfeeding for the first six months of life. From around six months, introduce safe and nutritious complementary foods while continuing breastfeeding up to two years or beyond. If feeding is difficult or the baby is not gaining or appears unwell, contact a qualified health worker."
+    }
+  },
+  {
+    "id": "faq_elderly_001",
+    "topic": "elderly_health",
+    "keywords": [
+      "elderly care",
+      "older adults",
+      "old age health",
+      "వృద్ధుల ఆరోగ్యం",
+      "వృద్ధుల సంరక్షణ",
+      "बुजुर्गों की देखभाल"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/ageing"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "How can families support the health of older adults?"
+    },
+    "answer": {
+      "en": "Support older adults with regular health check-ups, prescribed-medicine reviews, balanced meals, safe drinking water, suitable physical activity, vaccination advice and social connection. Reduce fall risks by keeping walkways clear and lighting adequate. Sudden confusion, chest pain, stroke-like symptoms, breathing difficulty or a fall with serious injury needs urgent medical attention."
+    }
+  },
+  {
+    "id": "faq_tb_cough_001",
+    "topic": "tuberculosis",
+    "keywords": [
+      "tuberculosis",
+      "TB",
+      "long cough",
+      "cough for weeks",
+      "క్షయ",
+      "టీబీ",
+      "टीबी",
+      "तपेदिक"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/tuberculosis"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "When should a long-lasting cough be checked for tuberculosis?"
+    },
+    "answer": {
+      "en": "A cough lasting two weeks or more, coughing blood, fever, night sweats, weight loss or unexplained tiredness should be assessed at a health facility. Only testing can determine whether someone has tuberculosis. TB is preventable and treatable; do not delay assessment or stop prescribed treatment without speaking to the treatment team."
+    }
+  },
+  {
+    "id": "faq_bp_001",
+    "topic": "noncommunicable_diseases",
+    "keywords": [
+      "blood pressure",
+      "high BP",
+      "hypertension",
+      "రక్తపోటు",
+      "బీపీ",
+      "उच्च रक्तचाप",
+      "बीपी"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/hypertension"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "Why should adults check their blood pressure?"
+    },
+    "answer": {
+      "en": "High blood pressure often has no obvious symptoms. Measuring it is the way to know whether it is high. Adults should ask a health worker how often they need checks, especially if they have risk factors or a previous high reading. Do not change or stop prescribed blood-pressure medicine without medical advice."
+    }
+  },
+  {
+    "id": "faq_diabetes_001",
+    "topic": "noncommunicable_diseases",
+    "keywords": [
+      "diabetes",
+      "blood sugar",
+      "sugar disease",
+      "మధుమేహం",
+      "షుగర్",
+      "मधुमेह",
+      "शुगर"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/diabetes"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "Can someone know they have diabetes from symptoms alone?"
+    },
+    "answer": {
+      "en": "No. Increased thirst, frequent urination, tiredness or blurred vision can occur with diabetes but may have other causes. A blood test arranged by a health professional is needed. Early assessment and ongoing care can help prevent complications. Do not start or change diabetes medicines based on chatbot advice."
+    }
+  },
+  {
+    "id": "faq_antibiotics_cold_001",
+    "topic": "medicine_safety",
+    "keywords": [
+      "antibiotics cold",
+      "antibiotics fever",
+      "viral infection",
+      "జలుబుకు యాంటీబయాటిక్స్",
+      "एंटीबायोटिक सर्दी"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/antimicrobial-resistance"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "question": {
+      "en": "Do antibiotics cure colds or flu?"
+    },
+    "answer": {
+      "en": "No. Colds and flu are caused by viruses, while antibiotics treat certain bacterial infections. Taking antibiotics when they are not needed can cause side effects and contribute to antimicrobial resistance. Use antibiotics only when prescribed by a qualified clinician and follow their instructions."
+    }
+  }
+]

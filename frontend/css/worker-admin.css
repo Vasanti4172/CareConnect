@@ -1,0 +1,274 @@
+.wa-page-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.25rem}.wa-eyebrow{margin:0 0 .35rem;color:#806b87;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.wa-page-header h2,.wa-panel h3{margin:0 0 .4rem;color:#39343d}.wa-page-header p,.wa-panel p{color:#716b74}.wa-panel{margin:1.25rem 0;padding:1.15rem;border:1px solid #e8e1e7;border-radius:16px;background:#fff}.wa-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:.85rem}.wa-list-card{min-width:0;padding:1rem;border:1px solid #e9e3e9;border-radius:13px;background:#fff}.wa-list-card h3{margin:0 0 .4rem;color:#39343d;font-size:1rem}.wa-list-card p,.wa-list-card small{display:block;overflow-wrap:anywhere;color:#716b74}.wa-button{min-height:40px;padding:.6rem .95rem;border:0;border-radius:10px;background:#665575;color:#fff;font:inherit;font-weight:650;cursor:pointer}.wa-button-secondary{border:1px solid #d9d0dd;background:#f7f4f8;color:#51465b}.wa-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}.wa-status{min-height:1.4rem;color:#5c5362}.wa-status.is-error{color:#a33d43}@media(max-width:600px){.wa-panel{padding:.9rem}.wa-page-header{align-items:flex-start}.wa-button{width:100%}}
+
+/* Admin account creation form */
+#admin-create-user-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    max-width: 620px;
+    margin-top: 16px;
+}
+
+#admin-create-user-form label {
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+#admin-create-user-form input,
+#admin-create-user-form select {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #d8d5dc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+#admin-create-user-form button {
+    justify-self: start;
+    margin-top: 10px;
+}
+
+.wa-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+#admin-pending-workers .wa-list-card,
+#admin-user-list .wa-list-card {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #admin-create-user-form button {
+        width: 100%;
+    }
+
+    .wa-actions button {
+        flex: 1 1 120px;
+    }
+}
+
+
+/* Consolidated admin workspace */
+.admin-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin: 1.25rem 0;
+}
+.admin-stat-card {
+    display: flex;
+    flex-direction: column;
+    gap: .45rem;
+    padding: 1.15rem;
+    border: 1px solid #e8e1e7;
+    border-radius: 15px;
+    background: #fff;
+}
+.admin-stat-card span {
+    color: #716b74;
+    font-size: .9rem;
+}
+.admin-stat-card strong {
+    color: #39343d;
+    font-size: 1.8rem;
+}
+.admin-quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin: 1.25rem 0;
+}
+.admin-form,
+.admin-edit-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .65rem;
+    max-width: 680px;
+    margin-top: 1rem;
+}
+.admin-form label,
+.admin-edit-form label {
+    margin-top: .3rem;
+    color: #514a55;
+    font-weight: 650;
+}
+.admin-form input,
+.admin-form select,
+.admin-form textarea,
+.admin-edit-form input,
+.admin-edit-form select,
+.admin-edit-form textarea,
+#care-team-patient,
+#care-team-worker,
+#admin-knowledge-kind {
+    width: 100%;
+    min-height: 42px;
+    padding: .65rem .75rem;
+    border: 1px solid #d8d2da;
+    border-radius: 9px;
+    background: #fff;
+    color: #39343d;
+    font: inherit;
+    box-sizing: border-box;
+}
+.admin-form textarea,
+.admin-edit-form textarea {
+    min-height: 78px;
+    resize: vertical;
+}
+.admin-form h4,
+.admin-edit-form h4 {
+    margin: .8rem 0 .1rem;
+    color: #51465b;
+}
+.wa-button-danger {
+    background: #a34c53;
+    color: #fff;
+}
+.admin-edit-form {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #eee8ef;
+}
+.admin-quick-links .wa-button {
+    width: auto;
+}
+@media (max-width: 640px) {
+    .admin-quick-links {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .admin-quick-links .wa-button {
+        width: 100%;
+    }
+    .admin-stat-card strong {
+        font-size: 1.5rem;
+    }
+}
+
+.sidebar-nav {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+}
+.sidebar-bottom {
+    flex-shrink: 0;
+}
+
+/* Admin module navigation and content review */
+.module-back-button {
+    margin: 0 0 1rem;
+}
+
+.knowledge-content-details {
+    margin: .85rem 0;
+    padding: .85rem;
+    border: 1px solid #e9e3e9;
+    border-radius: 10px;
+    background: #fbfafc;
+}
+
+.knowledge-content-details > summary {
+    cursor: pointer;
+    color: #51465b;
+    font-weight: 700;
+}
+
+.knowledge-content-details h4 {
+    margin: .85rem 0 .3rem;
+    color: #51465b;
+    text-transform: capitalize;
+}
+
+.knowledge-language-block {
+    margin: .65rem 0;
+    padding: .65rem;
+    border-left: 3px solid #d8cbdc;
+    background: #fff;
+}
+
+.knowledge-language-block p,
+.knowledge-content-details p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.knowledge-edit-form {
+    display: grid;
+    gap: .8rem;
+    margin-top: 1rem;
+    padding: 1rem;
+    border: 1px solid #ded5e2;
+    border-radius: 12px;
+    background: #fbfafc;
+}
+
+.knowledge-edit-field {
+    display: grid;
+    gap: .45rem;
+    min-width: 0;
+    margin: 0;
+    padding: .75rem;
+    border: 1px solid #e7e0e9;
+    border-radius: 9px;
+}
+
+.knowledge-edit-field legend {
+    padding: 0 .3rem;
+    color: #51465b;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.knowledge-edit-field label {
+    display: grid;
+    gap: .35rem;
+    font-weight: 600;
+}
+
+.knowledge-edit-field textarea {
+    width: 100%;
+    min-height: 76px;
+    padding: .7rem;
+    border: 1px solid #d8d5dc;
+    border-radius: 8px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.document-ocr-note,
+.document-summary-notice {
+    padding: .75rem .9rem;
+    border-radius: 10px;
+    background: #f7f4f8;
+    color: #655b6b;
+    font-size: .92rem;
+}
+
+.document-summary-actions {
+    margin-top: 1rem;
+}
+
+.document-summary-card {
+    border: 1px solid #d9d0dd;
+    background: #fbfafc;
+}
+
+.document-summary-card .medical-text-output {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.profile-actions {
+    margin-top: 1rem;
+}
+
+.profile-actions .logout-button {
+    width: auto;
+    min-width: 150px;
+    padding: .7rem 1.2rem;
+}

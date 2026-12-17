@@ -1,0 +1,50 @@
+.auth-emergency{max-width:520px;margin:18px auto 0;padding:18px;border:1px solid #e7d8d7;border-radius:16px;background:#fff;text-align:center}.auth-emergency h2{margin:0 0 8px}.auth-emergency p{margin:8px 0}.cloud-ocr-consent{display:flex;gap:10px;align-items:flex-start;margin:14px 0;padding:12px;border:1px solid #e4d9d8;border-radius:10px;font-size:.92rem;line-height:1.45}.cloud-ocr-consent input{margin-top:3px;flex:0 0 auto}#global-language-selector{max-width:132px;padding:7px;border:1px solid #ddd;border-radius:9px;background:#fff;color:inherit}.user-summary{gap:10px}@media(max-width:640px){#global-language-selector{max-width:105px;font-size:.82rem}.auth-emergency{margin:14px 0}}
+
+/* CareConnect PWA and release-module additions */
+.connection-status {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: .7rem 1rem;
+    background: #fff0d8;
+    color: #654515;
+    text-align: center;
+    font-size: .9rem;
+    font-weight: 650;
+}
+.pwa-install-button {
+    border: 1px solid var(--border, #e4dfe3);
+    border-radius: 999px;
+    padding: .55rem .9rem;
+    background: #fff;
+    color: var(--grape-dark, #515268);
+    font-weight: 650;
+    cursor: pointer;
+}
+.pwa-install-button[hidden] { display: none; }
+.auth-emergency-panel {
+    width: min(100%, 440px);
+    margin: 1rem auto 0;
+    padding: 1rem 1.2rem;
+    border: 1px solid #f0d6d2;
+    border-radius: 14px;
+    background: #fffafa;
+}
+.auth-emergency-panel h2 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.auth-emergency-panel p { margin: .35rem 0 .7rem; }
+.auth-emergency-panel .emergency-call-button { display: inline-flex; margin-bottom: .5rem; }
+.medication-notification-settings {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .65rem;
+    margin-top: .9rem;
+}
+.medication-notification-settings .field-help { flex: 1 1 260px; margin: 0; }
+.worker-content-panel { margin-top: 1.25rem; }
+.worker-content-panel form { max-width: 760px; }
+.medication-action-missed { border-color: #d5a16d; }
+@media (max-width: 600px) {
+    .pwa-install-button { padding: .45rem .65rem; font-size: .8rem; }
+    .auth-emergency-panel { width: 100%; }
+}

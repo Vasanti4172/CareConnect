@@ -1,0 +1,72 @@
+
+[
+  {
+    "id": "education_maternal_001",
+    "category": "maternal_health",
+    "title": "Care during pregnancy",
+    "summary": "Regular care during pregnancy helps monitor the health of the mother and baby.",
+    "key_points": [
+      "Contact a qualified health worker after learning that you are pregnant.",
+      "Attend recommended antenatal check-ups.",
+      "Discuss nutrition, supplements and vaccinations with a health worker.",
+      "Keep pregnancy records and test results safely.",
+      "Plan where to go for delivery and how to reach the facility."
+    ],
+    "seek_help": [
+      "Seek urgent medical care for vaginal bleeding, convulsions, severe headache with blurred vision, high fever or severe abdominal pain."
+    ],
+    "audience": "pregnant_women",
+    "source": {
+      "title": "WHO - Getting the health services you need during pregnancy",
+      "url": "https://www.who.int/tools/your-life-your-health/life-phase/pregnancy--birth-and-after-childbirth/getting-the-health-services-you-need-during-pregnancy"
+    },
+    "content_status": "source_based_educational",
+    "clinical_review_status": "pending"
+  },
+  {
+    "id": "education_child_001",
+    "category": "child_health",
+    "title": "Healthy care for babies and young children",
+    "summary": "Regular check-ups, feeding support and timely immunization help protect children.",
+    "key_points": [
+      "Follow the immunization schedule provided by your health worker.",
+      "Ask a health worker about feeding and nutrition as your child grows.",
+      "Attend recommended growth and development check-ups.",
+      "Keep the child's health and vaccination records.",
+      "Ask for professional advice if you are worried about feeding, growth or development."
+    ],
+    "seek_help": [
+      "Seek urgent medical care if a baby has difficulty breathing, convulsions, poor feeding, unusual sleepiness, fever or feels unusually cold."
+    ],
+    "audience": "parents_and_caregivers",
+    "source": {
+      "title": "WHO - Newborns: improving survival and well-being",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality"
+    },
+    "content_status": "source_based_educational",
+    "clinical_review_status": "pending"
+  },
+  {
+    "id": "education_elderly_001",
+    "category": "elderly_care",
+    "title": "Everyday health and safety for older adults",
+    "summary": "Supportive daily routines and safer home environments can help older adults maintain independence.",
+    "key_points": [
+      "Keep frequently used items within easy reach.",
+      "Keep walking areas clear and provide adequate lighting.",
+      "Use suitable support when walking if recommended by a health professional.",
+      "Discuss dizziness, repeated falls or medicine-related concerns with a health professional.",
+      "Attend recommended health check-ups and medicine reviews."
+    ],
+    "seek_help": [
+      "Seek urgent medical attention after a serious fall, head injury, sudden confusion, difficulty breathing or sudden weakness."
+    ],
+    "audience": "older_adults_and_caregivers",
+    "source": {
+      "title": "WHO - Falls",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/falls"
+    },
+    "content_status": "source_based_educational",
+    "clinical_review_status": "pending"
+  }
+]

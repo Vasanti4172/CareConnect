@@ -1,0 +1,81 @@
+
+{
+  "country": "India",
+  "primary_emergency_number": {
+    "number": "112",
+    "name": "Emergency Response Support System",
+    "description": "Call 112 for urgent police, fire or medical emergency assistance.",
+    "availability_note": "This is the nationwide emergency response number. The response and services available are coordinated through the relevant State or Union Territory."
+  },
+  "additional_contacts": [
+    {
+      "number": "108",
+      "name": "Ambulance service",
+      "description": "Ambulance service available through participating State and Union Territory systems.",
+      "availability_note": "Availability and service arrangements vary by location. Use 112 if you are unsure."
+    },
+    {
+      "number": "102",
+      "name": "Patient transport service",
+      "description": "Used in participating areas for basic patient transport, including services supporting pregnant women and children.",
+      "availability_note": "Availability and eligibility vary by State and Union Territory."
+    }
+  ],
+  "emergency_steps": [
+    {
+      "id": "emergency_call",
+      "title": "Call for emergency help",
+      "instructions": [
+        "Call 112 when someone may be in immediate danger.",
+        "Clearly explain what happened and where help is needed.",
+        "Follow the instructions given by the emergency call handler."
+      ]
+    },
+    {
+      "id": "emergency_safety",
+      "title": "Keep the area safe",
+      "instructions": [
+        "Check whether the surrounding area is safe before approaching.",
+        "Do not put yourself in danger.",
+        "Ask another person nearby to call for help if needed."
+      ]
+    },
+    {
+      "id": "emergency_wait",
+      "title": "While waiting for help",
+      "instructions": [
+        "Stay with the person if it is safe to do so.",
+        "Follow instructions from emergency professionals.",
+        "Do not give food, drink or medicine to an unconscious person.",
+        "Do not move someone with a possible serious injury unless remaining there creates immediate danger."
+      ]
+    },
+    {
+  "id": "first_aid_basics",
+  "title": "Basic first aid (if trained or guided)",
+  "instructions": [
+    "Check responsiveness: Gently tap the person's shoulder and shout to see if they respond or are breathing normally.",
+    "Control heavy bleeding: Press firmly on the wound using a clean cloth, bandage, or sterile gauze until help arrives.",
+    "Cool minor burns: Hold the burned area under cool (not ice-cold) running water for 10 to 20 minutes. Do not apply ice, butter, or ointments.",
+    "Recovery position: If the person is unconscious but breathing normally and has no suspected neck or spine injury, carefully roll them onto their side to keep their airway clear.",
+    "Choking (conscious adult/child): Encourage coughing; if they cannot breathe or speak, give 5 firm back blows between the shoulder blades followed by 5 abdominal thrusts."
+  ]
+}
+    
+  ],
+  "safety_notice": "This information is for emergency awareness only. It does not replace emergency services, first-aid training or professional medical care.",
+  "sources": [
+    {
+      "title": "Emergency Response Support System - Ministry of Home Affairs",
+      "url": "https://www.mha.gov.in/emergency-response-support-system-erss"
+    },
+    {
+      "title": "Emergency numbers - National Portal of India",
+      "url": "https://www.india.gov.in/directory/helpline"
+    },
+    {
+      "title": "Emergency Response Services / Patient Transport Service - National Health Mission",
+      "url": "https://nhm.gov.in/nhm/index1.php?lang=1&level=2&lid=189&sublinkid=1217"
+    }
+  ]
+}

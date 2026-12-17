@@ -1,0 +1,512 @@
+[
+  {
+    "id": "symptom_diarrhoea_001",
+    "topic": "diarrhoea",
+    "keywords": [
+      "diarrhoea",
+      "diarrhea",
+      "loose stools",
+      "watery stools"
+    ],
+    "title": {
+      "en": "💧 Diarrhoea and dehydration awareness",
+      "te": "💧 విరేచనాలు మరియు శరీరంలో నీటి లోపం గురించి అవగాహన",
+      "hi": "💧 दस्त और निर्जलीकरण के बारे में जागरूकता"
+    },
+    "summary": {
+      "en": "Diarrhoea means passing loose or watery stools. It can cause the body to lose water and salts. Severe dehydration can be dangerous.",
+      "te": "విరేచనాలు అంటే పలుచగా లేదా నీళ్లలా మలం రావడం. దీనివల్ల శరీరంలో నీరు మరియు లవణాలు తగ్గవచ్చు. తీవ్రమైన నీటి లోపం ప్రమాదకరం.",
+      "hi": "दस्त का मतलब है कि ढीले या पानी जैसे मल का पास होना। इससे शरीर में पानी और नमक की कमी हो सकती है। गंभीर निर्जलीकरण खतरनाक हो सकता है।"
+    },
+    "warning_signs": {
+      "en": [
+        "Unable to drink or drinking very poorly",
+        "Unusual sleepiness, extreme weakness or unconsciousness",
+        "Sunken eyes",
+        "Blood in the stool"
+      ],
+      "te": [
+        "నీరు తాగలేకపోవడం లేదా చాలా తక్కువగా తాగడం",
+        "అసాధారణంగా నిద్రపోవడం, తీవ్రమైన బలహీనత లేదా స్పృహ కోల్పోవడం",
+        "కళ్లు లోపలికి పోయినట్లు కనిపించడం",
+        "మలంలో రక్తం కనిపించడం"
+      ],
+      "hi": [
+        "पीने में असमर्थ या बहुत कम पीना",
+        "असामान्य नींद, अत्यधिक कमजोरी या बेहोशी",
+        "धँसी हुई आँखें",
+        "मल में खून"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent medical care if any warning sign is present. Do not delay care while using this information.",
+      "te": "ఈ హెచ్చరిక లక్షణాల్లో ఏదైనా ఉంటే వెంటనే వైద్య సహాయం పొందండి. ఈ సమాచారాన్ని చదువుతూ వైద్య సహాయాన్ని ఆలస్యం చేయవద్దు.",
+      "hi": "यदि कोई चेतावनी संकेत मौजूद है तो तुरंत चिकित्सा देखभाल लें। इस जानकारी का उपयोग करते समय देखभाल में देरी न करें।"
+    },
+    "source": [
+      {
+        "name": "World Health Organization - Diarrhoeal disease",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      },
+      {
+        "name": "National Health Mission - Integrated ASHA Module, Part C",
+        "url": "https://www.nhsrcindia.org/sites/default/files/2026-10/Integrated%20ASHA%20Module%20Part%20C_0.pdf"
+      }
+    ],
+    "population": "general",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_fever_001",
+    "topic": "fever",
+    "keywords": [
+      "fever",
+      "high temperature",
+      "body temperature",
+      "జ్వరం"
+    ],
+    "title": {
+      "en": "🤒 Fever awareness",
+      "te": "🤒 జ్వరం గురించి అవగాహన",
+      "hi": "🤒 बुखार के बारे में जागरूकता"
+    },
+    "summary": {
+      "en": "Fever is an increase in body temperature and can occur with many illnesses. The cause cannot be identified from fever alone.",
+      "te": "శరీర ఉష్ణోగ్రత పెరగడాన్ని జ్వరం అంటారు. అనేక అనారోగ్య పరిస్థితుల్లో జ్వరం రావచ్చు. జ్వరం ఒక్కటే ఆధారంగా కారణాన్ని గుర్తించలేము.",
+      "hi": "बुखार शरीर के तापमान में वृद्धि है और कई बीमारियों के साथ हो सकता है। केवल बुखार से कारण की पहचान नहीं की जा सकती।"
+    },
+    "warning_signs": {
+      "en": [
+        "Difficulty breathing",
+        "Seizures or fits",
+        "Unusual sleepiness or unconsciousness",
+        "Unable to drink or breastfeed"
+      ],
+      "te": [
+        "శ్వాస తీసుకోవడంలో ఇబ్బంది",
+        "మూర్ఛలు లేదా ఫిట్స్",
+        "అసాధారణంగా నిద్రపోవడం లేదా స్పృహ కోల్పోవడం",
+        "నీరు తాగలేకపోవడం లేదా తల్లిపాలు తాగలేకపోవడం"
+      ],
+      "hi": [
+        "साँस लेने में कठिनाई",
+        "दौरे या फिट",
+        "असामान्य नींद या बेहोशी",
+        "पीने या स्तनपान करने में असमर्थ"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent medical assessment if a warning sign is present. A healthcare professional should assess persistent or concerning fever.",
+      "te": "హెచ్చరిక లక్షణం ఉంటే వెంటనే వైద్య పరీక్ష చేయించుకోండి. జ్వరం కొనసాగినా లేదా ఆందోళన కలిగించినా ఆరోగ్య నిపుణుడిని సంప్రదించండి.",
+      "hi": "यदि कोई चेतावनी संकेत मौजूद है तो तुरंत चिकित्सा मूल्यांकन लें। लगातार या चिंताजनक बुखार के लिए एक स्वास्थ्य पेशेवर को आकलन करना चाहिए।"
+    },
+    "source": [
+      {
+        "name": "National Health Mission - Samagra Shishu Bal Swasthya Karyakram Operational Guideline",
+        "url": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf"
+      }
+    ],
+    "population": "children",
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-02",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true
+  },
+  {
+    "id": "symptom_cough_001",
+    "topic": "cough",
+    "keywords": [
+      "cough",
+      "persistent cough",
+      "దగ్గు",
+      "खांसी"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/tuberculosis"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Cough awareness"
+    },
+    "summary": {
+      "en": "Cough can occur with common infections and other conditions. A symptom alone cannot identify the cause."
+    },
+    "warning_signs": {
+      "en": [
+        "Difficulty breathing",
+        "Chest pain",
+        "Coughing blood",
+        "Blue or grey lips",
+        "Severe weakness or confusion"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent care for breathing difficulty, chest pain, coughing blood or confusion. Arrange assessment for a cough lasting two weeks or more, persistent fever or worsening symptoms."
+    }
+  },
+  {
+    "id": "symptom_cold_001",
+    "topic": "common_cold",
+    "keywords": [
+      "cold",
+      "runny nose",
+      "sneezing",
+      "జలుబు",
+      "ముక్కు కారడం",
+      "सर्दी"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "US Centers for Disease Control and Prevention - Common Cold",
+        "url": "https://www.cdc.gov/common-cold/treatment/"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Common cold awareness"
+    },
+    "summary": {
+      "en": "A common cold is usually a viral illness. Similar symptoms can have other causes, so this information cannot confirm a diagnosis."
+    },
+    "warning_signs": {
+      "en": [
+        "Difficulty breathing",
+        "Severe or persistent fever",
+        "Unable to drink",
+        "Symptoms getting worse",
+        "Very young infant appearing unwell"
+      ]
+    },
+    "action": {
+      "en": "Rest and drink suitable fluids. Seek medical assessment if symptoms are severe, persistent or worsening, or if the person is an infant, older adult or has a long-term condition. Do not use antibiotics unless prescribed."
+    }
+  },
+  {
+    "id": "symptom_headache_001",
+    "topic": "headache",
+    "keywords": [
+      "headache",
+      "head pain",
+      "తలనొప్పి",
+      "सिरदर्द"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/headache-disorders"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Headache awareness"
+    },
+    "summary": {
+      "en": "Headaches have many possible causes. The pattern and other symptoms matter; a chatbot cannot determine the cause."
+    },
+    "warning_signs": {
+      "en": [
+        "Sudden extremely severe headache",
+        "Weakness or numbness on one side",
+        "Confusion, fainting or seizure",
+        "Fever with stiff neck",
+        "Headache after serious head injury"
+      ]
+    },
+    "action": {
+      "en": "Seek emergency medical care if any warning sign is present. For recurring, persistent or changing headaches, arrange an assessment with a healthcare professional."
+    }
+  },
+  {
+    "id": "symptom_vomiting_001",
+    "topic": "vomiting",
+    "keywords": [
+      "vomiting",
+      "throwing up",
+      "nausea",
+      "వాంతులు",
+      "వికారం",
+      "उल्टी",
+      "मतली"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Vomiting awareness"
+    },
+    "summary": {
+      "en": "Vomiting can happen with many illnesses and may lead to dehydration, especially in young children and older adults."
+    },
+    "warning_signs": {
+      "en": [
+        "Unable to keep fluids down",
+        "Very little urine or marked dizziness",
+        "Blood or green material in vomit",
+        "Severe abdominal pain",
+        "Confusion or unusual sleepiness"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent medical assessment for these warning signs. If the person can drink, offer small frequent sips of suitable fluids while arranging care. Do not give medicines without professional advice."
+    }
+  },
+  {
+    "id": "symptom_dehydration_001",
+    "topic": "dehydration",
+    "keywords": [
+      "dehydration",
+      "dry mouth",
+      "less urine",
+      "నీటి లోపం",
+      "నిర్జలీకరణ",
+      "निर्जलीकरण"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Dehydration awareness"
+    },
+    "summary": {
+      "en": "Dehydration happens when the body loses more water and salts than it takes in. It can occur during diarrhoea, vomiting or heat illness."
+    },
+    "warning_signs": {
+      "en": [
+        "Unable to drink or drinking poorly",
+        "Very little urine",
+        "Sunken eyes in a child",
+        "Unusual drowsiness, confusion or fainting",
+        "Severe weakness"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent care if the person cannot drink, is confused, faints or is unusually drowsy. Use ORS as directed on its packet for diarrhoea-related fluid loss and seek professional care for concerning symptoms."
+    }
+  },
+  {
+    "id": "symptom_dengue_001",
+    "topic": "dengue_awareness",
+    "keywords": [
+      "dengue",
+      "fever with body pain",
+      "డెంగ్యూ",
+      "డెంగీ",
+      "डेंगू"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Dengue awareness"
+    },
+    "summary": {
+      "en": "Dengue is a mosquito-borne viral infection. Fever and body pain can occur in many illnesses; testing and clinical assessment are needed."
+    },
+    "warning_signs": {
+      "en": [
+        "Severe abdominal pain",
+        "Repeated vomiting",
+        "Bleeding from gums or nose",
+        "Blood in vomit or stool",
+        "Rapid breathing, restlessness or unusual drowsiness"
+      ]
+    },
+    "action": {
+      "en": "Seek urgent medical care if warning signs occur. Avoid self-medication and ask a clinician which medicines are safe if dengue is suspected."
+    }
+  },
+  {
+    "id": "symptom_heat_001",
+    "topic": "heat_illness",
+    "keywords": [
+      "heat illness",
+      "heat exhaustion",
+      "heat stroke",
+      "sun stroke",
+      "వడదెబ్బ",
+      "लू"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/heatwaves"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Heat illness awareness"
+    },
+    "summary": {
+      "en": "Hot weather and strenuous activity in heat can cause dehydration and heat-related illness. Severe heat illness is an emergency."
+    },
+    "warning_signs": {
+      "en": [
+        "Confusion or unusual behaviour",
+        "Collapse or fainting",
+        "Seizures",
+        "Very high body heat with altered consciousness",
+        "Unable to drink or respond normally"
+      ]
+    },
+    "action": {
+      "en": "Move the person to a cooler place, begin cooling while arranging emergency medical help, and do not delay care for confusion, collapse or seizures."
+    }
+  },
+  {
+    "id": "symptom_malaria_001",
+    "topic": "malaria_awareness",
+    "keywords": [
+      "malaria",
+      "chills",
+      "fever and chills",
+      "మలేరియా",
+      "చలి జ్వరం",
+      "मलेरिया"
+    ],
+    "population": "general",
+    "source": [
+      {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/health-topics/malaria"
+      }
+    ],
+    "publication_status": "source_based_educational",
+    "source_verified": true,
+    "source_checked_at": "2026-12-06",
+    "translation_review_status": {
+      "en": "not_required",
+      "te": "pending",
+      "hi": "pending"
+    },
+    "review_status": "pending_clinical_review",
+    "reviewed_at": null,
+    "published": true,
+    "title": {
+      "en": "Malaria awareness"
+    },
+    "summary": {
+      "en": "Malaria is a mosquito-borne disease. Fever, chills and headache may occur but do not confirm malaria. Testing is required."
+    },
+    "warning_signs": {
+      "en": [
+        "Confusion or seizures",
+        "Difficulty breathing",
+        "Extreme weakness or inability to sit or stand",
+        "Repeated vomiting or inability to drink",
+        "Unconsciousness"
+      ]
+    },
+    "action": {
+      "en": "Seek prompt testing for fever in areas where malaria occurs. Any severe warning sign needs emergency care. Do not use leftover antimalarial medicines."
+    }
+  }
+]
