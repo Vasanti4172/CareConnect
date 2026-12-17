@@ -36,15 +36,13 @@ class Settings(BaseSettings):
     GEMINI_OCR_MODEL: str = "gemini-3.6-flash"
 
     # Optional email delivery for password-reset OTP. Keep credentials backend-only.
-    SMTP_HOST: str | None = None
-    SMTP_PORT: int = 587
-    SMTP_USERNAME: str | None = None
-    SMTP_PASSWORD: str | None = None
-    SMTP_FROM: str | None = None
     FRONTEND_ORIGINS: str = (
         "http://127.0.0.1:5500,"
         "http://localhost:5500"
     )
+    BREVO_API_KEY: str | None = None
+    BREVO_SENDER_EMAIL: str | None = None
+    BREVO_SENDER_NAME: str = "CareConnect"
 
     model_config = SettingsConfigDict(
         # Support both legacy project-root .env and backend/.env.
